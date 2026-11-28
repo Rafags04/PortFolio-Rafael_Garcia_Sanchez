@@ -1,6 +1,6 @@
 /**
  * RafaOS — Arranque limpio estilo macOS, ventanas flotantes movibles/redimensionables,
- * selector de fondos nativos de Mac, Dock con lupa, Spotlight ⌘K y evaluador DGT en vivo.
+ * selector de fondos nativos de Mac, Dock con lupa, Spotlight ⌘K y vista previa del CV.
  */
 (function () {
   const Portfolio = window.Portfolio || {};
@@ -15,9 +15,7 @@
   };
 
   const state = {
-    activeModalProjectId: null,
     techFilter: 'all',
-    dgtFaults: { L: 0, D: 0, E: 0 },
     activeWinId: '',
     topZ: 20,
     geometries: new Map(),
@@ -725,127 +723,10 @@
     }
   }
 
-  let projectModal = null;
-
-  function setProjectModalTab(tabName) {
-    const tabBtns = document.querySelectorAll('.proj-tab-btn[data-proj-tab]');
-    const panels = {
-      summary: document.getElementById('proj-tab-panel-summary'),
-      code: document.getElementById('proj-tab-panel-code'),
-      stack: document.getElementById('proj-tab-panel-stack')
-    };
-
-    tabBtns.forEach((btn) => {
-      const active = btn.getAttribute('data-proj-tab') === tabName;
-      btn.classList.toggle('active', active);
-      btn.setAttribute('aria-selected', String(active));
-    });
-
-    Object.entries(panels).forEach(([key, panelEl]) => {
-      if (panelEl) panelEl.hidden = key !== tabName;
-    });
-  }
-
-  function renderProjectModalContent(projectId) {
-    const s = S();
-    const list = P().featuredProjects;
-    const project = list.find((p) => p.id === (projectId || state.activeModalProjectId)) || list[0];
-    if (!project) return;
-    state.activeModalProjectId = project.id;
-
-    const titleEl = document.getElementById('proj-modal-title');
-    const figureEl = document.getElementById('proj-modal-figure');
-    const imgEl = document.getElementById('proj-modal-img');
-    const summaryPanel = document.getElementById('proj-tab-panel-summary');
-    const codePanel = document.getElementById('proj-tab-panel-code');
-    const stackPanel = document.getElementById('proj-tab-panel-stack');
-    const linksGroup = document.getElementById('proj-modal-external-links');
-
-    if (titleEl) titleEl.textContent = project.title;
-
-    if (figureEl && imgEl) {
-      if (project.image) {
-        figureEl.hidden = false;
-        imgEl.src = project.image;
-        imgEl.alt = project.imageAlt || project.title;
-      } else {
-        figureEl.hidden = true;
-        imgEl.removeAttribute('src');
-        imgEl.alt = '';
-      }
-    }
-
-    if (summaryPanel) {
-      summaryPanel.textContent = '';
-      const pProb = document.createElement('p');
-      const strongProb = document.createElement('strong');
-      strongProb.textContent = `${s.problemLabel}: `;
-      pProb.append(strongProb, document.createTextNode(project.problem));
-
-      const pSol = document.createElement('p');
-      const strongSol = document.createElement('strong');
-      strongSol.textContent = `${s.solutionLabel}: `;
-      pSol.append(strongSol, document.createTextNode(project.solution));
-
-      summaryPanel.append(pProb, pSol);
-    }
-
-    if (codePanel) {
-      codePanel.textContent = '';
-      const pre = document.createElement('pre');
-      pre.className = 'proj-code-block';
-      pre.textContent = project.codeSnippet || '// No snippet available.';
-      codePanel.appendChild(pre);
-    }
-
-    if (stackPanel) {
-      stackPanel.textContent = '';
-      const ulTags = document.createElement('ul');
-      ulTags.className = 'tag-list';
-      for (const tech of project.stack || []) {
-        const li = document.createElement('li');
-        li.className = 'tag';
-        li.textContent = tech;
-        ulTags.appendChild(li);
-      }
-      stackPanel.appendChild(ulTags);
-
-      if (Array.isArray(project.highlights) && project.highlights.length > 0) {
-        const ulHi = document.createElement('ul');
-        ulHi.className = 'proj-highlights-list';
-        for (const h of project.highlights) {
-          const li = document.createElement('li');
-          li.textContent = h;
-          ulHi.appendChild(li);
-        }
-        stackPanel.appendChild(ulHi);
-      }
-    }
-
-    if (linksGroup) {
-      linksGroup.textContent = '';
-      const repoBtn = document.createElement('a');
-      repoBtn.className = 'btn btn-primary btn-sm';
-      repoBtn.href = project.repoUrl;
-      repoBtn.target = '_blank';
-      repoBtn.rel = 'noopener noreferrer';
-      repoBtn.textContent = s.projModalOpenRepo;
-      linksGroup.appendChild(repoBtn);
-    }
-
-    setProjectModalTab('summary');
-  }
-
-  function openProjectModal(projectId, triggerEl) {
-    renderProjectModalContent(projectId);
-    if (projectModal) projectModal.open(triggerEl);
-  }
-
   function renderProjects() {
     const profile = P();
     const s = S();
     const container = document.getElementById('projects-list');
-    const codePanel = document.getElementById('proj-inline-code-panel');
     if (!container) return;
 
     const projects = profile.featuredProjects;
@@ -856,10 +737,8 @@
       card.className = 'project-card';
 
       if (project.image) {
-        const mediaBtn = document.createElement('button');
-        mediaBtn.type = 'button';
-        mediaBtn.className = 'project-media-btn';
-        mediaBtn.setAttribute('aria-label', `${s.viewDetailsBtn}: ${project.title}`);
+        const mediaFrame = document.createElement('div');
+        mediaFrame.className = 'project-media-frame';
 
         const img = document.createElement('img');
         img.className = 'project-media-img';
@@ -867,14 +746,8 @@
         img.alt = project.imageAlt || project.title;
         img.loading = 'lazy';
 
-        const badge = document.createElement('span');
-        badge.className = 'project-media-badge';
-        badge.setAttribute('aria-hidden', 'true');
-        badge.textContent = s.zoomLabel;
-
-        mediaBtn.append(img, badge);
-        mediaBtn.addEventListener('click', () => openProjectModal(project.id, mediaBtn));
-        card.appendChild(mediaBtn);
+        mediaFrame.appendChild(img);
+        card.appendChild(mediaFrame);
       }
 
       const body = document.createElement('div');
@@ -912,15 +785,8 @@
       const links = document.createElement('div');
       links.className = 'project-links';
 
-      const detailBtn = document.createElement('button');
-      detailBtn.type = 'button';
-      detailBtn.className = 'btn btn-primary btn-sm';
-      detailBtn.textContent = s.viewDetailsBtn;
-      detailBtn.addEventListener('click', () => openProjectModal(project.id, detailBtn));
-      links.appendChild(detailBtn);
-
       const repoLink = document.createElement('a');
-      repoLink.className = 'btn btn-secondary btn-sm';
+      repoLink.className = 'btn btn-primary btn-sm';
       repoLink.href = project.repoUrl;
       repoLink.target = '_blank';
       repoLink.rel = 'noopener noreferrer';
@@ -931,114 +797,6 @@
       card.appendChild(body);
       container.appendChild(card);
     }
-
-    if (codePanel) {
-      codePanel.textContent = '';
-      for (const p of projects) {
-        const block = document.createElement('div');
-        block.className = 'mac-group-box proj-inline-code-panel';
-
-        const heading = document.createElement('h4');
-        heading.className = 'mac-section-label';
-        heading.textContent = p.repoName || p.title;
-
-        const pre = document.createElement('pre');
-        pre.className = 'proj-code-block';
-        pre.textContent = p.codeSnippet || '';
-
-        block.append(heading, pre);
-
-        if (Array.isArray(p.highlights) && p.highlights.length > 0) {
-          const ul = document.createElement('ul');
-          ul.className = 'proj-highlights-list';
-          for (const h of p.highlights) {
-            const li = document.createElement('li');
-            li.textContent = h;
-            ul.appendChild(li);
-          }
-          block.appendChild(ul);
-        }
-        codePanel.appendChild(block);
-      }
-    }
-  }
-
-  function setProjectWindowTab(tabName) {
-    document.querySelectorAll('.mac-seg-btn[data-win-proj-tab]').forEach((btn) => {
-      const active = btn.getAttribute('data-win-proj-tab') === tabName;
-      btn.classList.toggle('active', active);
-      btn.setAttribute('aria-selected', String(active));
-    });
-
-    const overviewEl = document.getElementById('projects-list');
-    const simEl = document.getElementById('dgt-live-panel');
-    const codeEl = document.getElementById('proj-inline-code-panel');
-    if (overviewEl) overviewEl.hidden = tabName !== 'overview';
-    if (simEl) simEl.hidden = tabName !== 'simulator';
-    if (codeEl) codeEl.hidden = tabName !== 'code';
-  }
-
-  function updateDgtSimulatorDisplay() {
-    const s = S();
-    const { L: minor, D: major, E: disq } = state.dgtFaults;
-    const isFail = disq >= 1 || major >= 2 || (major >= 1 && minor >= 5) || minor >= 10;
-
-    const lEl = document.getElementById('dgt-count-l');
-    const dEl = document.getElementById('dgt-count-d');
-    const eEl = document.getElementById('dgt-count-e');
-    const pill = document.getElementById('dgt-result-pill');
-
-    if (lEl) lEl.textContent = String(minor);
-    if (dEl) dEl.textContent = String(major);
-    if (eEl) eEl.textContent = String(disq);
-    if (pill) {
-      pill.textContent = isFail ? s.dgtFail : s.dgtPass;
-      pill.classList.toggle('is-fail', isFail);
-      pill.classList.toggle('is-pass', !isFail);
-    }
-  }
-
-  function setupProjectWindowInteractions() {
-    document.querySelectorAll('.mac-seg-btn[data-win-proj-tab]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        setProjectWindowTab(btn.getAttribute('data-win-proj-tab') || 'overview');
-      });
-    });
-
-    document.getElementById('btn-dgt-l')?.addEventListener('click', () => {
-      state.dgtFaults.L += 1;
-      updateDgtSimulatorDisplay();
-    });
-    document.getElementById('btn-dgt-d')?.addEventListener('click', () => {
-      state.dgtFaults.D += 1;
-      updateDgtSimulatorDisplay();
-    });
-    document.getElementById('btn-dgt-e')?.addEventListener('click', () => {
-      state.dgtFaults.E += 1;
-      updateDgtSimulatorDisplay();
-    });
-    document.getElementById('btn-dgt-reset')?.addEventListener('click', () => {
-      state.dgtFaults = { L: 0, D: 0, E: 0 };
-      updateDgtSimulatorDisplay();
-    });
-
-    updateDgtSimulatorDisplay();
-  }
-
-  function setupProjectModal() {
-    projectModal = Portfolio.createAccessibleModal('project-modal');
-    const closeBtn = document.getElementById('btn-close-project-modal');
-    const closeTlBtn = document.getElementById('btn-close-project-tl');
-    const tabBtns = document.querySelectorAll('.proj-tab-btn[data-proj-tab]');
-
-    if (closeBtn) closeBtn.addEventListener('click', () => projectModal.close());
-    if (closeTlBtn) closeTlBtn.addEventListener('click', () => projectModal.close());
-
-    tabBtns.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        setProjectModalTab(btn.getAttribute('data-proj-tab') || 'summary');
-      });
-    });
   }
 
   function renderExperience() {
@@ -1490,12 +1248,9 @@
     const profile = P();
     return [
       {
-        id: 'sim',
-        label: s.spActSim,
-        run: () => {
-          openOrFocusWindow('projects');
-          setProjectWindowTab('simulator');
-        }
+        id: 'projects',
+        label: s.spActProjects,
+        run: () => openOrFocusWindow('projects')
       },
       {
         id: 'exp',
@@ -1636,7 +1391,6 @@
           spotlightModal.close();
         } else {
           if (cvModal.isOpen()) cvModal.close();
-          if (projectModal?.isOpen()) projectModal.close();
           openSpotlight(document.activeElement);
         }
       }
@@ -1696,7 +1450,6 @@
     updateMenubarClock();
     renderHero();
     renderProjects();
-    updateDgtSimulatorDisplay();
     renderExperience();
     renderAcademicEducation();
     renderComplementaryCourses();
@@ -1709,9 +1462,6 @@
     if (spotlightModal?.isOpen() && cvModal) {
       const inputEl = document.getElementById('spotlight-input');
       renderSpotlightResults(cvModal, inputEl ? inputEl.value : '');
-    }
-    if (projectModal?.isOpen()) {
-      renderProjectModalContent();
     }
 
     if (announceToast) {
@@ -1768,8 +1518,6 @@
 
     setupWindowManager();
     setupDockDesktopAndMenus(cvModal);
-    setupProjectModal();
-    setupProjectWindowInteractions();
     setupTechWindowInteractions();
     setupThemeToggle();
     setupLanguageToggle(cvModal);

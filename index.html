@@ -53,7 +53,6 @@
           <button type="button" class="mac-dropdown-item" role="menuitem" data-wallpaper="monterey" data-i18n="wpMonterey">macOS Monterey (Cañón)</button>
           <button type="button" class="mac-dropdown-item" role="menuitem" data-wallpaper="mojave" data-i18n="wpMojave">macOS Mojave (Dunas)</button>
           <button type="button" class="mac-dropdown-item is-active" role="menuitem" data-wallpaper="sonoma" data-i18n="wpSonoma">macOS Sonoma (Viñedos)</button>
-          <button type="button" class="mac-dropdown-item" role="menuitem" data-wallpaper="sonoma" data-i18n="wpSonoma">macOS Sonoma (Viñedos)</button>
         </div>
       </div>
     </div>
@@ -172,49 +171,11 @@
           <button type="button" class="tl-btn tl-zoom" data-win-action="zoom" data-i18n-aria="winZoom" aria-label="Ampliar / Restaurar ventana"><span aria-hidden="true">+</span></button>
         </div>
         <h2 id="win-projects-title" class="mac-window-title" data-i18n="winProjectsTitle">Proyectos — Rafael García</h2>
-        <div class="mac-segmented" role="tablist" aria-label="Vistas de proyectos">
-          <button type="button" class="mac-seg-btn active" data-win-proj-tab="overview" role="tab" aria-selected="true" data-i18n="tabOverview">Proyectos</button>
-          <button type="button" class="mac-seg-btn" data-win-proj-tab="simulator" role="tab" aria-selected="false" data-i18n="tabLiveSim">Probar Simulador DGT</button>
-          <button type="button" class="mac-seg-btn" data-win-proj-tab="code" role="tab" aria-selected="false" data-i18n="tabCode">Código</button>
-        </div>
+        <span class="titlebar-spacer" aria-hidden="true"></span>
       </header>
 
       <div class="mac-window-body">
-        <div id="projects-list" class="projects-grid" role="tabpanel"></div>
-
-        <div id="dgt-live-panel" class="dgt-live-panel" role="tabpanel" hidden>
-          <div class="dgt-live-head">
-            <div>
-              <h3 data-i18n="dgtSimTitle">Evaluador Oficial DGT — Permiso B</h3>
-              <p class="dgt-rule-note" data-i18n="dgtSimRule">NO APTO con: 1 Eliminatoria · 2 Deficientes · 1 Deficiente + 5 Leves · 10 Leves</p>
-            </div>
-            <span id="dgt-result-pill" class="dgt-result-pill is-pass" role="status" aria-live="polite" data-i18n="dgtPass">APTO</span>
-          </div>
-
-          <div class="dgt-counters-grid">
-            <div class="mac-group-box dgt-counter-card">
-              <span class="dgt-counter-label" data-i18n="dgtMinorLabel">Leves</span>
-              <strong id="dgt-count-l" class="dgt-counter-num">0</strong>
-            </div>
-            <div class="mac-group-box dgt-counter-card">
-              <span class="dgt-counter-label" data-i18n="dgtMajorLabel">Deficientes</span>
-              <strong id="dgt-count-d" class="dgt-counter-num">0</strong>
-            </div>
-            <div class="mac-group-box dgt-counter-card">
-              <span class="dgt-counter-label" data-i18n="dgtDisqLabel">Eliminatorias</span>
-              <strong id="dgt-count-e" class="dgt-counter-num">0</strong>
-            </div>
-          </div>
-
-          <div class="dgt-actions-row">
-            <button type="button" id="btn-dgt-l" class="btn btn-secondary btn-sm" data-i18n="dgtAddMinor">+ Leve</button>
-            <button type="button" id="btn-dgt-d" class="btn btn-secondary btn-sm" data-i18n="dgtAddMajor">+ Deficiente</button>
-            <button type="button" id="btn-dgt-e" class="btn btn-secondary btn-sm" data-i18n="dgtAddDisq">+ Eliminatoria</button>
-            <button type="button" id="btn-dgt-reset" class="btn btn-ghost btn-sm" data-i18n="dgtReset">Reiniciar examen</button>
-          </div>
-        </div>
-
-        <div id="proj-inline-code-panel" class="proj-inline-code-panel" role="tabpanel" hidden></div>
+        <div id="projects-list" class="projects-grid"></div>
       </div>
       <div class="mac-resize-handle" aria-hidden="true"></div>
     </section>
@@ -482,41 +443,6 @@
         <kbd class="spotlight-esc">ESC</kbd>
       </div>
       <div id="spotlight-results" class="spotlight-results" role="listbox"></div>
-    </div>
-  </div>
-
-  <!-- ================================================================
-       QUICK LOOK: VISOR AMPLIADO DE PROYECTO
-       ================================================================ -->
-  <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="proj-modal-title" hidden>
-    <div class="modal-dialog modal-dialog-wide mac-modal-shell">
-      <header class="modal-header mac-titlebar">
-        <div class="traffic-lights">
-          <button type="button" id="btn-close-project-tl" class="tl-btn tl-close" data-i18n-aria="projModalClose" aria-label="Cerrar (Esc)"><span aria-hidden="true">×</span></button>
-        </div>
-        <h2 id="proj-modal-title" class="mac-window-title">Detalle del proyecto</h2>
-        <button type="button" id="btn-close-project-modal" class="btn btn-ghost btn-sm" data-i18n="projModalClose">
-          Cerrar (Esc)
-        </button>
-      </header>
-
-      <div class="proj-modal-body">
-        <figure id="proj-modal-figure" class="proj-modal-figure">
-          <img id="proj-modal-img" src="" alt="" class="proj-modal-img">
-        </figure>
-
-        <div class="proj-modal-tabs" role="tablist" aria-label="Información del proyecto">
-          <button type="button" class="proj-tab-btn active" data-proj-tab="summary" role="tab" aria-selected="true" data-i18n="projModalTabSummary">Problema y Solución</button>
-          <button type="button" class="proj-tab-btn" data-proj-tab="code" role="tab" aria-selected="false" data-i18n="projModalTabCode">Fragmento de Código</button>
-          <button type="button" class="proj-tab-btn" data-proj-tab="stack" role="tab" aria-selected="false" data-i18n="projModalTabStack">Stack y Puntos Clave</button>
-        </div>
-
-        <div id="proj-tab-panel-summary" class="proj-tab-panel" role="tabpanel"></div>
-        <div id="proj-tab-panel-code" class="proj-tab-panel" role="tabpanel" hidden></div>
-        <div id="proj-tab-panel-stack" class="proj-tab-panel" role="tabpanel" hidden></div>
-      </div>
-
-      <footer id="proj-modal-external-links" class="modal-footer"></footer>
     </div>
   </div>
 

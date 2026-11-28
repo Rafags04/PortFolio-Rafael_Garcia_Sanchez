@@ -39,14 +39,33 @@
       ],
       featuredProjects: [
         {
+          id: 'lab-multimedia-aerosynth',
+          title: 'LabMultimedia — AeroSynth RaceLab Pro (Simulador 3D y Laboratorio Multimedia)',
+          image: './assets/projects/lab-multimedia.png',
+          imageAlt:
+            'Interfaz de AeroSynth RaceLab Pro con simulador 3D en WebGL 2.0 y laboratorio de compresión multimedia',
+          problem:
+            'Integrar en una única aplicación nativa de escritorio sin motores gráficos externos un simulador de conducción 3D en tiempo real conectado a un banco de pruebas de procesamiento y compresión digital de vídeo, audio y telemetría.',
+          solution:
+            'Aplicación híbrida autocontenida (.NET 9 + WebView2 y TypeScript) con motor gráfico 3D propio en WebGL 2.0, síntesis acústica multicapa en Web Audio API (19 grabaciones fundidas por RPM), códec de vídeo JPEG baseline completo (YCbCr, DCT 8×8, RLE y Huffman), cuantización de audio (PCM, DPCM y no uniforme), perfiles OTA firmados con SHA-256 y batería de 28 pruebas automáticas.',
+          stack: [
+            'TypeScript',
+            'WebGL 2.0 & Web Audio API',
+            'C# (.NET 9 / WebView2)',
+            'Códecs DCT · DPCM · Huffman',
+            'Web Crypto SHA-256 (OTA)',
+            'Vite & Testing'
+          ],
+          repoUrl: 'https://github.com/Rafags04/LabMultimedia'
+        },
+        {
           id: 'simulador-pda-permiso-b',
-          repoName: 'SimuladorPDA-PermisoConduccionB',
           title: 'SimuladorPDA-PermisoConduccionB — Simulador PDA DGT (Permiso B)',
           image: './assets/projects/simulador-pda.png',
           imageAlt:
             'Captura real en ejecución del Simulador PDA de examen práctico del permiso B',
           problem:
-            'Facilitar a los profesores de autoescuela el registro ágil de faltas (leves, deficientes y eliminatorias), tiempos y maniobras desde el móvil durante las clases prácticas, simulando la PDA oficial de los examinadores de la DGT.',
+            'Facilitar a los profesores de autoescuela el registro ágil de faltas (leves, deficientes y eliminatorias), tiempos y maniobras desde el móvil durante las clases prácticas, emulando el criterio de evaluación oficial de los examinadores de la DGT.',
           solution:
             'Aplicación web progresiva (PWA) mobile-first con catálogo buscable de faltas, cálculo automático de APTO / NO APTO según criterios DGT, cronómetros de examen y maniobra, historial local con IndexedDB, exportación de informe PDF y despliegue con Flask y Docker.',
           stack: [
@@ -57,18 +76,10 @@
             'Docker',
             'HTML5 / CSS3'
           ],
-          highlights: [
-            'Motor de evaluación DGT en src/rules.js (1 eliminatoria, 2 deficientes, 1D+5L o 10 leves).',
-            'Persistencia local offline en IndexedDB, cronómetros integrados y exportación a PDF/JSON.',
-            'Lista para producción con Service Worker PWA, servidor Flask (app.py) y Docker Compose.'
-          ],
-          codeSnippet:
-            'export function evaluateSimulation(faults = []) {\n  const counts = countFaults(faults);\n  const noApto =\n    counts.E >= 1 ||\n    counts.D >= 2 ||\n    (counts.D >= 1 && counts.L >= 5) ||\n    counts.L >= 10;\n  return { ...counts, result: noApto ? "NO APTO" : "APTO", noApto };\n}',
           repoUrl: 'https://github.com/Rafags04/SimuladorPDA-PermisoConduccionB'
         },
         {
           id: 'qiskit-maintainability-case-study',
-          repoName: 'qiskit-maintainability-case-study',
           title: 'qiskit-maintainability-case-study — Análisis Estático de Mantenibilidad en Qiskit',
           image: './assets/projects/qiskit-case-study.png',
           imageAlt:
@@ -84,18 +95,10 @@
             'Análisis Estático',
             'Calidad del Software'
           ],
-          highlights: [
-            'Corpus de 8 algoritmos cuánticos en examples/ preservados sin modificaciones desde QCRAFT-Scheduler.',
-            'Circuitos con QuantumRegister, ClassicalRegister, puertas H, CX, fase P(π/4), barreras y control clásico c_if.',
-            'Alineado con ingeniería y calidad del software cuántico mediante inspección estática de métricas.'
-          ],
-          codeSnippet:
-            "from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit\nfrom numpy import pi\n\nqreg_q = QuantumRegister(3, 'q')\ncreg_crzz = ClassicalRegister(3, 'crzz')\ncreg_crxx = ClassicalRegister(4, 'crxx')\ncircuit = QuantumCircuit(qreg_q, creg_crzz, creg_crxx)\n\ncircuit.h(qreg_q[1])\ncircuit.cx(qreg_q[1], qreg_q[2])\ncircuit.p(pi / 4, qreg_q[0])\ncircuit.cx(qreg_q[0], qreg_q[1])\ncircuit.h(qreg_q[0])\ncircuit.measure(qreg_q[0], creg_crzz[0])\ncircuit.measure(qreg_q[1], creg_crxx[0])\ncircuit.z(qreg_q[2]).c_if(creg_crzz, 1)\ncircuit.x(qreg_q[2]).c_if(creg_crxx, 1)",
           repoUrl: 'https://github.com/Rafags04/qiskit-maintainability-case-study'
         },
         {
           id: 'red-corporativa-ies-calero',
-          repoName: 'DisenioRedCorporativa-IESAntonioMariaCalero',
           title: 'DisenioRedCorporativa-IESAntonioMariaCalero — Diseño de Red Corporativa',
           image: './assets/projects/red-corporativa-pt.png',
           imageAlt:
@@ -112,13 +115,6 @@
             'SNMPv2 & NetFlow',
             'Diseño Top-Down'
           ],
-          highlights: [
-            'Topología jerárquica con doble router de borde Cisco 2911 y reparto de carga HSRP en switches multicapa 3560.',
-            'Segmentación en 8 VLANs (/24 y /23), servidor DHCP dedicado con ip helper-address, NAT redundante, SNMPv2 y NetFlow.',
-            'Incluye simulación validada (.pkt), memoria técnica en PDF y presupuesto real dimensionado (32.378,73 €).'
-          ],
-          codeSnippet:
-            '# Segmentación VLANs + Alta Disponibilidad HSRP (Cisco 3560 / 2911)\nVLAN 10 PROFESORADO : 192.168.10.0/24  GW 192.168.10.1 (HSRP: Multicapa1)\nVLAN 20 ALUMNADO    : 192.168.20.0/23  GW 192.168.20.1 (HSRP: Multicapa2)\nVLAN 30 SECRETARIA  : 192.168.30.0/24  GW 192.168.30.1 (HSRP: Multicapa1)\nVLAN 40 JEFATURA    : 192.168.40.0/24  GW 192.168.40.1 (HSRP: Multicapa2)\nVLAN 50 CAMARAS     : 192.168.50.0/24  GW 192.168.50.1 (HSRP: Multicapa1)\nVLAN 60 WIFI        : 192.168.60.0/23  GW 192.168.60.1 (HSRP: Multicapa2)\nVLAN 70 GESTION     : 192.168.70.0/24  GW 192.168.70.1 (SNMPv2 · NetFlow)\nVLAN 80 SERVIDORES  : 192.168.80.0/24  GW 192.168.80.1 (DHCP Relay)',
           repoUrl: 'https://github.com/Rafags04/DisenioRedCorporativa-IESAntonioMariaCalero'
         }
       ],
@@ -145,10 +141,11 @@
         }
       ],
       technicalSkills: [
-        'JavaScript (ES6+)',
+        'TypeScript & JavaScript (ES6+)',
         'Python (Flask & Qiskit)',
         'Java',
-        'HTML5 & CSS3',
+        'C# (.NET 9 / WebView2)',
+        'HTML5, CSS3 & WebGL 2.0',
         'Redes TCP/IP & Cisco PT',
         'Bases de datos & IndexedDB',
         'Docker',
@@ -162,10 +159,11 @@
           title: 'Lenguajes de Programación',
           items: [
             { name: 'Java', context: 'POO · JUnit · Ingeniería del Software (UCLM)', level: 'Avanzado', percent: 85 },
-            { name: 'JavaScript (ES6+)', context: 'DOM · PWA · IndexedDB · Interfaces Web', level: 'Avanzado', percent: 85 },
+            { name: 'TypeScript & JavaScript (ES6+)', context: 'DOM · WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Avanzado', percent: 87 },
             { name: 'HTML5 & CSS3', context: 'Maquetación Semántica · CSS Grid / Flexbox · Responsive', level: 'Avanzado', percent: 88 },
             { name: 'Python', context: 'Flask · IBM Qiskit · Automatización y Análisis', level: 'Intermedio-Alto', percent: 80 },
-            { name: 'SQL & Bases de Datos', context: 'Diseño Relacional · Consultas · Persistencia Local', level: 'Intermedio-Alto', percent: 76 }
+            { name: 'SQL & Bases de Datos', context: 'Diseño Relacional · Consultas · Persistencia Local', level: 'Intermedio-Alto', percent: 76 },
+            { name: 'C# (.NET 9)', context: 'Contenedores Nativos de Escritorio · WinForms · WebView2', level: 'Intermedio', percent: 72 }
           ]
         },
         {
@@ -218,14 +216,33 @@
       ],
       featuredProjects: [
         {
+          id: 'lab-multimedia-aerosynth',
+          title: 'LabMultimedia — AeroSynth RaceLab Pro (3D Simulator & Multimedia Lab)',
+          image: './assets/projects/lab-multimedia.png',
+          imageAlt:
+            'Running interface of AeroSynth RaceLab Pro featuring the custom WebGL 2.0 3D engine and multimedia compression lab',
+          problem:
+            'Unify in a single self-contained native desktop application—without third-party game engines—a real-time 3D driving simulator connected to an engineering workbench for digital video, audio, and telemetry compression.',
+          solution:
+            'Self-contained hybrid desktop app (.NET 9 + WebView2 and TypeScript) featuring a custom WebGL 2.0 3D engine, 19-layer Web Audio API RPM synthesizer, full baseline JPEG video codec (YCbCr, 8×8 DCT, RLE, Huffman), PCM/DPCM/non-uniform audio quantization, SHA-256 verified OTA profiles, and a 28-test automated suite.',
+          stack: [
+            'TypeScript',
+            'WebGL 2.0 & Web Audio API',
+            'C# (.NET 9 / WebView2)',
+            'DCT · DPCM · Huffman Codecs',
+            'Web Crypto SHA-256 (OTA)',
+            'Vite & Testing'
+          ],
+          repoUrl: 'https://github.com/Rafags04/LabMultimedia'
+        },
+        {
           id: 'simulador-pda-permiso-b',
-          repoName: 'SimuladorPDA-PermisoConduccionB',
           title: 'SimuladorPDA-PermisoConduccionB — DGT Driving Exam PDA Simulator (Category B)',
           image: './assets/projects/simulador-pda.png',
           imageAlt:
             'Live running screenshot of the DGT Category B driving exam PDA simulator',
           problem:
-            'Help driving school instructors quickly log driving faults (minor, major, and disqualifying), maneuver timers, and exam progress from a smartphone during practice lessons, emulating official DGT examiner PDAs.',
+            'Help driving school instructors quickly log driving faults (minor, major, and disqualifying), maneuver timers, and exam progress from a smartphone during practice lessons, following official DGT assessment rules.',
           solution:
             'Mobile-first Progressive Web App (PWA) featuring a searchable fault catalog, automatic PASS / FAIL calculation based on official DGT rules, exam & maneuver timers, offline persistence in IndexedDB, PDF report export, and Flask + Docker deployment.',
           stack: [
@@ -236,18 +253,10 @@
             'Docker',
             'HTML5 / CSS3'
           ],
-          highlights: [
-            'Official DGT scoring engine in src/rules.js (1 disqualifying, 2 major, 1M+5m, or 10 minor faults).',
-            'Offline-first IndexedDB local history, built-in timers, and PDF/JSON export.',
-            'Production-ready with PWA Service Worker, Flask static server (app.py), and Docker Compose.'
-          ],
-           codeSnippet:
-            'export function evaluateSimulation(faults = []) {\n  const counts = countFaults(faults);\n  const noApto =\n    counts.E >= 1 ||\n    counts.D >= 2 ||\n    (counts.D >= 1 && counts.L >= 5) ||\n    counts.L >= 10;\n  return { ...counts, result: noApto ? "NO APTO" : "APTO", noApto };\n}',
           repoUrl: 'https://github.com/Rafags04/SimuladorPDA-PermisoConduccionB'
         },
         {
           id: 'qiskit-maintainability-case-study',
-          repoName: 'qiskit-maintainability-case-study',
           title: 'qiskit-maintainability-case-study — Quantum Maintainability Static Analysis',
           image: './assets/projects/qiskit-case-study.png',
           imageAlt:
@@ -263,18 +272,10 @@
             'Static Analysis',
             'Software Quality'
           ],
-          highlights: [
-            'Benchmark suite of 8 canonical quantum algorithms in examples/ preserved unmodified from QCRAFT-Scheduler.',
-            'Circuits built with QuantumRegister, ClassicalRegister, H, CX, phase P(π/4) gates, barriers, and classical c_if control.',
-            'Aligned with quantum software engineering and maintainability research via static code inspection.'
-          ],
-          codeSnippet:
-            "from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit\nfrom numpy import pi\n\nqreg_q = QuantumRegister(3, 'q')\ncreg_crzz = ClassicalRegister(3, 'crzz')\ncreg_crxx = ClassicalRegister(4, 'crxx')\ncircuit = QuantumCircuit(qreg_q, creg_crzz, creg_crxx)\n\ncircuit.h(qreg_q[1])\ncircuit.cx(qreg_q[1], qreg_q[2])\ncircuit.p(pi / 4, qreg_q[0])\ncircuit.cx(qreg_q[0], qreg_q[1])\ncircuit.h(qreg_q[0])\ncircuit.measure(qreg_q[0], creg_crzz[0])\ncircuit.measure(qreg_q[1], creg_crxx[0])\ncircuit.z(qreg_q[2]).c_if(creg_crzz, 1)\ncircuit.x(qreg_q[2]).c_if(creg_crxx, 1)",
           repoUrl: 'https://github.com/Rafags04/qiskit-maintainability-case-study'
         },
         {
           id: 'red-corporativa-ies-calero',
-          repoName: 'DisenioRedCorporativa-IESAntonioMariaCalero',
           title: 'DisenioRedCorporativa-IESAntonioMariaCalero — Corporate Network Design',
           image: './assets/projects/red-corporativa-pt.png',
           imageAlt:
@@ -291,13 +292,6 @@
             'SNMPv2 & NetFlow',
             'Top-Down Design'
           ],
-          highlights: [
-            'Hierarchical topology with dual Cisco 2911 edge routers and active/standby HSRP load balancing across Cisco 3560 switches.',
-            '8 segmented VLANs (/24 and /23), dedicated DHCP server with ip helper-address, redundant NAT, SNMPv2, and NetFlow.',
-            'Includes validated Packet Tracer prototype (.pkt), technical engineering report (PDF), and itemized budget (€32,378.73).'
-          ],
-          codeSnippet:
-            '# VLAN Segmentation + HSRP High Availability (Cisco 3560 / 2911)\nVLAN 10 FACULTY     : 192.168.10.0/24  GW 192.168.10.1 (HSRP: Multicapa1)\nVLAN 20 STUDENTS    : 192.168.20.0/23  GW 192.168.20.1 (HSRP: Multicapa2)\nVLAN 30 OFFICE      : 192.168.30.0/24  GW 192.168.30.1 (HSRP: Multicapa1)\nVLAN 40 MANAGEMENT  : 192.168.40.0/24  GW 192.168.40.1 (HSRP: Multicapa2)\nVLAN 50 CCTV        : 192.168.50.0/24  GW 192.168.50.1 (HSRP: Multicapa1)\nVLAN 60 WIFI        : 192.168.60.0/23  GW 192.168.60.1 (HSRP: Multicapa2)\nVLAN 70 NET-ADMIN   : 192.168.70.0/24  GW 192.168.70.1 (SNMPv2 · NetFlow)\nVLAN 80 SERVERS     : 192.168.80.0/24  GW 192.168.80.1 (DHCP Relay)',
           repoUrl: 'https://github.com/Rafags04/DisenioRedCorporativa-IESAntonioMariaCalero'
         }
       ],
@@ -324,10 +318,11 @@
         }
       ],
       technicalSkills: [
-        'JavaScript (ES6+)',
+        'TypeScript & JavaScript (ES6+)',
         'Python (Flask & Qiskit)',
         'Java',
-        'HTML5 & CSS3',
+        'C# (.NET 9 / WebView2)',
+        'HTML5, CSS3 & WebGL 2.0',
         'TCP/IP Networks & Cisco PT',
         'Databases & IndexedDB',
         'Docker',
@@ -341,10 +336,11 @@
           title: 'Programming Languages',
           items: [
             { name: 'Java', context: 'OOP · JUnit · Software Engineering (UCLM)', level: 'Advanced', percent: 85 },
-            { name: 'JavaScript (ES6+)', context: 'DOM · PWA · IndexedDB · Interactive Web UI', level: 'Advanced', percent: 85 },
+            { name: 'TypeScript & JavaScript (ES6+)', context: 'DOM · WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Advanced', percent: 87 },
             { name: 'HTML5 & CSS3', context: 'Semantic Markup · CSS Grid / Flexbox · Responsive UI', level: 'Advanced', percent: 88 },
             { name: 'Python', context: 'Flask · IBM Qiskit · Scripting & Analysis', level: 'Upper-Intermediate', percent: 80 },
-            { name: 'SQL & Databases', context: 'Relational Modeling · Queries · Local Persistence', level: 'Upper-Intermediate', percent: 76 }
+            { name: 'SQL & Databases', context: 'Relational Modeling · Queries · Local Persistence', level: 'Upper-Intermediate', percent: 76 },
+            { name: 'C# (.NET 9)', context: 'Native Desktop Containers · WinForms · WebView2', level: 'Intermediate', percent: 72 }
           ]
         },
         {
@@ -416,25 +412,9 @@
       winZoom: 'Ampliar / Restaurar ventana',
       heroDownloadCv: 'Descargar CV (PDF)',
       heroOpenCv: 'Vista Previa CV…',
-      tabOverview: 'Proyectos',
-      tabLiveSim: 'Probar Simulador DGT',
-      tabCode: 'Código',
-      zoomLabel: 'Ampliar',
       problemLabel: 'Problema',
       solutionLabel: 'Solución',
-      viewDetailsBtn: 'Vista Rápida (Ampliar)',
-      repoGithubBtn: 'Abrir en GitHub ↗',
-      dgtSimTitle: 'Evaluador Oficial DGT — Permiso B',
-      dgtSimRule: 'NO APTO con: 1 Eliminatoria · 2 Deficientes · 1 Deficiente + 5 Leves · 10 Leves',
-      dgtMinorLabel: 'Leves',
-      dgtMajorLabel: 'Deficientes',
-      dgtDisqLabel: 'Eliminatorias',
-      dgtAddMinor: '+ Leve',
-      dgtAddMajor: '+ Deficiente',
-      dgtAddDisq: '+ Eliminatoria',
-      dgtReset: 'Reiniciar examen',
-      dgtPass: 'APTO',
-      dgtFail: 'NO APTO',
+      repoGithubBtn: 'Ver proyecto en GitHub ↗',
       techFilterAll: 'Todas',
       techFilterLangs: 'Lenguajes',
       techFilterTools: 'Frameworks y Redes',
@@ -462,7 +442,7 @@
       dockEmail: 'Email · rafags0407@gmail.com',
       spotlightPlaceholder: 'Buscar en RafaOS (proyectos, experiencia, tecnologías, CV…)',
       spotlightEmpty: 'Sin resultados para tu búsqueda.',
-      spActSim: 'Probar Simulador PDA DGT en vivo',
+      spActProjects: 'Ver Proyectos realizados',
       spActExp: 'Ver Experiencia Laboral (Grupo Alarcos)',
       spActTech: 'Ver Tecnologías y niveles de dominio',
       spActCvPreview: 'Abrir Vista Previa del CV',
@@ -474,11 +454,6 @@
       spActTile: 'Ordenar y mostrar todas las ventanas',
       spActLang: 'Cambiar idioma (Español / English)',
       spActTheme: 'Cambiar aspecto (Oscuro / Claro)',
-      projModalClose: 'Cerrar (Esc)',
-      projModalTabSummary: 'Problema y Solución',
-      projModalTabCode: 'Fragmento de Código',
-      projModalTabStack: 'Stack y Puntos Clave',
-      projModalOpenRepo: 'Abrir repositorio en GitHub',
       cvModalTitle: 'Vista Previa — Currículum Vitae',
       cvModalCloseTop: 'Cerrar (Esc)',
       cvModalOpenPdf: 'Abrir PDF original',
@@ -540,25 +515,9 @@
       winZoom: 'Zoom / Restore window',
       heroDownloadCv: 'Download CV (PDF)',
       heroOpenCv: 'Quick Look CV…',
-      tabOverview: 'Projects',
-      tabLiveSim: 'Live DGT Demo',
-      tabCode: 'Code',
-      zoomLabel: 'Expand',
       problemLabel: 'Problem',
       solutionLabel: 'Solution',
-      viewDetailsBtn: 'Quick Look (Expand)',
-      repoGithubBtn: 'Open on GitHub ↗',
-      dgtSimTitle: 'Official DGT Evaluator — Category B',
-      dgtSimRule: 'FAIL at: 1 Disqualifying · 2 Major · 1 Major + 5 Minor · 10 Minor',
-      dgtMinorLabel: 'Minor',
-      dgtMajorLabel: 'Major',
-      dgtDisqLabel: 'Disqualifying',
-      dgtAddMinor: '+ Minor',
-      dgtAddMajor: '+ Major',
-      dgtAddDisq: '+ Disqualifying',
-      dgtReset: 'Reset exam',
-      dgtPass: 'PASS',
-      dgtFail: 'FAIL',
+      repoGithubBtn: 'View project on GitHub ↗',
       techFilterAll: 'All',
       techFilterLangs: 'Languages',
       techFilterTools: 'Frameworks & Networks',
@@ -586,7 +545,7 @@
       dockEmail: 'Email · rafags0407@gmail.com',
       spotlightPlaceholder: 'Search RafaOS (projects, experience, technologies, CV…)',
       spotlightEmpty: 'No matching actions.',
-      spActSim: 'Try Live DGT PDA Simulator',
+      spActProjects: 'View Featured Projects',
       spActExp: 'View Work Experience (Alarcos Group)',
       spActTech: 'View Technologies & proficiency levels',
       spActCvPreview: 'Open CV Quick Preview',
@@ -598,11 +557,6 @@
       spActTile: 'Tile & show all windows',
       spActLang: 'Switch language (Español / English)',
       spActTheme: 'Toggle appearance (Dark / Light)',
-      projModalClose: 'Close (Esc)',
-      projModalTabSummary: 'Problem & Solution',
-      projModalTabCode: 'Code Snippet',
-      projModalTabStack: 'Stack & Highlights',
-      projModalOpenRepo: 'Open GitHub repository',
       cvModalTitle: 'Preview — Curriculum Vitae',
       cvModalCloseTop: 'Close (Esc)',
       cvModalOpenPdf: 'Open original PDF',
