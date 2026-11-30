@@ -95,3 +95,55 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+
+# ==========================================================================
+# Configuraciones privadas de SEO, SEM, SEA, GTM, Analytics y Search Console
+# ==========================================================================
+*.local.js
+*.local.json
+*.local.yaml
+*.local.yml
+marketing.config.js
+ads.config.*
+gtm.config.*
+analytics.config.*
+google-ads.yaml
+service-account*.json
+gcloud*.json
+client_secret*.json
+indexnow*.txt
+.well-known/
+
+# ==========================================================================
+# Campañas SEM/SEA, presupuestos, pujas y estudios de palabras clave
+# ==========================================================================
+sem/
+sea/
+campaigns/
+ads-data/
+seo-reports/
+*campaign*.csv
+*campaign*.xlsx
+*keywords*.csv
+*keywords*.xlsx
+*adwords*
+*google-ads*
+*bing-ads*
+*linkedin-ads*
+
+# ==========================================================================
+# Informes locales de auditoría SEO/rendimiento y trazas HTTP privadas
+# ==========================================================================
+.lighthouseci/
+lighthouse-report*
+lhr-*.json
+lhr-*.html
+*screaming-frog*
+*.seospider
+*semrush*
+*ahrefs*
+*.har
+.playwright-mcp/
+playwright-report/
+test-results/
+chrome-profile*/

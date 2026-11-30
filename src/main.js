@@ -540,6 +540,7 @@
       const phoneLink = document.getElementById('dock-phone-link');
       if (phoneLink) {
         phoneLink.addEventListener('click', (e) => {
+          Portfolio.Marketing?.trackEvent('conversion_contact_intent', { channel: 'phone_dock' });
           if (window.matchMedia?.('(pointer: fine)').matches) {
             e.preventDefault();
             copyToClipboard(P().contact.phone, S().contactPhoneLabel);
@@ -550,12 +551,20 @@
       const emailLink = document.getElementById('dock-email-link');
       if (emailLink) {
         emailLink.addEventListener('click', (e) => {
+          Portfolio.Marketing?.trackEvent('conversion_contact_intent', { channel: 'email_dock' });
           if (window.matchMedia?.('(pointer: fine)').matches) {
             e.preventDefault();
             copyToClipboard(P().contact.email, S().contactEmailLabel);
           }
         });
       }
+
+      document.getElementById('dock-linkedin-link')?.addEventListener('click', () => {
+        Portfolio.Marketing?.trackEvent('conversion_contact_intent', { channel: 'linkedin_dock' });
+      });
+      document.getElementById('dock-github-link')?.addEventListener('click', () => {
+        Portfolio.Marketing?.trackEvent('conversion_contact_intent', { channel: 'github_dock' });
+      });
 
       const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
       const fine = window.matchMedia?.('(pointer: fine)').matches;
@@ -791,6 +800,9 @@
       repoLink.target = '_blank';
       repoLink.rel = 'noopener noreferrer';
       repoLink.textContent = s.repoGithubBtn;
+      repoLink.addEventListener('click', () => {
+        Portfolio.Marketing?.trackEvent('conversion_project_outbound', { project_id: project.id });
+      });
       links.appendChild(repoLink);
 
       body.append(title, dl, stackList, links);
@@ -1078,6 +1090,9 @@
           link.rel = 'noopener noreferrer';
         }
         link.textContent = entry.displayValue || entry.value;
+        link.addEventListener('click', () => {
+          Portfolio.Marketing?.trackEvent('conversion_contact_intent', { channel: `${entry.icon}_link` });
+        });
         valueBox.appendChild(link);
       } else {
         const span = document.createElement('span');
@@ -1092,7 +1107,10 @@
         copyBtn.setAttribute('aria-label', `${s.copyBtn}: ${entry.label}`);
         copyBtn.title = s.copyBtn;
         copyBtn.appendChild(createContactIcon('copy'));
-        copyBtn.addEventListener('click', () => copyToClipboard(entry.value, entry.copyLabel));
+        copyBtn.addEventListener('click', () => {
+          Portfolio.Marketing?.trackEvent('conversion_contact_intent', { channel: `${entry.icon}_copy` });
+          copyToClipboard(entry.value, entry.copyLabel);
+        });
         valueBox.appendChild(copyBtn);
       }
 
@@ -1411,12 +1429,22 @@
     btn.textContent = isLight ? '🌙' : '☀️';
   }
 
+  function updateSeoMeta(s) {
+    document.querySelector('meta[name="description"]')?.setAttribute('content', s.metaDescription);
+    document.querySelector('meta[property="og:title"]')?.setAttribute('content', s.pageTitle);
+    document.querySelector('meta[property="og:description"]')?.setAttribute('content', s.metaDescription);
+    document.querySelector('meta[property="og:locale"]')?.setAttribute('content', s.ogLocale);
+    document.querySelector('meta[name="twitter:title"]')?.setAttribute('content', s.pageTitle);
+    document.querySelector('meta[name="twitter:description"]')?.setAttribute('content', s.metaDescription);
+  }
+
   function applyTranslations(announceToast = false, cvModal = null) {
     const s = S();
     const lang = L();
 
     document.documentElement.lang = lang;
     document.title = s.pageTitle;
+    updateSeoMeta(s);
 
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const key = el.getAttribute('data-i18n');
@@ -1522,6 +1550,8 @@
     setupThemeToggle();
     setupLanguageToggle(cvModal);
 
+    const downloadCvBtn = document.getElementById('btn-download-cv');
+    const menuCvBtn = document.getElementById('menu-act-cv');
     const openCvBtn = document.getElementById('btn-open-cv');
     const dockCvBtn = document.getElementById('dock-cv-btn');
     const closeTopBtn = document.getElementById('btn-close-cv-top');
@@ -1529,8 +1559,23 @@
     const closeBottomBtn = document.getElementById('btn-close-cv');
     const printBtn = document.getElementById('btn-print-cv');
 
-    if (openCvBtn) openCvBtn.addEventListener('click', () => cvModal.open(openCvBtn));
-    if (dockCvBtn) dockCvBtn.addEventListener('click', () => cvModal.open(dockCvBtn));
+    const openCvPreview = (opener) => {
+      Portfolio.Marketing?.trackEvent('conversion_cv_preview', { source: opener?.id || 'ui' });
+      cvModal.open(opener);
+    };
+
+    if (downloadCvBtn) {
+      downloadCvBtn.addEventListener('click', () => {
+        Portfolio.Marketing?.trackEvent('conversion_cv_download', { source: 'about_window' });
+      });
+    }
+    if (menuCvBtn) {
+      menuCvBtn.addEventListener('click', () => {
+        Portfolio.Marketing?.trackEvent('conversion_cv_download', { source: 'menubar' });
+      });
+    }
+    if (openCvBtn) openCvBtn.addEventListener('click', () => openCvPreview(openCvBtn));
+    if (dockCvBtn) dockCvBtn.addEventListener('click', () => openCvPreview(dockCvBtn));
     if (closeTopBtn) closeTopBtn.addEventListener('click', () => cvModal.close());
     if (closeTlBtn) closeTlBtn.addEventListener('click', () => cvModal.close());
     if (closeBottomBtn) closeBottomBtn.addEventListener('click', () => cvModal.close());
@@ -1538,7 +1583,16 @@
 
     setupSpotlight(cvModal);
 
+    Portfolio.Marketing?.init();
     applyTranslations(false, cvModal);
+
+    const landingSection = Portfolio.Marketing?.getLandingSection();
+    if (landingSection === 'cv') {
+      openCvPreview(dockCvBtn || openCvBtn);
+    } else if (landingSection) {
+      openOrFocusWindow(landingSection);
+    }
+
     setInterval(updateMenubarClock, 30000);
   }
 

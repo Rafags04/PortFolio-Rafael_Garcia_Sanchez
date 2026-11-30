@@ -376,6 +376,9 @@
   const UI_STRINGS = {
     es: {
       pageTitle: 'Rafael García Sánchez | RafaOS — Portfolio macOS',
+      metaDescription:
+        'Portfolio de Rafael García Sánchez: Personal I+D en el Grupo de Investigación Alarcos (UCLM) e Ingeniero Informático en formación. Proyectos en TypeScript, Java, Python, Qiskit, C# (.NET 9) y redes.',
+      ogLocale: 'es_ES',
       skipLink: 'Saltar al escritorio',
       menuFinder: 'Finder',
       menuWindow: 'Ventana',
@@ -479,6 +482,9 @@
 
     en: {
       pageTitle: 'Rafael García Sánchez | RafaOS — macOS Portfolio',
+      metaDescription:
+        'Portfolio of Rafael García Sánchez: R&D Staff at the Alarcos Research Group (UCLM) and Computer Engineering student. Projects in TypeScript, Java, Python, Qiskit, C# (.NET 9), and networking.',
+      ogLocale: 'en_GB',
       skipLink: 'Skip to desktop',
       menuFinder: 'Finder',
       menuWindow: 'Window',
@@ -583,12 +589,18 @@
 
   let currentLang = 'es';
   try {
-    const savedLang = localStorage.getItem('portfolio_lang');
-    if (savedLang === 'en' || savedLang === 'es') {
-      currentLang = savedLang;
+    const params = new URLSearchParams(window.location.search || '');
+    const queryLang = (params.get('lang') || '').toLowerCase();
+    if (queryLang === 'en' || queryLang === 'es') {
+      currentLang = queryLang;
+    } else {
+      const savedLang = localStorage.getItem('portfolio_lang');
+      if (savedLang === 'en' || savedLang === 'es') {
+        currentLang = savedLang;
+      }
     }
   } catch {
-    // Ignorar si almacenamiento no disponible
+    // Ignorar si almacenamiento o URLSearchParams no disponible
   }
 
   window.Portfolio.UI_STRINGS = UI_STRINGS;

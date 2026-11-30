@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/" />
+    <image:image>
+      <image:loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/og-preview.png</image:loc>
+      <image:title>Rafael García Sánchez — Portfolio RafaOS (Personal I+D Grupo Alarcos)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/profile-rafa.png</image:loc>
+      <image:title>Retrato de Rafael García Sánchez</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/projects/lab-multimedia.png</image:loc>
+      <image:title>LabMultimedia — AeroSynth RaceLab Pro (WebGL 2.0, Web Audio, C# .NET 9)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/projects/simulador-pda.png</image:loc>
+      <image:title>SimuladorPDA-PermisoConduccionB — PWA móvil para examinadores y autoescuelas</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/projects/qiskit-case-study.png</image:loc>
+      <image:title>qiskit-maintainability-case-study — Análisis estático de mantenibilidad en Qiskit</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/projects/red-corporativa-pt.png</image:loc>
+      <image:title>DisenioRedCorporativa-IESAntonioMariaCalero — Red jerárquica en Cisco Packet Tracer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/?lang=es</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/?lang=en</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/CV-Rafael-Garcia-Sanchez.pdf</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
