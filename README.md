@@ -14,6 +14,7 @@ Portfolio interactivo estilo **macOS Sequoia / Sonoma** construido con **HTML5 +
 PortFolio-Rafael_Garcia_Sanchez/
 ├── .gitignore                           # Exclusión de secretos, claves, cachés y archivos locales
 ├── index.html                           # Escritorio macOS semántico, SEO, JSON-LD y scripts defer
+├── DESIGN.md                            # Especificación de tokens Apple aplicada a RafaOS
 ├── 404.html                             # Página de error 404 (noindex, follow) para GitHub Pages
 ├── robots.txt                           # Directivas de rastreo para buscadores y bots de IA
 ├── sitemap.xml                          # Mapa XML bilingüe con imágenes y hreflang
