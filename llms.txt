@@ -1,27 +1,27 @@
 # Rafael García Sánchez — Portfolio Técnico (RafaOS)
 
-> Personal de I+D en el Grupo de Investigación Alarcos (desde marzo de 2026) y estudiante del Grado en Ingeniería Informática en la Universidad de Castilla-La Mancha (UCLM), Ciudad Real, España.
+> Estudiante del Grado en Ingeniería Informática en la Universidad de Castilla-La Mancha (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026, con interés por seguir explorando distintas áreas de la ingeniería del software a través de proyectos propios.
 
 ## URL Canónica
 - Web principal (ES/EN): https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/
 - Versión en inglés: https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/?lang=en
-- Currículum Vitae (PDF): https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/CV-Rafael-Garcia-Sanchez.pdf
+- Currículum Vitae (PDF ATS): https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/CV-Rafael-Garcia-Sanchez.pdf
 
-## Experiencia y Formación
-- **Personal I+D** — Grupo de Investigación Alarcos, Universidad de Castilla-La Mancha (Marzo 2026 - Actual). Investigación y desarrollo tecnológico en ingeniería y calidad del software.
-- **Grado en Ingeniería Informática** — Universidad de Castilla-La Mancha (UCLM) (Septiembre 2022 - Actual).
+## Formación y Experiencia
+- **Grado en Ingeniería Informática** — Universidad de Castilla-La Mancha (UCLM), Ciudad Real (Septiembre 2022 - Actual).
+- **Personal I+D** — Grupo de Investigación Alarcos, UCLM (Marzo 2026 - Actual). Investigación y desarrollo en ingeniería y calidad del software, incluyendo análisis estático de mantenibilidad en software cuántico con IBM Qiskit.
 - **Capacitación sobre Calidad del software cuántico** — AQC Lab (Febrero 2026).
-
-## Stack Técnico
-- Lenguajes: TypeScript, JavaScript (ES6+), Java, Python, SQL, C# (.NET 9), HTML5, CSS3.
-- Frameworks e I+D: WebGL 2.0, Web Audio API, IBM Qiskit, JUnit/Maven/JaCoCo, Flask, Vite (PWA), IndexedDB.
-- Infraestructura y Redes: Redes TCP/IP, Cisco Packet Tracer (VLANs, HSRP, DHCP, NAT, SNMPv2, NetFlow), Docker, Linux, Git y GitHub.
+- **Programa de Competencias Transversales Universitarias** — UCLM (Febrero 2025).
 
 ## Proyectos Destacados
-- **LabMultimedia (AeroSynth RaceLab Pro)**: Simulador de conducción 3D propio en WebGL 2.0 y Web Audio API con laboratorio de compresión multimedia (JPEG DCT 8x8, RLE, Huffman, DPCM), actualizaciones OTA SHA-256 y contenedor C# (.NET 9 / WebView2). Repositorio: https://github.com/Rafags04/LabMultimedia
-- **SimuladorPDA-PermisoConduccionB**: Aplicación web progresiva (PWA) mobile-first para registro de faltas de conducción, cálculo automático DGT APTO/NO APTO, IndexedDB, Flask y Docker. Repositorio: https://github.com/Rafags04/SimuladorPDA-PermisoConduccionB
-- **qiskit-maintainability-case-study**: Corpus reproducible de 8 algoritmos cuánticos en IBM Qiskit para análisis estático de métricas de calidad y mantenibilidad del software cuántico. Repositorio: https://github.com/Rafags04/qiskit-maintainability-case-study
-- **DisenioRedCorporativa-IESAntonioMariaCalero**: Diseño jerárquico Top-Down de red corporativa de alta disponibilidad con 8 VLANs, HSRP, DHCP Relay, NAT, SNMPv2 y NetFlow en Cisco Packet Tracer. Repositorio: https://github.com/Rafags04/DisenioRedCorporativa-IESAntonioMariaCalero
+- **LabMultimedia (AeroSynth RaceLab Pro)**: Simulador de conducción 3D y laboratorio multimedia de compresión (DCT, Huffman, DPCM) en aplicación de escritorio con WebGL 2.0 y C# (.NET 9 / WebView2). Repositorio: https://github.com/Rafags04/LabMultimedia
+- **SimuladorPDA-PermisoConduccionB**: Aplicación web móvil offline (IndexedDB) para autoescuelas con cálculo automático APTO / NO APTO según normativa DGT, exportación PDF, Flask y Docker. Repositorio: https://github.com/Rafags04/SimuladorPDA-PermisoConduccionB
+- **qiskit-maintainability-case-study**: Corpus reproducible de 8 algoritmos cuánticos de referencia en IBM Qiskit para análisis estático de mantenibilidad cuántica. Repositorio: https://github.com/Rafags04/qiskit-maintainability-case-study
+- **DisenioRedCorporativa-IESAntonioMariaCalero**: Diseño jerárquico Top-Down de red corporativa de alta disponibilidad (8 VLANs, HSRP, DHCP, NAT, SNMPv2/NetFlow) validado en Cisco Packet Tracer. Repositorio: https://github.com/Rafags04/DisenioRedCorporativa-IESAntonioMariaCalero
+
+## Habilidades Técnicas
+- **Puntos fuertes:** Java, Python, SQL, Git / GitHub, IBM Qiskit.
+- **Otras tecnologías utilizadas en proyectos:** TypeScript / JavaScript, HTML5 / CSS3, C# (.NET 9), Flask, Docker, Linux, Redes TCP/IP (Cisco Packet Tracer), JUnit / Maven.
 
 ## Perfiles Públicos
 - GitHub: https://github.com/Rafags04

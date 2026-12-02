@@ -25,7 +25,7 @@
       institution: 'Universidad de Castilla-La Mancha (UCLM)',
       avatar: './assets/profile-rafa.png',
       about:
-        'Personal de I+D en el Grupo de Investigación Alarcos (desde marzo de 2026) y estudiante del Grado en Ingeniería Informática en la UCLM. Motivado por aplicar sus conocimientos en entornos profesionales y de investigación tecnológica, con interés en seguir aprendiendo y desarrollándose, aportando compromiso, responsabilidad y capacidad de trabajo en equipo.',
+        'Personal de I+D en el Grupo de Investigación Alarcos (UCLM) desde marzo de 2026 y estudiante del Grado en Ingeniería Informática en Ciudad Real. Centro mi trabajo en la ingeniería y calidad del software —incluyendo análisis estático y mantenibilidad en software cuántico—, pero tengo curiosidad por seguir conociendo otras ramas del desarrollo mediante proyectos variados. Mis puntos fuertes están en Java, Python, SQL, Git e IBM Qiskit.',
       contact: SHARED_CONTACT,
       experience: [
         {
@@ -34,7 +34,7 @@
           period: 'Marzo 2026 - Actual',
           badge: 'Actual',
           summary:
-            'Participación en actividades de investigación y desarrollo tecnológico vinculadas a ingeniería y calidad del software en la Escuela Superior de Informática de Ciudad Real.',
+            'Actividades de investigación y desarrollo tecnológico en ingeniería y calidad del software, incluyendo evaluación y análisis estático de mantenibilidad en proyectos de software cuántico con IBM Qiskit.',
           highlight: true
         }
       ],
@@ -46,53 +46,48 @@
           imageAlt:
             'Interfaz de AeroSynth RaceLab Pro con simulador 3D en WebGL 2.0 y laboratorio de compresión multimedia',
           problem:
-            'Integrar en una única aplicación nativa de escritorio sin motores gráficos externos un simulador de conducción 3D en tiempo real conectado a un banco de pruebas de procesamiento y compresión digital de vídeo, audio y telemetría.',
+            'Unificar en una aplicación de escritorio autocontenida un simulador de conducción 3D conectado a un laboratorio de compresión digital de vídeo, audio y telemetría.',
           solution:
-            'Aplicación híbrida autocontenida (.NET 9 + WebView2 y TypeScript) con motor gráfico 3D propio en WebGL 2.0, síntesis acústica multicapa en Web Audio API (19 grabaciones fundidas por RPM), códec de vídeo JPEG baseline completo (YCbCr, DCT 8×8, RLE y Huffman), cuantización de audio (PCM, DPCM y no uniforme), perfiles OTA firmados con SHA-256 y batería de 28 pruebas automáticas.',
+            'Aplicación híbrida (.NET 9 + WebView2 y TypeScript) con motor gráfico WebGL 2.0, síntesis Web Audio API, códecs de vídeo/audio (DCT, Huffman, DPCM), actualizaciones OTA con SHA-256 y batería de pruebas automáticas.',
           stack: [
             'TypeScript',
-            'WebGL 2.0 & Web Audio API',
-            'C# (.NET 9 / WebView2)',
-            'Códecs DCT · DPCM · Huffman',
-            'Web Crypto SHA-256 (OTA)',
-            'Vite & Testing'
+            'WebGL 2.0',
+            'Web Audio API',
+            'C# (.NET 9)'
           ],
           repoUrl: 'https://github.com/Rafags04/LabMultimedia'
         },
         {
           id: 'simulador-pda-permiso-b',
-          title: 'SimuladorPDA-PermisoConduccionB — Simulador PDA DGT (Permiso B)',
+          title: 'SimuladorPDA-PermisoConduccionB — PWA de Evaluación DGT (Permiso B)',
           image: './assets/projects/simulador-pda.png',
           imageAlt:
             'Captura real en ejecución del Simulador PDA de examen práctico del permiso B',
           problem:
-            'Facilitar a los profesores de autoescuela el registro ágil de faltas (leves, deficientes y eliminatorias), tiempos y maniobras desde el móvil durante las clases prácticas, emulando el criterio de evaluación oficial de los examinadores de la DGT.',
+            'Facilitar a profesores de autoescuela el registro ágil de faltas y tiempos desde el móvil durante las clases prácticas según la normativa DGT.',
           solution:
-            'Aplicación web progresiva (PWA) mobile-first con catálogo buscable de faltas, cálculo automático de APTO / NO APTO según criterios DGT, cronómetros de examen y maniobra, historial local con IndexedDB, exportación de informe PDF y despliegue con Flask y Docker.',
+            'Aplicación web móvil offline (IndexedDB) con catálogo buscable de faltas, cálculo automático APTO / NO APTO, cronómetros integrados, exportación a PDF y despliegue en Flask y Docker.',
           stack: [
-            'JavaScript (ES6+)',
-            'Vite / PWA',
-            'IndexedDB',
+            'JavaScript',
+            'PWA / IndexedDB',
             'Python (Flask)',
-            'Docker',
-            'HTML5 / CSS3'
+            'Docker'
           ],
           repoUrl: 'https://github.com/Rafags04/SimuladorPDA-PermisoConduccionB'
         },
         {
           id: 'qiskit-maintainability-case-study',
-          title: 'qiskit-maintainability-case-study — Análisis Estático de Mantenibilidad en Qiskit',
+          title: 'qiskit-maintainability-case-study — Análisis Estático de Mantenibilidad Cuántica',
           image: './assets/projects/qiskit-case-study.png',
           imageAlt:
             'Vista del caso de estudio de análisis estático y circuito cuántico Qiskit con los 8 algoritmos de referencia',
           problem:
-            'Disponer de un conjunto reproducible e inalterado de algoritmos cuánticos reales en Qiskit para evaluar métricas estáticas de calidad y mantenibilidad del software cuántico sin depender de simuladores ni ejecución en hardware.',
+            'Disponer de un conjunto reproducible de algoritmos cuánticos reales para evaluar métricas estáticas de calidad y mantenibilidad sin depender de hardware cuántico.',
           solution:
-            'Repositorio de estudio con 8 algoritmos cuánticos de referencia procedentes de QCRAFT-Scheduler (Bernstein-Vazirani, Deutsch-Jozsa, Grover, Phase Estimation, Shor, Simon, Teleportation y TSP) preparados para herramientas de análisis estático de métricas cuánticas.',
+            'Corpus de 8 algoritmos cuánticos de referencia de QCRAFT-Scheduler (Grover, Shor, Teleportation, TSP, entre otros) preparado para inspección estática en herramientas de calidad cuántica.',
           stack: [
             'Python',
-            'Qiskit',
-            'Circuitos Cuánticos',
+            'IBM Qiskit',
             'Análisis Estático',
             'Calidad del Software'
           ],
@@ -100,21 +95,19 @@
         },
         {
           id: 'red-corporativa-ies-calero',
-          title: 'DisenioRedCorporativa-IESAntonioMariaCalero — Diseño de Red Corporativa',
+          title: 'DisenioRedCorporativa-IESAntonioMariaCalero — Red Corporativa de Alta Disponibilidad',
           image: './assets/projects/red-corporativa-pt.png',
           imageAlt:
             'Topología lógica jerárquica en Cisco Packet Tracer de la red corporativa del IES Antonio María Calero',
           problem:
-            'Diseñar desde cero una infraestructura de red corporativa segura, escalable y de alta disponibilidad para el IES Antonio María Calero (Pozoblanco), segmentando profesorado, alumnado, secretaría, jefatura, cámaras IP, WiFi, gestión y servidores.',
+            'Diseñar una infraestructura de red corporativa segmentada, segura y tolerante a fallos para un centro educativo con múltiples perfiles de usuario y servicios.',
           solution:
-            'Arquitectura jerárquica Top-Down de tres niveles (acceso Cisco 2960, distribución multicapa Cisco 3560 con redundancia HSRP y borde dual Cisco 2911 con NAT y rutas flotantes), 8 VLANs, DHCP Relay, supervisión SNMPv2/NetFlow, presupuesto técnico real y validación completa en Cisco Packet Tracer.',
+            'Arquitectura jerárquica Top-Down de tres niveles con 8 VLANs, redundancia HSRP, DHCP Relay, NAT y supervisión SNMPv2/NetFlow validada íntegramente en Cisco Packet Tracer.',
           stack: [
             'Cisco Packet Tracer',
-            'Redes TCP/IP & VLANs',
-            'HSRP / Alta Disponibilidad',
-            'DHCP & NAT',
-            'SNMPv2 & NetFlow',
-            'Diseño Top-Down'
+            'TCP/IP & VLANs',
+            'HSRP',
+            'DHCP / NAT'
           ],
           repoUrl: 'https://github.com/Rafags04/DisenioRedCorporativa-IESAntonioMariaCalero'
         }
@@ -148,49 +141,42 @@
         }
       ],
       technicalSkills: [
-        'TypeScript & JavaScript (ES6+)',
-        'Python (Flask & Qiskit)',
         'Java',
-        'C# (.NET 9 / WebView2)',
-        'HTML5, CSS3 & WebGL 2.0',
-        'Redes TCP/IP & Cisco PT',
-        'Bases de datos & IndexedDB',
-        'Docker',
+        'Python',
+        'SQL',
         'Git & GitHub',
-        'PWA / Vite'
+        'IBM Qiskit',
+        'TypeScript / JavaScript',
+        'HTML5 & CSS3',
+        'C# (.NET 9)',
+        'Flask & Docker',
+        'Redes TCP/IP & Cisco PT'
       ],
       techCategories: [
         {
-          id: 'languages',
-          group: 'languages',
-          title: 'Lenguajes de Programación',
+          id: 'strengths',
+          group: 'strengths',
+          title: 'Puntos fuertes principales',
           items: [
-            { name: 'Java', context: 'POO · JUnit · Ingeniería del Software (UCLM)', level: 'Avanzado', percent: 85 },
-            { name: 'TypeScript & JavaScript (ES6+)', context: 'DOM · WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Avanzado', percent: 87 },
-            { name: 'HTML5 & CSS3', context: 'Maquetación Semántica · CSS Grid / Flexbox · Responsive', level: 'Avanzado', percent: 88 },
-            { name: 'Python', context: 'Flask · IBM Qiskit · Automatización y Análisis', level: 'Intermedio-Alto', percent: 80 },
-            { name: 'SQL & Bases de Datos', context: 'Diseño Relacional · Consultas · Persistencia Local', level: 'Intermedio-Alto', percent: 76 },
-            { name: 'C# (.NET 9)', context: 'Contenedores Nativos de Escritorio · WinForms · WebView2', level: 'Intermedio', percent: 72 }
+            { name: 'Java', context: 'POO · JUnit · Ingeniería del Software (UCLM)', level: 'Punto fuerte', percent: 88 },
+            { name: 'Python', context: 'IBM Qiskit · Flask · Scripting y Análisis Estático', level: 'Punto fuerte', percent: 85 },
+            { name: 'SQL & Bases de Datos', context: 'Diseño Relacional · Consultas · Persistencia', level: 'Punto fuerte', percent: 82 },
+            { name: 'Git & GitHub', context: 'Control de Versiones · Flujos de Ramas · GitHub Pages', level: 'Punto fuerte', percent: 88 },
+            { name: 'IBM Qiskit', context: 'Circuitos Cuánticos · Mantenibilidad y Métricas Estáticas', level: 'Punto fuerte', percent: 82 }
           ]
         },
         {
-          id: 'frameworks',
-          group: 'tools',
-          title: 'Frameworks, Calidad de Software e I+D',
+          id: 'explored',
+          group: 'explored',
+          title: 'Otras tecnologías utilizadas en proyectos',
           items: [
-            { name: 'IBM Qiskit', context: 'Circuitos Cuánticos · Mantenibilidad y Métricas Estáticas', level: 'Intermedio', percent: 74 },
-            { name: 'JUnit, Maven & JaCoCo', context: 'Testing Unitario · Cobertura de Código · Calidad', level: 'Intermedio-Alto', percent: 78 },
-            { name: 'Flask & Vite (PWA)', context: 'Servidores Web · Service Workers · Apps Offline-First', level: 'Intermedio-Alto', percent: 78 }
-          ]
-        },
-        {
-          id: 'systems',
-          group: 'tools',
-          title: 'Redes, Sistemas y Herramientas',
-          items: [
-            { name: 'Git & GitHub', context: 'Control de Versiones · Flujos de Ramas · GitHub Pages', level: 'Avanzado', percent: 88 },
-            { name: 'Redes TCP/IP & Cisco Packet Tracer', context: 'VLANs · HSRP · DHCP · NAT · SNMPv2 · NetFlow', level: 'Intermedio-Alto', percent: 82 },
-            { name: 'Docker & Entornos Linux', context: 'Contenedores · Despliegue Reproducible', level: 'Intermedio', percent: 70 }
+            { name: 'TypeScript & JavaScript (ES6+)', context: 'WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Uso en proyectos', percent: 72 },
+            { name: 'HTML5 & CSS3', context: 'Maquetación Semántica · CSS Grid / Flexbox · Responsive', level: 'Uso en proyectos', percent: 72 },
+            { name: 'C# (.NET 9)', context: 'Contenedor Nativo de Escritorio · WinForms · WebView2', level: 'Uso en proyectos', percent: 64 },
+            { name: 'Flask & Vite (PWA)', context: 'Apps Web Ligeras · Service Workers · Exportación PDF', level: 'Uso en proyectos', percent: 68 },
+            { name: 'Redes TCP/IP & Cisco Packet Tracer', context: 'VLANs · HSRP · DHCP · NAT · SNMPv2 · NetFlow', level: 'Uso en proyectos', percent: 70 },
+            { name: 'Docker & Linux', context: 'Contenedores · Despliegue Reproducible', level: 'Uso en proyectos', percent: 64 },
+            { name: 'JUnit, Maven & JaCoCo', context: 'Testing Unitario · Cobertura y Calidad del Software', level: 'Uso en proyectos', percent: 70 }
           ]
         }
       ],
@@ -219,7 +205,7 @@
       institution: 'University of Castilla-La Mancha (UCLM)',
       avatar: './assets/profile-rafa.png',
       about:
-        'R&D Staff member at the Alarcos Research Group (since March 2026) and Computer Engineering student at UCLM. Motivated to apply engineering knowledge across professional and technology research environments, eager to keep learning and growing while contributing commitment, responsibility, and strong teamwork.',
+        'R&D Staff member at the Alarcos Research Group (UCLM) since March 2026 and Computer Engineering student in Ciudad Real. My current focus is software engineering and software quality—including quantum software maintainability with IBM Qiskit—while staying curious to explore broader areas of software development through hands-on projects. Core strengths: Java, Python, SQL, Git, and IBM Qiskit.',
       contact: SHARED_CONTACT,
       experience: [
         {
@@ -228,7 +214,7 @@
           period: 'March 2026 - Present',
           badge: 'Current',
           summary:
-            'Contributing to research and technology development in software engineering and software quality at the School of Computer Science in Ciudad Real.',
+            'Research and technology development activities in software engineering and software quality, including static maintainability evaluation of quantum software projects using IBM Qiskit.',
           highlight: true
         }
       ],
@@ -240,36 +226,32 @@
           imageAlt:
             'Running interface of AeroSynth RaceLab Pro featuring the custom WebGL 2.0 3D engine and multimedia compression lab',
           problem:
-            'Unify in a single self-contained native desktop application—without third-party game engines—a real-time 3D driving simulator connected to an engineering workbench for digital video, audio, and telemetry compression.',
+            'Combine a real-time 3D driving simulator and a digital video, audio, and telemetry compression workbench inside a single self-contained desktop app.',
           solution:
-            'Self-contained hybrid desktop app (.NET 9 + WebView2 and TypeScript) featuring a custom WebGL 2.0 3D engine, 19-layer Web Audio API RPM synthesizer, full baseline JPEG video codec (YCbCr, 8×8 DCT, RLE, Huffman), PCM/DPCM/non-uniform audio quantization, SHA-256 verified OTA profiles, and a 28-test automated suite.',
+            'Hybrid desktop application (.NET 9 + WebView2 and TypeScript) featuring a custom WebGL 2.0 engine, Web Audio API synthesis, video/audio codecs (DCT, Huffman, DPCM), SHA-256 OTA updates, and automated tests.',
           stack: [
             'TypeScript',
-            'WebGL 2.0 & Web Audio API',
-            'C# (.NET 9 / WebView2)',
-            'DCT · DPCM · Huffman Codecs',
-            'Web Crypto SHA-256 (OTA)',
-            'Vite & Testing'
+            'WebGL 2.0',
+            'Web Audio API',
+            'C# (.NET 9)'
           ],
           repoUrl: 'https://github.com/Rafags04/LabMultimedia'
         },
         {
           id: 'simulador-pda-permiso-b',
-          title: 'SimuladorPDA-PermisoConduccionB — DGT Driving Exam PDA Simulator (Category B)',
+          title: 'SimuladorPDA-PermisoConduccionB — DGT Evaluation PWA (Category B)',
           image: './assets/projects/simulador-pda.png',
           imageAlt:
             'Live running screenshot of the DGT Category B driving exam PDA simulator',
           problem:
-            'Help driving school instructors quickly log driving faults (minor, major, and disqualifying), maneuver timers, and exam progress from a smartphone during practice lessons, following official DGT assessment rules.',
+            'Help driving instructors quickly log driving faults and timers on mobile during lessons following official DGT exam criteria.',
           solution:
-            'Mobile-first Progressive Web App (PWA) featuring a searchable fault catalog, automatic PASS / FAIL calculation based on official DGT rules, exam & maneuver timers, offline persistence in IndexedDB, PDF report export, and Flask + Docker deployment.',
+            'Offline-capable mobile web app (IndexedDB) with a searchable fault catalog, automatic PASS / FAIL calculation, built-in timers, PDF report export, and Flask + Docker deployment.',
           stack: [
-            'JavaScript (ES6+)',
-            'Vite / PWA',
-            'IndexedDB',
+            'JavaScript',
+            'PWA / IndexedDB',
             'Python (Flask)',
-            'Docker',
-            'HTML5 / CSS3'
+            'Docker'
           ],
           repoUrl: 'https://github.com/Rafags04/SimuladorPDA-PermisoConduccionB'
         },
@@ -280,13 +262,12 @@
           imageAlt:
             'Static analysis workspace and Qiskit quantum circuit across the 8 benchmark quantum algorithms',
           problem:
-            'Provide an unmodified, reproducible corpus of real Qiskit quantum algorithms to evaluate static quantum software quality and maintainability metrics without relying on simulators or quantum hardware execution.',
+            'Provide an unmodified, reproducible corpus of real quantum algorithms to evaluate static quality and maintainability metrics without quantum hardware.',
           solution:
-            'Case study repository featuring 8 reference quantum algorithms sourced from QCRAFT-Scheduler (Bernstein-Vazirani, Deutsch-Jozsa, Grover, Phase Estimation, Shor, Simon, Teleportation, and TSP) prepared for static quantum metrics tools.',
+            'Benchmark suite of 8 reference quantum algorithms from QCRAFT-Scheduler (Grover, Shor, Teleportation, TSP, and more) structured for static quantum software quality inspection.',
           stack: [
             'Python',
-            'Qiskit',
-            'Quantum Circuits',
+            'IBM Qiskit',
             'Static Analysis',
             'Software Quality'
           ],
@@ -294,21 +275,19 @@
         },
         {
           id: 'red-corporativa-ies-calero',
-          title: 'DisenioRedCorporativa-IESAntonioMariaCalero — Corporate Network Design',
+          title: 'DisenioRedCorporativa-IESAntonioMariaCalero — High-Availability Corporate Network',
           image: './assets/projects/red-corporativa-pt.png',
           imageAlt:
             'Hierarchical logical topology in Cisco Packet Tracer for the IES Antonio María Calero corporate network',
           problem:
-            'Design from scratch a secure, scalable, high-availability corporate network infrastructure for IES Antonio María Calero (Pozoblanco), logically segmenting faculty, students, administration, management, IP CCTV, WiFi, network management, and internal servers.',
+            'Design a segmented, secure, and fault-tolerant corporate network infrastructure for an educational center with multiple user profiles and services.',
           solution:
-            'Three-tier Top-Down hierarchical architecture (Cisco 2960 access switches, redundant Cisco 3560 multilayer distribution switches with HSRP load sharing, and dual Cisco 2911 edge routers with NAT and floating static routes), 8 VLANs, DHCP Relay, SNMPv2/NetFlow monitoring, real hardware budget, and full validation in Cisco Packet Tracer.',
+            'Three-tier Top-Down hierarchical architecture with 8 VLANs, HSRP redundancy, DHCP Relay, NAT, and SNMPv2/NetFlow monitoring fully validated in Cisco Packet Tracer.',
           stack: [
             'Cisco Packet Tracer',
             'TCP/IP & VLANs',
-            'HSRP / High Availability',
-            'DHCP & NAT',
-            'SNMPv2 & NetFlow',
-            'Top-Down Design'
+            'HSRP',
+            'DHCP / NAT'
           ],
           repoUrl: 'https://github.com/Rafags04/DisenioRedCorporativa-IESAntonioMariaCalero'
         }
@@ -342,49 +321,42 @@
         }
       ],
       technicalSkills: [
-        'TypeScript & JavaScript (ES6+)',
-        'Python (Flask & Qiskit)',
         'Java',
-        'C# (.NET 9 / WebView2)',
-        'HTML5, CSS3 & WebGL 2.0',
-        'TCP/IP Networks & Cisco PT',
-        'Databases & IndexedDB',
-        'Docker',
+        'Python',
+        'SQL',
         'Git & GitHub',
-        'PWA / Vite'
+        'IBM Qiskit',
+        'TypeScript / JavaScript',
+        'HTML5 & CSS3',
+        'C# (.NET 9)',
+        'Flask & Docker',
+        'TCP/IP Networks & Cisco PT'
       ],
       techCategories: [
         {
-          id: 'languages',
-          group: 'languages',
-          title: 'Programming Languages',
+          id: 'strengths',
+          group: 'strengths',
+          title: 'Core Strengths',
           items: [
-            { name: 'Java', context: 'OOP · JUnit · Software Engineering (UCLM)', level: 'Advanced', percent: 85 },
-            { name: 'TypeScript & JavaScript (ES6+)', context: 'DOM · WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Advanced', percent: 87 },
-            { name: 'HTML5 & CSS3', context: 'Semantic Markup · CSS Grid / Flexbox · Responsive UI', level: 'Advanced', percent: 88 },
-            { name: 'Python', context: 'Flask · IBM Qiskit · Scripting & Analysis', level: 'Upper-Intermediate', percent: 80 },
-            { name: 'SQL & Databases', context: 'Relational Modeling · Queries · Local Persistence', level: 'Upper-Intermediate', percent: 76 },
-            { name: 'C# (.NET 9)', context: 'Native Desktop Containers · WinForms · WebView2', level: 'Intermediate', percent: 72 }
+            { name: 'Java', context: 'OOP · JUnit · Software Engineering (UCLM)', level: 'Core strength', percent: 88 },
+            { name: 'Python', context: 'IBM Qiskit · Flask · Scripting & Static Analysis', level: 'Core strength', percent: 85 },
+            { name: 'SQL & Databases', context: 'Relational Design · Queries · Persistence', level: 'Core strength', percent: 82 },
+            { name: 'Git & GitHub', context: 'Version Control · Branch Workflows · GitHub Pages', level: 'Core strength', percent: 88 },
+            { name: 'IBM Qiskit', context: 'Quantum Circuits · Maintainability & Static Metrics', level: 'Core strength', percent: 82 }
           ]
         },
         {
-          id: 'frameworks',
-          group: 'tools',
-          title: 'Frameworks, Software Quality & R&D',
+          id: 'explored',
+          group: 'explored',
+          title: 'Other Technologies Explored in Projects',
           items: [
-            { name: 'IBM Qiskit', context: 'Quantum Circuits · Maintainability & Static Metrics', level: 'Intermediate', percent: 74 },
-            { name: 'JUnit, Maven & JaCoCo', context: 'Unit Testing · Code Coverage · Software Quality', level: 'Upper-Intermediate', percent: 78 },
-            { name: 'Flask & Vite (PWA)', context: 'Web Servers · Service Workers · Offline-First Apps', level: 'Upper-Intermediate', percent: 78 }
-          ]
-        },
-        {
-          id: 'systems',
-          group: 'tools',
-          title: 'Networks, Systems & Tooling',
-          items: [
-            { name: 'Git & GitHub', context: 'Version Control · Branch Workflows · GitHub Pages', level: 'Advanced', percent: 88 },
-            { name: 'TCP/IP Networks & Cisco Packet Tracer', context: 'VLANs · HSRP · DHCP · NAT · SNMPv2 · NetFlow', level: 'Upper-Intermediate', percent: 82 },
-            { name: 'Docker & Linux Environments', context: 'Containers · Reproducible Deployment', level: 'Intermediate', percent: 70 }
+            { name: 'TypeScript & JavaScript (ES6+)', context: 'WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Project use', percent: 72 },
+            { name: 'HTML5 & CSS3', context: 'Semantic Markup · CSS Grid / Flexbox · Responsive UI', level: 'Project use', percent: 72 },
+            { name: 'C# (.NET 9)', context: 'Native Desktop Containers · WinForms · WebView2', level: 'Project use', percent: 64 },
+            { name: 'Flask & Vite (PWA)', context: 'Lightweight Web Apps · Service Workers · PDF Export', level: 'Project use', percent: 68 },
+            { name: 'TCP/IP Networks & Cisco Packet Tracer', context: 'VLANs · HSRP · DHCP · NAT · SNMPv2 · NetFlow', level: 'Project use', percent: 70 },
+            { name: 'Docker & Linux', context: 'Containers · Reproducible Deployment', level: 'Project use', percent: 64 },
+            { name: 'JUnit, Maven & JaCoCo', context: 'Unit Testing · Code Coverage & Software Quality', level: 'Project use', percent: 70 }
           ]
         }
       ],
@@ -412,7 +384,7 @@
     es: {
       pageTitle: 'Rafael García Sánchez | RafaOS — Portfolio macOS',
       metaDescription:
-        'Portfolio de Rafael García Sánchez: Personal I+D en el Grupo de Investigación Alarcos (UCLM) e Ingeniero Informático en formación. Proyectos en TypeScript, Java, Python, Qiskit, C# (.NET 9) y redes.',
+        'Portfolio de Rafael García Sánchez: Personal I+D en el Grupo de Investigación Alarcos (UCLM) y estudiante de Ingeniería Informática. Puntos fuertes en Java, Python, SQL, Git e IBM Qiskit, además de proyectos web, escritorio y redes.',
       ogLocale: 'es_ES',
       skipLink: 'Saltar al escritorio',
       menuFinder: 'Finder',
@@ -454,8 +426,8 @@
       solutionLabel: 'Solución',
       repoGithubBtn: 'Ver proyecto en GitHub ↗',
       techFilterAll: 'Todas',
-      techFilterLangs: 'Lenguajes',
-      techFilterTools: 'Frameworks y Redes',
+      techFilterStrengths: 'Puntos fuertes',
+      techFilterExplored: 'Otras usadas',
       eduExperienceTitle: 'Experiencia Profesional',
       eduAcademicTitle: 'Formación Académica',
       eduCoursesTitle: 'Certificaciones',
@@ -518,7 +490,7 @@
     en: {
       pageTitle: 'Rafael García Sánchez | RafaOS — macOS Portfolio',
       metaDescription:
-        'Portfolio of Rafael García Sánchez: R&D Staff at the Alarcos Research Group (UCLM) and Computer Engineering student. Projects in TypeScript, Java, Python, Qiskit, C# (.NET 9), and networking.',
+        'Portfolio of Rafael García Sánchez: R&D Staff at the Alarcos Research Group (UCLM) and Computer Engineering student. Core strengths in Java, Python, SQL, Git, and IBM Qiskit, plus web, desktop, and networking projects.',
       ogLocale: 'en_GB',
       skipLink: 'Skip to desktop',
       menuFinder: 'Finder',
@@ -560,8 +532,8 @@
       solutionLabel: 'Solution',
       repoGithubBtn: 'View project on GitHub ↗',
       techFilterAll: 'All',
-      techFilterLangs: 'Languages',
-      techFilterTools: 'Frameworks & Networks',
+      techFilterStrengths: 'Core Strengths',
+      techFilterExplored: 'Explored',
       eduExperienceTitle: 'Professional Experience',
       eduAcademicTitle: 'Academic Background',
       eduCoursesTitle: 'Certifications',
