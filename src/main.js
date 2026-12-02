@@ -1151,6 +1151,9 @@
     const header = document.createElement('div');
     header.className = 'cv-header';
 
+    const headerInfo = document.createElement('div');
+    headerInfo.className = 'cv-header-info';
+
     const nameH3 = document.createElement('h3');
     nameH3.textContent = profile.name;
 
@@ -1164,13 +1167,25 @@
       profile.contact.phone,
       profile.contact.email,
       profile.contact.location,
+      profile.contact.portfolioUrl,
       profile.contact.linkedinHandle || profile.contact.linkedinUrl,
       profile.contact.githubUrl
     ]
       .filter(Boolean)
-      .join(' · ');
+      .join(' | ');
 
-    header.append(nameH3, roleP, contactP);
+    headerInfo.append(nameH3, roleP, contactP);
+    header.appendChild(headerInfo);
+
+    if (profile.avatar) {
+      const photo = document.createElement('img');
+      photo.className = 'cv-photo';
+      photo.src = profile.avatar;
+      photo.alt = '';
+      photo.width = 64;
+      photo.height = 64;
+      header.appendChild(photo);
+    }
     sheet.appendChild(header);
 
     const addSection = (titleText) => {
@@ -1182,25 +1197,6 @@
       sheet.appendChild(sec);
       return sec;
     };
-
-    const aboutSec = addSection(s.cvSecAbout);
-    const aboutP = document.createElement('p');
-    aboutP.textContent = profile.about;
-    aboutSec.appendChild(aboutP);
-
-    if (Array.isArray(profile.experience) && profile.experience.length > 0) {
-      const expSec = addSection(s.cvSecExp);
-      for (const exp of profile.experience) {
-        const item = document.createElement('div');
-        item.className = 'cv-item';
-        const strong = document.createElement('strong');
-        strong.textContent = exp.title;
-        const p = document.createElement('p');
-        p.textContent = `${exp.organization} | ${exp.period}`;
-        item.append(strong, p);
-        expSec.appendChild(item);
-      }
-    }
 
     const eduSec = addSection(s.cvSecEdu);
     for (const edu of profile.academicEducation) {
@@ -1214,14 +1210,34 @@
       eduSec.appendChild(item);
     }
 
+    if (Array.isArray(profile.experience) && profile.experience.length > 0) {
+      const expSec = addSection(s.cvSecExp);
+      for (const exp of profile.experience) {
+        const item = document.createElement('div');
+        item.className = 'cv-item';
+        const strong = document.createElement('strong');
+        strong.textContent = exp.title;
+        const p = document.createElement('p');
+        p.textContent = `${exp.organization} | ${exp.period}`;
+        item.append(strong, p);
+        if (exp.summary) {
+          const sumP = document.createElement('p');
+          sumP.textContent = exp.summary;
+          item.appendChild(sumP);
+        }
+        expSec.appendChild(item);
+      }
+    }
+
     const projSec = addSection(s.cvSecProj);
     for (const p of profile.featuredProjects) {
       const item = document.createElement('div');
       item.className = 'cv-item';
       const strong = document.createElement('strong');
-      strong.textContent = `${p.title} (${p.stack.join(', ')})`;
+      strong.textContent = `${p.title} (${(p.stack || []).slice(0, 3).join(', ')})`;
       const desc = document.createElement('p');
-      desc.textContent = p.solution;
+      const shortSol = String(p.solution || '').split(',')[0].trim();
+      desc.textContent = shortSol.endsWith('.') ? shortSol : `${shortSol}.`;
       const url = document.createElement('p');
       url.className = 'cv-repo-url';
       url.textContent = p.repoUrl;
@@ -1229,23 +1245,25 @@
       projSec.appendChild(item);
     }
 
-    const coursesSec = addSection(s.cvSecCourses);
-    for (const c of profile.complementaryCourses) {
-      const p = document.createElement('p');
-      p.textContent = `• ${c.title} — ${c.provider} | ${c.date}`;
-      coursesSec.appendChild(p);
-    }
-
     const compSec = addSection(s.cvSecComp);
-    const pTech = document.createElement('p');
-    pTech.textContent = `${s.cvLabelTech}: ${profile.technicalSkills.join(' · ')}`;
+    const pStrengths = document.createElement('p');
+    pStrengths.textContent = `${s.cvLabelStrengths}: ${(profile.cvStrengths || []).join(', ')}.`;
+    const pOther = document.createElement('p');
+    pOther.textContent = `${s.cvLabelOtherTech}: ${(profile.cvOtherTech || profile.technicalSkills || []).join(', ')}.`;
     const pSoft = document.createElement('p');
     pSoft.textContent = `${s.cvLabelSoft}: ${profile.softSkills.join(' · ')}`;
     const pLang = document.createElement('p');
     pLang.textContent = `${s.cvLabelLang}: ${profile.languages.map((l) => `${l.name} (${l.level})`).join(' · ')}`;
     const pAdd = document.createElement('p');
     pAdd.textContent = `${s.cvLabelAdd}: ${profile.additionalInfo.join(' · ')}`;
-    compSec.append(pTech, pSoft, pLang, pAdd);
+    compSec.append(pStrengths, pOther, pSoft, pLang, pAdd);
+
+    const coursesSec = addSection(s.cvSecCourses);
+    for (const c of profile.complementaryCourses) {
+      const p = document.createElement('p');
+      p.textContent = `• ${c.title} — ${c.provider} | ${c.date}`;
+      coursesSec.appendChild(p);
+    }
   }
 
   function renderFooter() {

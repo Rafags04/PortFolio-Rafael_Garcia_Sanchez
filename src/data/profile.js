@@ -14,6 +14,7 @@
     linkedinHandle: 'in/rafa-garcía-725b5a367',
     githubUser: 'Rafags04',
     githubUrl: 'https://github.com/Rafags04',
+    portfolioUrl: 'https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/',
     cvPdfUrl: './assets/CV-Rafael-Garcia-Sanchez.pdf'
   };
 
@@ -138,6 +139,12 @@
           provider: 'AQC Lab',
           date: 'Febrero 2026',
           featured: true
+        },
+        {
+          title: 'Programa de Competencias Transversales Universitarias',
+          provider: 'Aula de Competencias Transversales (UCLM)',
+          date: 'Febrero 2025',
+          featured: false
         }
       ],
       technicalSkills: [
@@ -186,6 +193,17 @@
             { name: 'Docker & Entornos Linux', context: 'Contenedores · Despliegue Reproducible', level: 'Intermedio', percent: 70 }
           ]
         }
+      ],
+      cvStrengths: ['Java', 'Python', 'SQL', 'Git / GitHub', 'IBM Qiskit'],
+      cvOtherTech: [
+        'TypeScript / JavaScript',
+        'HTML5 / CSS3',
+        'C# (.NET 9)',
+        'Flask',
+        'Docker',
+        'Linux',
+        'Redes TCP/IP (Cisco Packet Tracer)',
+        'JUnit / Maven'
       ],
       softSkills: ['Trabajo en equipo', 'Resolución de problemas'],
       languages: [
@@ -315,6 +333,12 @@
           provider: 'AQC Lab',
           date: 'February 2026',
           featured: true
+        },
+        {
+          title: 'University Cross-Functional Skills Program',
+          provider: 'Cross-Functional Skills Classroom (UCLM)',
+          date: 'February 2025',
+          featured: false
         }
       ],
       technicalSkills: [
@@ -363,6 +387,17 @@
             { name: 'Docker & Linux Environments', context: 'Containers · Reproducible Deployment', level: 'Intermediate', percent: 70 }
           ]
         }
+      ],
+      cvStrengths: ['Java', 'Python', 'SQL', 'Git / GitHub', 'IBM Qiskit'],
+      cvOtherTech: [
+        'TypeScript / JavaScript',
+        'HTML5 / CSS3',
+        'C# (.NET 9)',
+        'Flask',
+        'Docker',
+        'Linux',
+        'TCP/IP Networks (Cisco Packet Tracer)',
+        'JUnit / Maven'
       ],
       softSkills: ['Teamwork', 'Problem solving'],
       languages: [
@@ -462,13 +497,13 @@
       cvModalOpenPdf: 'Abrir PDF original',
       cvModalPrint: 'Imprimir / Guardar PDF',
       cvModalClose: 'Cerrar',
-      cvSecAbout: 'Sobre mí',
       cvSecExp: 'Experiencia Profesional',
       cvSecEdu: 'Formación Académica',
       cvSecProj: 'Proyectos Destacados',
       cvSecCourses: 'Certificaciones',
       cvSecComp: 'Competencias e Idiomas',
-      cvLabelTech: 'Stack Técnico',
+      cvLabelStrengths: 'Puntos fuertes',
+      cvLabelOtherTech: 'Otras tecnologías utilizadas',
       cvLabelSoft: 'Habilidades',
       cvLabelLang: 'Idiomas',
       cvLabelAdd: 'Disponibilidad',
@@ -568,13 +603,13 @@
       cvModalOpenPdf: 'Open original PDF',
       cvModalPrint: 'Print / Save as PDF',
       cvModalClose: 'Close',
-      cvSecAbout: 'About me',
       cvSecExp: 'Professional Experience',
       cvSecEdu: 'Academic Background',
       cvSecProj: 'Featured Projects',
       cvSecCourses: 'Certifications',
       cvSecComp: 'Skills & Languages',
-      cvLabelTech: 'Technical Stack',
+      cvLabelStrengths: 'Core strengths',
+      cvLabelOtherTech: 'Other technologies explored',
       cvLabelSoft: 'Skills',
       cvLabelLang: 'Languages',
       cvLabelAdd: 'Availability',

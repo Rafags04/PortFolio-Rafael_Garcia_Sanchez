@@ -870,8 +870,10 @@ a:hover {
 .eyebrow { font-family: var(--font-mono); font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--mac-blue); }
 .modal-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; padding: 10px 16px; background: var(--titlebar-bg); border-top: 1px solid var(--titlebar-border); }
 
-.cv-sheet { background: #ffffff; color: #0f172a; padding: 24px; }
-.cv-header { border-bottom: 2px solid #082545; padding-bottom: 12px; margin-bottom: 14px; }
+.cv-sheet { background: #ffffff; color: #0f172a; padding: 24px; font-variant-ligatures: none; font-feature-settings: "liga" 0, "clig" 0; }
+.cv-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 2px solid #082545; padding-bottom: 12px; margin-bottom: 14px; }
+.cv-header-info { min-width: 0; flex: 1; }
+.cv-photo { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 1.5px solid #082545; flex-shrink: 0; }
 .cv-header h3 { font-size: 1.4rem; color: #082545; }
 .cv-role { font-weight: 600; color: #334155; margin-top: 2px; }
 .cv-contact-line { font-size: 0.84rem; color: #475569; margin-top: 5px; word-break: break-word; }
