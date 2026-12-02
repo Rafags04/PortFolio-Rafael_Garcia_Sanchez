@@ -147,3 +147,18 @@ lhr-*.html
 playwright-report/
 test-results/
 chrome-profile*/
+
+# Internal design specs, AI prompts, agent instructions & local drafts
+DESIGN.md
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.cursorrules
+.windsurfrules
+.github/copilot-instructions.md
+*.prompt.md
+PROMPT*.md
+NOTES*.md
+TODO*.md
+linkedin-banner*.png
+cv-*.html
