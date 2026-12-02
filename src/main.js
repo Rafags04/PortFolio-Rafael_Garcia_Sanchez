@@ -1439,12 +1439,12 @@
   function updateThemeButtonLabel() {
     const btn = document.getElementById('btn-theme-toggle');
     if (!btn) return;
-    const isLight = document.documentElement.getAttribute('data-theme') === 'light';
-    const label = isLight ? S().themeToDark : S().themeToLight;
-    btn.setAttribute('aria-pressed', String(isLight));
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    const label = isDark ? S().themeToLight : S().themeToDark;
+    btn.setAttribute('aria-pressed', String(isDark));
     btn.setAttribute('title', label);
     btn.setAttribute('aria-label', label);
-    btn.textContent = isLight ? '🌙' : '☀️';
+    btn.textContent = isDark ? '☀️' : '🌙';
   }
 
   function updateSeoMeta(s) {
@@ -1530,8 +1530,8 @@
     if (!btn) return;
 
     function applyTheme(theme) {
-      if (theme === 'light') {
-        document.documentElement.setAttribute('data-theme', 'light');
+      if (theme === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
       } else {
         document.documentElement.removeAttribute('data-theme');
       }
@@ -1539,7 +1539,7 @@
     }
 
     try {
-      const saved = localStorage.getItem('portfolio_theme');
+      const saved = localStorage.getItem('portfolio_theme_v2');
       if (saved === 'light' || saved === 'dark') {
         applyTheme(saved);
       }
@@ -1548,10 +1548,10 @@
     }
 
     btn.addEventListener('click', () => {
-      const next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       applyTheme(next);
       try {
-        localStorage.setItem('portfolio_theme', next);
+        localStorage.setItem('portfolio_theme_v2', next);
       } catch {
         // Ignorar
       }

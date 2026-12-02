@@ -4,26 +4,66 @@
 
 :root {
   --wallpaper-url: url('./assets/wallpapers/sonoma.svg');
-  --wallpaper-scrim: linear-gradient(180deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.36));
-  --wallpaper: #000000;
+  --wallpaper-scrim: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(0, 0, 0, 0.08));
 
-  --menubar-bg: rgba(0, 0, 0, 0.56);
+  --menubar-bg: rgba(245, 245, 247, 0.72);
+  --menubar-border: rgba(0, 0, 0, 0.08);
+  --dock-bg: rgba(245, 245, 247, 0.56);
+  --dock-border: rgba(255, 255, 255, 0.72);
+
+  --win-bg: rgba(245, 245, 247, 0.78);
+  --win-bg-focused: rgba(255, 255, 255, 0.86);
+  --win-border: rgba(0, 0, 0, 0.09);
+  --win-border-focused: rgba(0, 0, 0, 0.16);
+  --win-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  --win-shadow: 0 14px 36px rgba(0, 0, 0, 0.14);
+  --win-shadow-focused: 0 24px 60px rgba(0, 0, 0, 0.22), 0 0 0 1px rgba(0, 0, 0, 0.05);
+  --product-shadow: 3px 5px 30px rgba(0, 0, 0, 0.22);
+  --titlebar-bg: rgba(255, 255, 255, 0.55);
+  --titlebar-border: rgba(0, 0, 0, 0.08);
+
+  --inset-group: rgba(255, 255, 255, 0.88);
+  --inset-border: rgba(0, 0, 0, 0.08);
+  --seg-track: #e8e8ed;
+  --seg-thumb: #ffffff;
+  --tl-inactive: rgba(29, 29, 31, 0.18);
+
+  --text: #1d1d1f;
+  --text-secondary: #333333;
+  --text-muted: #6e6e73;
+
+  --mac-blue: #0066cc;
+  --mac-blue-solid: #0066cc;
+  --mac-blue-hover: #0071e3;
+  --mac-blue-focus: #0071e3;
+  --spotlight: rgba(0, 102, 204, 0.1);
+
+  --font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-mono: 'SF Mono', ui-monospace, 'Menlo', 'Monaco', 'Cascadia Mono', Consolas, monospace;
+
+  --radius-win: 14px;
+}
+
+:root[data-theme="dark"] {
+  --wallpaper-scrim: linear-gradient(180deg, rgba(0, 0, 0, 0.14), rgba(0, 0, 0, 0.28));
+
+  --menubar-bg: rgba(28, 28, 30, 0.62);
   --menubar-border: rgba(255, 255, 255, 0.14);
-  --dock-bg: rgba(37, 37, 39, 0.68);
+  --dock-bg: rgba(37, 37, 39, 0.56);
   --dock-border: rgba(255, 255, 255, 0.2);
 
-  --win-bg: rgba(37, 37, 39, 0.84);
-  --win-bg-focused: rgba(39, 39, 41, 0.92);
+  --win-bg: rgba(37, 37, 39, 0.76);
+  --win-bg-focused: rgba(39, 39, 41, 0.84);
   --win-border: rgba(255, 255, 255, 0.14);
   --win-border-focused: rgba(255, 255, 255, 0.26);
   --win-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.12);
   --win-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
   --win-shadow-focused: 0 28px 72px rgba(0, 0, 0, 0.64), 0 0 0 1px rgba(255, 255, 255, 0.08);
-  --product-shadow: 3px 5px 30px rgba(0, 0, 0, 0.22);
-  --titlebar-bg: rgba(42, 42, 44, 0.84);
+  --titlebar-bg: rgba(44, 44, 46, 0.72);
   --titlebar-border: rgba(255, 255, 255, 0.11);
 
-  --inset-group: rgba(255, 255, 255, 0.06);
+  --inset-group: rgba(255, 255, 255, 0.07);
   --inset-border: rgba(255, 255, 255, 0.12);
   --seg-track: rgba(0, 0, 0, 0.36);
   --seg-thumb: rgba(255, 255, 255, 0.16);
@@ -38,47 +78,6 @@
   --mac-blue-hover: #0071e3;
   --mac-blue-focus: #0071e3;
   --spotlight: rgba(41, 151, 255, 0.16);
-
-  --font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  --font-mono: 'SF Mono', ui-monospace, 'Menlo', 'Monaco', 'Cascadia Mono', Consolas, monospace;
-
-  --radius-win: 14px;
-}
-
-:root[data-theme="light"] {
-  --wallpaper-scrim: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.16));
-
-  --menubar-bg: rgba(245, 245, 247, 0.78);
-  --menubar-border: #e0e0e0;
-  --dock-bg: rgba(245, 245, 247, 0.72);
-  --dock-border: rgba(255, 255, 255, 0.85);
-
-  --win-bg: rgba(245, 245, 247, 0.88);
-  --win-bg-focused: rgba(255, 255, 255, 0.95);
-  --win-border: #e0e0e0;
-  --win-border-focused: #d2d2d7;
-  --win-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.95);
-  --win-shadow: 0 14px 36px rgba(0, 0, 0, 0.14);
-  --win-shadow-focused: 0 24px 60px rgba(0, 0, 0, 0.22), 0 0 0 1px rgba(0, 0, 0, 0.05);
-  --titlebar-bg: rgba(245, 245, 247, 0.86);
-  --titlebar-border: #e0e0e0;
-
-  --inset-group: #fafafc;
-  --inset-border: #e0e0e0;
-  --seg-track: #e8e8ed;
-  --seg-thumb: #ffffff;
-  --tl-inactive: rgba(29, 29, 31, 0.18);
-
-  --text: #1d1d1f;
-  --text-secondary: #333333;
-  --text-muted: #7a7a7a;
-
-  --mac-blue: #0066cc;
-  --mac-blue-solid: #0066cc;
-  --mac-blue-hover: #0071e3;
-  --mac-blue-focus: #0071e3;
-  --spotlight: rgba(0, 102, 204, 0.1);
 }
 
 *,
@@ -99,8 +98,8 @@ body {
   font-optical-sizing: auto;
   font-feature-settings: 'kern' 1, 'ss03' 1;
   letter-spacing: -0.02em;
-  background-color: #000000;
-  background-image: var(--wallpaper-scrim), var(--wallpaper-url), var(--wallpaper);
+  background-color: #1c1c1e;
+  background-image: var(--wallpaper-scrim), var(--wallpaper-url);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -179,8 +178,8 @@ a:hover {
   min-height: 30px;
   padding: 3px 14px;
   background: var(--menubar-bg);
-  backdrop-filter: blur(26px) saturate(180%);
-  -webkit-backdrop-filter: blur(26px) saturate(180%);
+  backdrop-filter: blur(32px) saturate(200%);
+  -webkit-backdrop-filter: blur(32px) saturate(200%);
   border-bottom: 1px solid var(--menubar-border);
   display: flex;
   align-items: center;
@@ -345,12 +344,12 @@ a:hover {
 
 .desktop-widget {
   background: var(--win-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  backdrop-filter: blur(36px) saturate(195%);
+  -webkit-backdrop-filter: blur(36px) saturate(195%);
   border: 1px solid var(--win-border);
   box-shadow: var(--win-shadow), var(--win-highlight);
-  border-radius: 18px;
-  padding: 16px 18px;
+  border-radius: 22px;
+  padding: 18px 20px;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -367,7 +366,7 @@ a:hover {
   height: 56px;
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid var(--mac-blue);
+  border: 1px solid var(--inset-border);
   flex-shrink: 0;
 }
 
@@ -416,8 +415,8 @@ a:hover {
   min-width: 0;
   border-radius: var(--radius-win);
   background: var(--win-bg);
-  backdrop-filter: blur(28px) saturate(180%);
-  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  backdrop-filter: blur(38px) saturate(195%);
+  -webkit-backdrop-filter: blur(38px) saturate(195%);
   border: 1px solid var(--win-border);
   box-shadow: var(--win-shadow), var(--win-highlight);
   overflow: hidden;
@@ -533,10 +532,10 @@ a:hover {
 }
 
 .mac-window-body {
-  padding: 16px;
+  padding: 20px 22px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
   flex: 1;
   min-width: 0;
   overflow-y: auto;
@@ -551,8 +550,8 @@ a:hover {
   display: inline-flex;
   align-items: center;
   gap: 2px;
-  padding: 2px;
-  border-radius: 8px;
+  padding: 3px;
+  border-radius: 9999px;
   background: var(--seg-track);
   border: 1px solid var(--inset-border);
   flex-shrink: 0;
@@ -567,8 +566,8 @@ a:hover {
   font-family: inherit;
   font-size: 11.5px;
   font-weight: 600;
-  padding: 4px 10px;
-  border-radius: 6px;
+  padding: 4px 12px;
+  border-radius: 9999px;
   cursor: pointer;
   white-space: nowrap;
   transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease, transform 0.12s ease;
@@ -616,10 +615,10 @@ a:hover {
 }
 
 .hero-title {
-  font-size: clamp(1.34rem, 2.3vw, 1.76rem);
-  line-height: 1.14;
+  font-size: clamp(1.48rem, 2.5vw, 1.92rem);
+  line-height: 1.12;
   font-weight: 600;
-  letter-spacing: -0.022em;
+  letter-spacing: -0.028em;
   color: var(--text);
 }
 
@@ -700,11 +699,11 @@ a:hover {
 .project-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2px; }
 
 /* Settings / Education */
-.mac-group-box { background: var(--inset-group); border: 1px solid var(--inset-border); border-radius: 11px; padding: 12px 14px; min-width: 0; }
+.mac-group-box { background: var(--inset-group); border: 1px solid var(--inset-border); border-radius: 16px; padding: 15px 18px; min-width: 0; }
 .mac-section-label { font-family: var(--font-mono); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); margin-bottom: 8px; }
 .settings-section { display: flex; flex-direction: column; }
-.mac-group-list { list-style: none; background: var(--inset-group); border: 1px solid var(--inset-border); border-radius: 11px; overflow: hidden; }
-.settings-row { padding: 10px 14px; display: flex; flex-direction: column; gap: 2px; }
+.mac-group-list { list-style: none; background: var(--inset-group); border: 1px solid var(--inset-border); border-radius: 16px; overflow: hidden; }
+.settings-row { padding: 12px 16px; display: flex; flex-direction: column; gap: 2px; }
 .settings-row + .settings-row { border-top: 1px solid var(--inset-border); }
 .settings-row.is-primary { border-left: 3px solid var(--mac-blue); }
 .settings-row.is-featured { border-left: 3px solid var(--mac-blue); }
@@ -734,7 +733,7 @@ a:hover {
 /* Contacts */
 .contact-window-body { justify-content: space-between; }
 .mac-contact-list { display: flex; flex-direction: column; gap: 10px; }
-.footer-contact-item { display: flex; align-items: center; gap: 10px; padding: 9px 11px; border-radius: 11px; background: var(--inset-group); border: 1px solid var(--inset-border); min-width: 0; }
+.footer-contact-item { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border-radius: 16px; background: var(--inset-group); border: 1px solid var(--inset-border); min-width: 0; }
 .footer-icon-box { width: 30px; height: 30px; border-radius: 8px; background: var(--spotlight); border: 1px solid var(--inset-border); color: var(--mac-blue); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
 .footer-item-value { display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 0.86rem; color: var(--text-secondary); flex: 1; min-width: 0; overflow-wrap: anywhere; }
 .footer-item-value a { color: var(--text); font-weight: 600; text-decoration: none; }
@@ -755,15 +754,15 @@ a:hover {
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 7px 12px;
+  padding: 8px 14px;
   max-width: calc(100vw - 16px);
   overflow: visible;
-  border-radius: 20px;
+  border-radius: 22px;
   background: var(--dock-bg);
-  backdrop-filter: blur(26px) saturate(185%);
-  -webkit-backdrop-filter: blur(26px) saturate(185%);
+  backdrop-filter: blur(34px) saturate(200%);
+  -webkit-backdrop-filter: blur(34px) saturate(200%);
   border: 1px solid var(--dock-border);
-  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.35);
 }
 
 .dock-item {
@@ -827,8 +826,8 @@ a:hover {
   left: 50%;
   transform: translateX(-50%);
   white-space: nowrap;
-  padding: 5px 11px;
-  border-radius: 8px;
+  padding: 5px 13px;
+  border-radius: 9999px;
   background: var(--win-bg-focused);
   backdrop-filter: blur(22px) saturate(180%);
   -webkit-backdrop-filter: blur(22px) saturate(180%);
@@ -1032,7 +1031,7 @@ a:hover {
   .dock-icon {
     width: 46px;
     height: 46px;
-    border-radius: 12px;
+    border-radius: 13px;
   }
 }
 

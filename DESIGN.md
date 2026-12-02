@@ -11,18 +11,18 @@ Especificación de diseño basada en `VoltAgent/awesome-design-md` (`design-md/a
 - **`--mac-blue-focus` (Focus Blue `#0071e3`):** Anillo de foco accesible (`outline: 2px solid`) y hover de botones primarios.
 - **`--mac-blue`:** `#0066cc` en Modo Claro y `#2997ff` (*Sky Link Blue*) en Modo Oscuro para enlaces, etiquetas técnicas y acentos de lectura.
 
-### Superficies y Texto
-| Token | Modo Oscuro (Apple Graphite) | Modo Claro (Apple Parchment / Pure White) | Uso |
+### Superficies y Texto (Modo Claro Apple por defecto en `:root` y Modo Oscuro en `:root[data-theme="dark"]`)
+| Token | Modo Claro por defecto (Apple Parchment / Pure White) | Modo Oscuro (Apple Graphite) | Uso |
 |---|---|---|---|
-| `--menubar-bg` | `rgba(0, 0, 0, 0.56)` (`#000000`) | `rgba(245, 245, 247, 0.78)` (`#f5f5f7`) | Barra de menú superior macOS (`backdrop-filter: blur(20px) saturate(180%)`) |
-| `--win-bg` | `rgba(37, 37, 39, 0.84)` (`#252527`) | `rgba(245, 245, 247, 0.88)` (`#f5f5f7`) | Ventanas flotantes en reposo |
-| `--win-bg-focused` | `rgba(39, 39, 41, 0.92)` (`#272729`) | `rgba(255, 255, 255, 0.95)` (`#ffffff`) | Ventana activa, menús desplegables, Spotlight y modales |
-| `--titlebar-bg` | `rgba(42, 42, 44, 0.84)` (`#2a2a2c`) | `rgba(245, 245, 247, 0.86)` (`#f5f5f7`) | Cabecera de ventana macOS con semáforos |
-| `--inset-group` | `rgba(255, 255, 255, 0.06)` | `#fafafc` (*Pearl Surface*) | Tarjetas interiores, listas agrupadas y botones secundarios |
-| `--inset-border` / `--titlebar-border` | `rgba(255, 255, 255, 0.12)` | `#e0e0e0` (*Hairline*) | Separadores finos de `1px` |
-| `--text` | `#ffffff` (*Body On Dark*) | `#1d1d1f` (*Near-Black Ink*) | Titulares y texto principal |
-| `--text-secondary` | `#cccccc` (*Body Muted*) | `#333333` (*Ink Muted 80*) | Párrafos y descripciones |
-| `--text-muted` | `#98989d` | `#7a7a7a` (*Ink Muted 48*) | Etiquetas de sección y metadatos |
+| `--menubar-bg` | `rgba(245, 245, 247, 0.72)` (`#f5f5f7`) | `rgba(28, 28, 30, 0.62)` | Barra de menú superior macOS (`backdrop-filter: blur(32px) saturate(200%)`) |
+| `--win-bg` | `rgba(245, 245, 247, 0.78)` (`#f5f5f7`) | `rgba(37, 37, 39, 0.76)` (`#252527`) | Ventanas flotantes en reposo con *vibrancy* translúcido |
+| `--win-bg-focused` | `rgba(255, 255, 255, 0.86)` (`#ffffff`) | `rgba(39, 39, 41, 0.84)` (`#272729`) | Ventana activa, menús desplegables, Spotlight y modales |
+| `--titlebar-bg` | `rgba(255, 255, 255, 0.55)` | `rgba(44, 44, 46, 0.72)` | Cabecera de ventana macOS con semáforos |
+| `--inset-group` | `rgba(255, 255, 255, 0.88)` | `rgba(255, 255, 255, 0.07)` | Tarjetas interiores estilo *utility card* y botones secundarios |
+| `--inset-border` / `--titlebar-border` | `rgba(0, 0, 0, 0.08)` (*Hairline*) | `rgba(255, 255, 255, 0.12)` | Separadores finos de `1px` |
+| `--text` | `#1d1d1f` (*Near-Black Ink*) | `#ffffff` (*Body On Dark*) | Titulares y texto principal |
+| `--text-secondary` | `#333333` (*Ink Muted 80*) | `#cccccc` (*Body Muted*) | Párrafos y descripciones |
+| `--text-muted` | `#6e6e73` | `#98989d` | Etiquetas de sección y metadatos |
 
 ---
 
