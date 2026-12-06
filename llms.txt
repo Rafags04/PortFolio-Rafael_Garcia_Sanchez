@@ -1,6 +1,6 @@
 # Rafael García Sánchez — Portfolio Técnico (RafaOS)
 
-> Estudiante del Grado en Ingeniería Informática en la Universidad de Castilla-La Mancha (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026, con interés por seguir explorando distintas áreas de la ingeniería del software a través de proyectos propios.
+> Estudiante de 4.º curso del Grado en Ingeniería Informática en la Escuela Superior de Informática de Ciudad Real (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026, con interés por seguir explorando distintas áreas de la ingeniería del software a través de proyectos propios.
 
 ## URL Canónica
 - Web principal (ES/EN): https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/
@@ -8,16 +8,16 @@
 - Currículum Vitae (PDF ATS): https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/CV-Rafael-Garcia-Sanchez.pdf
 
 ## Formación y Experiencia
-- **Grado en Ingeniería Informática** — Universidad de Castilla-La Mancha (UCLM), Ciudad Real (Septiembre 2022 - Actual).
+- **Grado en Ingeniería Informática (4.º curso)** — Escuela Superior de Informática de Ciudad Real, Universidad de Castilla-La Mancha (UCLM) (Septiembre 2022 - Actual).
 - **Personal I+D** — Grupo de Investigación Alarcos, UCLM (Marzo 2026 - Actual). Investigación y desarrollo en ingeniería y calidad del software, incluyendo análisis estático de mantenibilidad en software cuántico con IBM Qiskit.
 - **Capacitación sobre Calidad del software cuántico** — AQC Lab (Febrero 2026).
 - **Programa de Competencias Transversales Universitarias** — UCLM (Febrero 2025).
 
 ## Proyectos Destacados
-- **LabMultimedia (AeroSynth RaceLab Pro)**: Simulador de conducción 3D y laboratorio multimedia de compresión (DCT, Huffman, DPCM) en aplicación de escritorio con WebGL 2.0 y C# (.NET 9 / WebView2). Repositorio: https://github.com/Rafags04/LabMultimedia
-- **SimuladorPDA-PermisoConduccionB**: Aplicación web móvil offline (IndexedDB) para autoescuelas con cálculo automático APTO / NO APTO según normativa DGT, exportación PDF, Flask y Docker. Repositorio: https://github.com/Rafags04/SimuladorPDA-PermisoConduccionB
-- **qiskit-maintainability-case-study**: Corpus reproducible de 8 algoritmos cuánticos de referencia en IBM Qiskit para análisis estático de mantenibilidad cuántica. Repositorio: https://github.com/Rafags04/qiskit-maintainability-case-study
-- **DisenioRedCorporativa-IESAntonioMariaCalero**: Diseño jerárquico Top-Down de red corporativa de alta disponibilidad (8 VLANs, HSRP, DHCP, NAT, SNMPv2/NetFlow) validado en Cisco Packet Tracer. Repositorio: https://github.com/Rafags04/DisenioRedCorporativa-IESAntonioMariaCalero
+- **AeroSynth RaceLab Pro — Simulador 3D y Laboratorio Multimedia**: Simulador de conducción 3D y laboratorio multimedia de compresión (DCT, Huffman, DPCM) en aplicación de escritorio con WebGL 2.0 y C# (.NET 9 / WebView2). Repositorio: https://github.com/Rafags04/LabMultimedia
+- **Simulador PDA — Evaluación de Examen Práctico DGT (Permiso B)**: Aplicación web móvil offline (IndexedDB) para autoescuelas con cálculo automático APTO / NO APTO según normativa DGT, exportación PDF, Flask y Docker. Repositorio: https://github.com/Rafags04/SimuladorPDA-PermisoConduccionB
+- **Análisis Estático de Mantenibilidad en Software Cuántico (IBM Qiskit)**: Corpus reproducible de 8 algoritmos cuánticos de referencia en IBM Qiskit para análisis estático de mantenibilidad cuántica. Repositorio: https://github.com/Rafags04/qiskit-maintainability-case-study
+- **Diseño de Red Corporativa de Alta Disponibilidad (IES Antonio María Calero)**: Diseño jerárquico Top-Down de red corporativa de alta disponibilidad (8 VLANs, HSRP, DHCP, NAT, SNMPv2/NetFlow) validado en Cisco Packet Tracer. Repositorio: https://github.com/Rafags04/DisenioRedCorporativa-IESAntonioMariaCalero
 
 ## Habilidades Técnicas
 - **Puntos fuertes:** Java, Python, SQL, Git / GitHub, IBM Qiskit.

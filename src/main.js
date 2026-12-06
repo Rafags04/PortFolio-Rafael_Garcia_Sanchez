@@ -479,6 +479,7 @@
     });
 
     window.addEventListener('resize', () => {
+      updateMenubarClock();
       document.querySelectorAll('.mac-window[data-window]').forEach((winEl) => {
         if (winEl.hidden) return;
         const winId = winEl.getAttribute('data-window');
@@ -660,13 +661,11 @@
     if (!clockEl) return;
     const now = new Date();
     const locale = L() === 'en' ? 'en-GB' : 'es-ES';
-    clockEl.textContent = new Intl.DateTimeFormat(locale, {
-      weekday: 'short',
-      day: 'numeric',
-      month: 'short',
-      hour: '2-digit',
-      minute: '2-digit'
-    }).format(now);
+    const compact = window.innerWidth <= 420;
+    const opts = compact
+      ? { hour: '2-digit', minute: '2-digit' }
+      : { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' };
+    clockEl.textContent = new Intl.DateTimeFormat(locale, opts).format(now);
     clockEl.setAttribute('datetime', now.toISOString());
   }
 
@@ -1197,6 +1196,12 @@
       sheet.appendChild(sec);
       return sec;
     };
+
+    const profSec = addSection(s.cvSecProfile);
+    const profP = document.createElement('p');
+    profP.className = 'cv-profile-text';
+    profP.textContent = profile.about;
+    profSec.appendChild(profP);
 
     const eduSec = addSection(s.cvSecEdu);
     for (const edu of profile.academicEducation) {

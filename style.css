@@ -895,6 +895,7 @@ a:hover {
 .cv-section h4 { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; color: #082545; border-bottom: 1px solid #cbd5e1; padding-bottom: 3px; margin-bottom: 8px; }
 .cv-item { margin-bottom: 8px; }
 .cv-item p { font-size: 0.88rem; color: #1e293b; }
+.cv-profile-text { font-size: 0.88rem; color: #1e293b; line-height: 1.45; }
 .cv-repo-url { font-family: var(--font-mono); font-size: 0.78rem !important; color: #0c3b6e !important; word-break: break-all; }
 
 .toast-notification { position: fixed; top: 40px; right: 14px; z-index: 420; background: var(--win-bg-focused); backdrop-filter: blur(26px) saturate(180%); color: var(--text); border: 1px solid var(--win-border-focused); border-radius: 12px; padding: 10px 14px; font-size: 0.84rem; font-weight: 600; box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35); }
@@ -921,6 +922,10 @@ a:hover {
 }
 
 @media (max-width: 520px) {
+  .mac-desktop {
+    padding: 42px 10px 132px;
+  }
+
   .mac-menubar {
     padding: 3px 8px;
     gap: 4px;
@@ -929,7 +934,13 @@ a:hover {
 
   .menubar-left,
   .menubar-right {
-    gap: 4px;
+    gap: 3px;
+  }
+
+  .menubar-app-name {
+    max-width: 96px;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .menubar-item,
@@ -947,25 +958,165 @@ a:hover {
   }
 
   .mac-dock {
-    gap: 3px;
-    padding: 6px 7px;
-    border-radius: 16px;
+    bottom: 8px;
+    width: min(calc(100vw - 16px), 344px);
+    max-width: calc(100vw - 16px);
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 8px;
+    padding: 7px 10px;
+    border-radius: 18px;
+  }
+
+  .dock-item {
+    padding: 0 0 6px;
   }
 
   .dock-icon {
-    width: 27px;
-    height: 27px;
-    border-radius: 8px;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
   }
 
   .dock-icon svg {
-    width: 16px;
-    height: 16px;
+    width: 18px;
+    height: 18px;
   }
 
   .dock-divider {
+    flex: 0 0 100%;
+    width: auto;
+    height: 1px;
+    margin: 0 6px;
+  }
+
+  #dock-cv-btn + .dock-divider {
+    flex: 0 0 1px;
+    width: 1px;
     height: 22px;
-    margin-inline: 1px;
+    margin: 0 1px;
+  }
+
+  .modal-backdrop {
+    padding: 8px;
+    align-items: center;
+  }
+
+  .mac-modal-shell {
+    max-height: calc(100dvh - 16px);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .modal-header .tl-btn {
+    width: 16px;
+    height: 16px;
+    font-size: 11px;
+    background: #ff5f57;
+    border-color: #e0443e;
+    color: rgba(15, 23, 42, 0.85);
+  }
+
+  .modal-header .btn {
+    display: none;
+  }
+
+  .cv-sheet {
+    padding: 14px 13px;
+    overflow-y: auto;
+    flex: 1 1 auto;
+  }
+
+  .cv-header {
+    gap: 10px;
+    align-items: flex-start;
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+  }
+
+  .cv-photo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .cv-header h3 {
+    font-size: 1.12rem;
+    line-height: 1.2;
+  }
+
+  .cv-role {
+    font-size: 0.82rem;
+  }
+
+  .cv-contact-line {
+    font-size: 0.76rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+
+  .cv-section h4 {
+    font-size: 0.82rem;
+  }
+
+  .cv-item p,
+  .cv-profile-text {
+    font-size: 0.82rem;
+  }
+
+  .modal-footer {
+    padding: 8px 10px;
+    gap: 6px;
+    justify-content: stretch;
+  }
+
+  .modal-footer .btn {
+    flex: 1 1 auto;
+    font-size: 0.78rem;
+    padding: 6px 10px;
+    min-height: 32px;
+  }
+}
+
+@media (max-width: 380px) {
+  .mac-menubar {
+    padding: 3px 6px;
+    gap: 3px;
+  }
+
+  .menubar-apple {
+    display: none;
+  }
+
+  .menubar-app-name {
+    max-width: 72px;
+    font-size: 11.5px;
+  }
+
+  .menubar-item,
+  .menubar-icon-btn {
+    padding: 2px 4px;
+    font-size: 11px;
+  }
+
+  .menubar-pill-btn {
+    padding: 1px 5px;
+    font-size: 10.5px;
+  }
+
+  .menubar-clock {
+    font-size: 10.5px;
+  }
+}
+
+@media (max-width: 340px) {
+  .mac-dock {
+    gap: 5px 6px;
+    padding: 6px 8px;
+  }
+
+  .dock-icon {
+    width: 32px;
+    height: 32px;
   }
 }
 

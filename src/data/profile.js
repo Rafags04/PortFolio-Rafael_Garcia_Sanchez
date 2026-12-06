@@ -21,11 +21,11 @@
   const PROFILES = {
     es: {
       name: 'Rafael García Sánchez',
-      role: 'Personal I+D en Grupo Alarcos · Estudiante de Ingeniería Informática',
-      institution: 'Universidad de Castilla-La Mancha (UCLM)',
+      role: 'Estudiante de 4.º curso del Grado en Ingeniería Informática (ESI Ciudad Real, UCLM) · Personal I+D en Grupo Alarcos',
+      institution: 'Escuela Superior de Informática (ESI) · UCLM',
       avatar: './assets/profile-rafa.png',
       about:
-        'Personal de I+D en el Grupo de Investigación Alarcos (UCLM) desde marzo de 2026 y estudiante del Grado en Ingeniería Informática en Ciudad Real. Centro mi trabajo en la ingeniería y calidad del software —incluyendo análisis estático y mantenibilidad en software cuántico—, pero tengo curiosidad por seguir conociendo otras ramas del desarrollo mediante proyectos variados. Mis puntos fuertes están en Java, Python, SQL, Git e IBM Qiskit.',
+        'Estudiante de 4.º curso del Grado en Ingeniería Informática en la Escuela Superior de Informática de Ciudad Real (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026. Centro mi trabajo en la ingeniería y calidad del software —incluyendo análisis estático y mantenibilidad en software cuántico—, manteniendo curiosidad por explorar otras áreas del desarrollo mediante proyectos variados. Mis puntos fuertes están en Java, Python, SQL, Git e IBM Qiskit.',
       contact: SHARED_CONTACT,
       experience: [
         {
@@ -41,7 +41,7 @@
       featuredProjects: [
         {
           id: 'lab-multimedia-aerosynth',
-          title: 'LabMultimedia — AeroSynth RaceLab Pro (Simulador 3D y Laboratorio Multimedia)',
+          title: 'AeroSynth RaceLab Pro — Simulador 3D y Laboratorio Multimedia',
           image: './assets/projects/lab-multimedia.png',
           imageAlt:
             'Interfaz de AeroSynth RaceLab Pro con simulador 3D en WebGL 2.0 y laboratorio de compresión multimedia',
@@ -59,7 +59,7 @@
         },
         {
           id: 'simulador-pda-permiso-b',
-          title: 'SimuladorPDA-PermisoConduccionB — PWA de Evaluación DGT (Permiso B)',
+          title: 'Simulador PDA — Evaluación de Examen Práctico DGT (Permiso B)',
           image: './assets/projects/simulador-pda.png',
           imageAlt:
             'Captura real en ejecución del Simulador PDA de examen práctico del permiso B',
@@ -77,7 +77,7 @@
         },
         {
           id: 'qiskit-maintainability-case-study',
-          title: 'qiskit-maintainability-case-study — Análisis Estático de Mantenibilidad Cuántica',
+          title: 'Análisis Estático de Mantenibilidad en Software Cuántico (IBM Qiskit)',
           image: './assets/projects/qiskit-case-study.png',
           imageAlt:
             'Vista del caso de estudio de análisis estático y circuito cuántico Qiskit con los 8 algoritmos de referencia',
@@ -95,7 +95,7 @@
         },
         {
           id: 'red-corporativa-ies-calero',
-          title: 'DisenioRedCorporativa-IESAntonioMariaCalero — Red Corporativa de Alta Disponibilidad',
+          title: 'Diseño de Red Corporativa de Alta Disponibilidad (IES Antonio María Calero)',
           image: './assets/projects/red-corporativa-pt.png',
           imageAlt:
             'Topología lógica jerárquica en Cisco Packet Tracer de la red corporativa del IES Antonio María Calero',
@@ -114,8 +114,8 @@
       ],
       academicEducation: [
         {
-          title: 'Grado en Ingeniería Informática',
-          institution: 'Universidad de Castilla-La Mancha',
+          title: 'Grado en Ingeniería Informática (4.º curso)',
+          institution: 'Escuela Superior de Informática de Ciudad Real · Universidad de Castilla-La Mancha (UCLM)',
           period: 'Septiembre 2022 - Actual',
           highlight: true
         },
@@ -201,11 +201,11 @@
 
     en: {
       name: 'Rafael García Sánchez',
-      role: 'R&D Staff at Alarcos Group · Computer Engineering Student',
-      institution: 'University of Castilla-La Mancha (UCLM)',
+      role: '4th-Year Computer Engineering Student (ESI Ciudad Real, UCLM) · R&D Staff at Alarcos Group',
+      institution: 'School of Computer Science (ESI) · UCLM',
       avatar: './assets/profile-rafa.png',
       about:
-        'R&D Staff member at the Alarcos Research Group (UCLM) since March 2026 and Computer Engineering student in Ciudad Real. My current focus is software engineering and software quality—including quantum software maintainability with IBM Qiskit—while staying curious to explore broader areas of software development through hands-on projects. Core strengths: Java, Python, SQL, Git, and IBM Qiskit.',
+        '4th-year Computer Engineering student at the School of Computer Science (ESI) in Ciudad Real (UCLM) and R&D Staff member at the Alarcos Research Group since March 2026. My focus is software engineering and software quality—including static maintainability analysis in quantum software—while staying curious to explore broader areas of software development through hands-on projects. Core strengths: Java, Python, SQL, Git, and IBM Qiskit.',
       contact: SHARED_CONTACT,
       experience: [
         {
@@ -221,7 +221,7 @@
       featuredProjects: [
         {
           id: 'lab-multimedia-aerosynth',
-          title: 'LabMultimedia — AeroSynth RaceLab Pro (3D Simulator & Multimedia Lab)',
+          title: 'AeroSynth RaceLab Pro — 3D Driving Simulator & Multimedia Lab',
           image: './assets/projects/lab-multimedia.png',
           imageAlt:
             'Running interface of AeroSynth RaceLab Pro featuring the custom WebGL 2.0 3D engine and multimedia compression lab',
@@ -239,7 +239,7 @@
         },
         {
           id: 'simulador-pda-permiso-b',
-          title: 'SimuladorPDA-PermisoConduccionB — DGT Evaluation PWA (Category B)',
+          title: 'DGT Driving Exam PDA Simulator — Offline Evaluation PWA (Category B)',
           image: './assets/projects/simulador-pda.png',
           imageAlt:
             'Live running screenshot of the DGT Category B driving exam PDA simulator',
@@ -257,7 +257,7 @@
         },
         {
           id: 'qiskit-maintainability-case-study',
-          title: 'qiskit-maintainability-case-study — Quantum Maintainability Static Analysis',
+          title: 'Quantum Software Maintainability Static Analysis (IBM Qiskit)',
           image: './assets/projects/qiskit-case-study.png',
           imageAlt:
             'Static analysis workspace and Qiskit quantum circuit across the 8 benchmark quantum algorithms',
@@ -275,7 +275,7 @@
         },
         {
           id: 'red-corporativa-ies-calero',
-          title: 'DisenioRedCorporativa-IESAntonioMariaCalero — High-Availability Corporate Network',
+          title: 'High-Availability Corporate Network Design (IES Antonio María Calero)',
           image: './assets/projects/red-corporativa-pt.png',
           imageAlt:
             'Hierarchical logical topology in Cisco Packet Tracer for the IES Antonio María Calero corporate network',
@@ -294,8 +294,8 @@
       ],
       academicEducation: [
         {
-          title: "Bachelor's Degree in Computer Engineering",
-          institution: 'University of Castilla-La Mancha (UCLM)',
+          title: "Bachelor's Degree in Computer Engineering (4th Year)",
+          institution: 'School of Computer Science (ESI), Ciudad Real · University of Castilla-La Mancha (UCLM)',
           period: 'September 2022 - Present',
           highlight: true
         },
@@ -384,7 +384,7 @@
     es: {
       pageTitle: 'Rafael García Sánchez | RafaOS — Portfolio macOS',
       metaDescription:
-        'Portfolio de Rafael García Sánchez: Personal I+D en el Grupo de Investigación Alarcos (UCLM) y estudiante de Ingeniería Informática. Puntos fuertes en Java, Python, SQL, Git e IBM Qiskit, además de proyectos web, escritorio y redes.',
+        'Portfolio de Rafael García Sánchez: estudiante de 4.º curso del Grado en Ingeniería Informática (ESI Ciudad Real, UCLM) y Personal I+D en el Grupo de Investigación Alarcos. Puntos fuertes en Java, Python, SQL, Git e IBM Qiskit.',
       ogLocale: 'es_ES',
       skipLink: 'Saltar al escritorio',
       menuFinder: 'Finder',
@@ -410,13 +410,13 @@
       winExpTitle: 'Experiencia Laboral — Rafael García',
       winEduTitle: 'Formación Académica y Certificaciones',
       winTechTitle: 'Tecnologías y Dominio',
-      winContactTitle: 'Contactos — Rafael García',
+      winContactTitle: 'Contacto — Rafael García',
       appAboutName: 'Sobre mí',
       appProjectsName: 'Proyectos',
       appExpName: 'Experiencia',
       appEduName: 'Formación',
       appTechName: 'Tecnologías',
-      appContactName: 'Contactos',
+      appContactName: 'Contacto',
       winClose: 'Cerrar ventana',
       winMinimize: 'Minimizar al Dock',
       winZoom: 'Ampliar / Restaurar ventana',
@@ -444,7 +444,7 @@
       dockExp: 'Experiencia Laboral',
       dockEdu: 'Formación',
       dockTech: 'Tecnologías',
-      dockContact: 'Contactos',
+      dockContact: 'Contacto',
       dockCv: 'Vista Previa CV',
       dockLinkedin: 'LinkedIn',
       dockGithubProfile: 'GitHub (@Rafags04)',
@@ -469,6 +469,7 @@
       cvModalOpenPdf: 'Abrir PDF original',
       cvModalPrint: 'Imprimir / Guardar PDF',
       cvModalClose: 'Cerrar',
+      cvSecProfile: 'Perfil Profesional',
       cvSecExp: 'Experiencia Profesional',
       cvSecEdu: 'Formación Académica',
       cvSecProj: 'Proyectos Destacados',
@@ -490,7 +491,7 @@
     en: {
       pageTitle: 'Rafael García Sánchez | RafaOS — macOS Portfolio',
       metaDescription:
-        'Portfolio of Rafael García Sánchez: R&D Staff at the Alarcos Research Group (UCLM) and Computer Engineering student. Core strengths in Java, Python, SQL, Git, and IBM Qiskit, plus web, desktop, and networking projects.',
+        'Portfolio of Rafael García Sánchez: 4th-year Computer Engineering student (ESI Ciudad Real, UCLM) and R&D Staff at the Alarcos Research Group. Core strengths in Java, Python, SQL, Git, and IBM Qiskit.',
       ogLocale: 'en_GB',
       skipLink: 'Skip to desktop',
       menuFinder: 'Finder',
@@ -516,13 +517,13 @@
       winExpTitle: 'Work Experience — Rafael García',
       winEduTitle: 'Academic Education & Certifications',
       winTechTitle: 'Technologies & Proficiency',
-      winContactTitle: 'Contacts — Rafael García',
+      winContactTitle: 'Contact — Rafael García',
       appAboutName: 'About Me',
       appProjectsName: 'Projects',
       appExpName: 'Experience',
       appEduName: 'Education',
       appTechName: 'Technologies',
-      appContactName: 'Contacts',
+      appContactName: 'Contact',
       winClose: 'Close window',
       winMinimize: 'Minimize to Dock',
       winZoom: 'Zoom / Restore window',
@@ -550,7 +551,7 @@
       dockExp: 'Work Experience',
       dockEdu: 'Education',
       dockTech: 'Technologies',
-      dockContact: 'Contacts',
+      dockContact: 'Contact',
       dockCv: 'CV Preview',
       dockLinkedin: 'LinkedIn',
       dockGithubProfile: 'GitHub (@Rafags04)',
@@ -575,6 +576,7 @@
       cvModalOpenPdf: 'Open original PDF',
       cvModalPrint: 'Print / Save as PDF',
       cvModalClose: 'Close',
+      cvSecProfile: 'Professional Profile',
       cvSecExp: 'Professional Experience',
       cvSecEdu: 'Academic Background',
       cvSecProj: 'Featured Projects',
