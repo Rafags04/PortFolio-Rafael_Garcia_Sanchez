@@ -3,7 +3,7 @@
    ========================================================================== */
 
 :root {
-  --wallpaper-url: url('./assets/wallpapers/sonoma.svg');
+  --wallpaper-url: url('./assets/wallpapers/alpine.svg');
   --wallpaper-scrim: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(0, 0, 0, 0.08));
 
   --menubar-bg: rgba(245, 245, 247, 0.72);

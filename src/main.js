@@ -7,11 +7,11 @@
   if (typeof Portfolio.getProfile !== 'function' || typeof Portfolio.getStrings !== 'function') return;
 
   const WALLPAPERS = {
+    alpine: 'wpAlpine',
+    studio: 'wpStudio',
     'big-sur': 'wpBigSur',
-    sequoia: 'wpSequoia',
     monterey: 'wpMonterey',
-    mojave: 'wpMojave',
-    sonoma: 'wpSonoma'
+    mojave: 'wpMojave'
   };
 
   const state = {
@@ -509,15 +509,16 @@
      ICONOS DEL ESCRITORIO, DOCK, MENÚ VENTANA Y FONDOS DE MAC
      ------------------------------------------------------------------------ */
   function setWallpaper(wallpaperId, announce = false) {
-    const validId = Object.prototype.hasOwnProperty.call(WALLPAPERS, wallpaperId) ? wallpaperId : 'big-sur';
-    document.documentElement.style.setProperty('--wallpaper-url', `url('./assets/wallpapers/${validId}.svg')`);
+    const validId = Object.prototype.hasOwnProperty.call(WALLPAPERS, wallpaperId) ? wallpaperId : 'alpine';
+    const ext = 'svg';
+    document.documentElement.style.setProperty('--wallpaper-url', `url('./assets/wallpapers/${validId}.${ext}')`);
 
     document.querySelectorAll('#wallpaper-dropdown [data-wallpaper]').forEach((btn) => {
       btn.classList.toggle('is-active', btn.getAttribute('data-wallpaper') === validId);
     });
 
     try {
-      localStorage.setItem('portfolio_wallpaper', validId);
+      localStorage.setItem('portfolio_wallpaper_v2', validId);
     } catch {
       // Ignorar
     }
@@ -646,9 +647,9 @@
       });
     });
 
-    let initialWp = 'sonoma';
+    let initialWp = 'alpine';
     try {
-      const savedWp = localStorage.getItem('portfolio_wallpaper');
+      const savedWp = localStorage.getItem('portfolio_wallpaper_v2');
       if (savedWp && WALLPAPERS[savedWp]) initialWp = savedWp;
     } catch {
       // Ignorar

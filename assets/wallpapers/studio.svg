@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="stBase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1326"/>
+      <stop offset="48%" stop-color="#14284b"/>
+      <stop offset="100%" stop-color="#081020"/>
+    </linearGradient>
+    <radialGradient id="stHalo" cx="0.62" cy="0.44" r="0.54">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.38"/>
+      <stop offset="52%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0b1326" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="stWarm" cx="0.22" cy="0.18" r="0.42">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stFacetA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="stFacetB" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="stFacetC" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1200" fill="url(#stBase)"/>
+  <rect width="1920" height="1200" fill="url(#stHalo)"/>
+  <rect width="1920" height="1200" fill="url(#stWarm)"/>
+
+  <!-- Clean geometric architectural glass prisms (no waves) -->
+  <polygon points="0,0 1180,0 760,1200 0,1200" fill="url(#stFacetA)"/>
+  <polygon points="940,0 1920,0 1920,860 1280,1200 620,1200" fill="url(#stFacetB)"/>
+  <polygon points="480,0 1460,0 1920,420 1920,1200 960,1200" fill="url(#stFacetC)"/>
+  <polygon points="1220,0 1920,0 1920,1200 840,1200" fill="#071224" fill-opacity="0.34"/>
+
+  <!-- Subtle crisp architectural hairlines -->
+  <g stroke="#e0f2fe" stroke-opacity="0.14" stroke-width="1.5">
+    <line x1="1180" y1="0" x2="760" y2="1200"/>
+    <line x1="940" y1="0" x2="620" y2="1200"/>
+    <line x1="1460" y1="0" x2="1920" y2="420"/>
+    <line x1="1220" y1="0" x2="840" y2="1200"/>
+  </g>
+</svg>

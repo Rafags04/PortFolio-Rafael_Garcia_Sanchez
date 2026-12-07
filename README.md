@@ -4,7 +4,7 @@ Portfolio interactivo estilo **macOS Sequoia / Sonoma** construido con **HTML5 +
 
 ## Características principales
 - **Arranque limpio de escritorio macOS:** todas las aplicaciones inician minimizadas como al encender el Mac, mostrando únicamente el widget de bienvenida estilo macOS Sonoma y el Dock flotante inferior (sin iconos en el escritorio).
-- **Barra de menú superior fija:** muestra la app activa (`Finder`, `Sobre mí`, etc.), menús **Ventana** (`Ordenar en mosaico`, `Mostrar todas`, `Minimizar todas`, `Descargar CV.pdf`) y **Fondo** para elegir entre **5 fondos de estilo macOS** (`Sonoma` por defecto, `Big Sur`, `Sequoia`, `Monterey` y `Mojave`), además de **Spotlight (`⌘K`)**, selector `EN / ES`, aspecto **Oscuro / Claro** y reloj en vivo.
+- **Barra de menú superior fija:** muestra la app activa (`Finder`, `Sobre mí`, etc.), menús **Ventana** (`Ordenar en mosaico`, `Mostrar todas`, `Minimizar todas`, `Descargar CV.pdf`) y **Fondo** para elegir entre **5 fondos de estilo macOS** (`Alpine` por defecto, `Apple Studio`, `Big Sur`, `Monterey` y `Mojave`), además de **Spotlight (`⌘K`)**, selector `EN / ES`, aspecto **Oscuro / Claro** y reloj en vivo.
 - **Dock interactivo con etiquetas flotantes y contactos ampliados:** al pasar el ratón sobre cualquier icono aparece su etiqueta flotante (`Sobre mí`, `Proyectos`, `Experiencia Laboral`, `Formación`, `Tecnologías`, `Contactos`, etc.) y junto a **LinkedIn** incluye accesos directos a **GitHub**, **Teléfono** y **Email**. Las 6 ventanas se pueden **arrastrar libremente**, **redimensionar** desde la esquina inferior derecha, minimizar al Dock (`–`), cerrar (`×`) o ampliar (`+` / doble clic en barra).
 - **Catálogo informativo de proyectos:** tarjetas técnicas claras orientadas a empresas para cada repositorio público (`LabMultimedia`, `SimuladorPDA-PermisoConduccionB`, `qiskit-maintainability-case-study` y `DisenioRedCorporativa-IESAntonioMariaCalero`), con descripción del problema resuelto, arquitectura implementada, stack tecnológico y enlace directo a GitHub.
 
@@ -32,9 +32,9 @@ PortFolio-Rafael_Garcia_Sanchez/
 │   │   ├── qiskit-case-study.png        # Vista del caso de estudio y circuito Qiskit
 │   │   └── red-corporativa-pt.png       # Topología lógica real en Cisco Packet Tracer
 │   └── wallpapers/                      # 5 fondos integrados estilo macOS
-│       ├── sonoma.svg
+│       ├── alpine.svg
+│       ├── studio.svg
 │       ├── big-sur.svg
-│       ├── sequoia.svg
 │       ├── monterey.svg
 │       └── mojave.svg
 └── src/

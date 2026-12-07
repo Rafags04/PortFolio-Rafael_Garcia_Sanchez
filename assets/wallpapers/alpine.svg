@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="alSky" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#1e3a6e"/>
+      <stop offset="34%" stop-color="#4b7ec4"/>
+      <stop offset="62%" stop-color="#a8c9e8"/>
+      <stop offset="80%" stop-color="#f6dcc4"/>
+    </linearGradient>
+    <radialGradient id="alSun" cx="0.28" cy="0.46" r="0.42">
+      <stop offset="0%" stop-color="#fff4db" stop-opacity="0.72"/>
+      <stop offset="48%" stop-color="#f9dcb8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a8c9e8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="alSunRock" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8ebe0"/>
+      <stop offset="52%" stop-color="#d9c5b8"/>
+      <stop offset="100%" stop-color="#c6a99a"/>
+    </linearGradient>
+    <linearGradient id="alMidRock" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e5d3c5"/>
+      <stop offset="100%" stop-color="#a5897e"/>
+    </linearGradient>
+    <linearGradient id="alShadeRock" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a3f66"/>
+      <stop offset="100%" stop-color="#1b2b4a"/>
+    </linearGradient>
+    <linearGradient id="alDeepShade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#354f7d"/>
+      <stop offset="100%" stop-color="#16233d"/>
+    </linearGradient>
+    <linearGradient id="alLake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a3154"/>
+      <stop offset="50%" stop-color="#132541"/>
+      <stop offset="100%" stop-color="#0b1629"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crisp alpine sky -->
+  <rect width="1920" height="1200" fill="url(#alSky)"/>
+  <rect width="1920" height="1200" fill="url(#alSun)"/>
+
+  <!-- Distant atmospheric range (strictly angular polygons) -->
+  <polygon points="-40,820 210,595 450,715 730,520 980,685 1290,545 1560,660 1830,575 1960,650 1960,820 -40,820" fill="#5574a8" opacity="0.65"/>
+  <polygon points="120,820 410,635 640,740 890,590 1160,730 1440,605 1750,720 1960,645 1960,820" fill="#3f5d91" opacity="0.72"/>
+
+  <!-- Left-mid granite peak -->
+  <polygon points="210,820 520,445 555,820" fill="url(#alMidRock)"/>
+  <polygon points="520,445 780,820 555,820" fill="url(#alShadeRock)"/>
+  <polygon points="520,445 435,548 532,535" fill="#ffffff" opacity="0.9"/>
+  <polygon points="520,445 602,562 532,535" fill="#9fb6da" opacity="0.55"/>
+
+  <!-- Central-right tall granite cathedral peak -->
+  <polygon points="620,820 1070,285 1135,515 1030,820" fill="url(#alSunRock)"/>
+  <polygon points="1070,285 1475,820 1030,820 1135,515" fill="url(#alShadeRock)"/>
+  <polygon points="825,820 1015,540 1080,655 965,820" fill="url(#alMidRock)"/>
+  <polygon points="1015,540 1215,820 965,820 1080,655" fill="url(#alDeepShade)"/>
+  <polygon points="1070,285 955,422 1035,405 1085,442" fill="#ffffff" opacity="0.95"/>
+  <polygon points="1070,285 1168,414 1085,442" fill="#b7cae6" opacity="0.62"/>
+
+  <!-- Far-right faceted alpine massif -->
+  <polygon points="1220,820 1560,365 1615,595 1480,820" fill="url(#alSunRock)"/>
+  <polygon points="1560,365 1960,795 1960,820 1480,820 1615,595" fill="url(#alShadeRock)"/>
+  <polygon points="1560,365 1475,478 1565,465" fill="#ffffff" opacity="0.92"/>
+  <polygon points="1560,365 1648,478 1565,465" fill="#9fb6da" opacity="0.52"/>
+
+  <!-- Foreground crisp faceted foothills -->
+  <polygon points="-40,820 140,615 340,820" fill="#2c4166"/>
+  <polygon points="140,615 260,820 340,820" fill="#182742"/>
+  <polygon points="1635,820 1840,565 1960,695 1960,820" fill="#25395c"/>
+
+  <!-- Mirror alpine lake -->
+  <rect x="0" y="820" width="1920" height="380" fill="url(#alLake)"/>
+  <polygon points="210,820 520,1085 780,820" fill="#6b89b8" opacity="0.22"/>
+  <polygon points="620,820 1070,1195 1475,820" fill="#9fb9dd" opacity="0.24"/>
+  <polygon points="1220,820 1560,1145 1960,820" fill="#7c9ac6" opacity="0.2"/>
+  <g stroke="#d6e6fa" stroke-opacity="0.16" stroke-width="1.5">
+    <line x1="0" y1="821" x2="1920" y2="821"/>
+    <line x1="180" y1="860" x2="1460" y2="860"/>
+    <line x1="420" y1="908" x2="1680" y2="908"/>
+    <line x1="120" y1="966" x2="1190" y2="966"/>
+    <line x1="680" y1="1032" x2="1810" y2="1032"/>
+  </g>
+
+  <!-- Dark geometric pine silhouettes on left & right shoreline -->
+  <g fill="#0a1a24">
+    <polygon points="0,1200 0,880 58,955 110,855 170,965 225,885 290,995 360,925 430,1045 480,1200"/>
+    <polygon points="1920,1200 1920,875 1855,950 1795,860 1730,965 1670,890 1605,1000 1530,935 1455,1055 1390,1200"/>
+  </g>
+  <g fill="#102833" opacity="0.88">
+    <polygon points="60,1200 115,910 175,1200"/>
+    <polygon points="180,1200 245,935 310,1200"/>
+    <polygon points="1615,1200 1680,935 1745,1200"/>
+    <polygon points="1740,1200 1810,900 1880,1200"/>
+  </g>
+</svg>
