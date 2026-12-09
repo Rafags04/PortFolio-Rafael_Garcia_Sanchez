@@ -25,7 +25,7 @@
       institution: 'Escuela Superior de Informática (ESI) · UCLM',
       avatar: './assets/profile-rafa.png',
       about:
-        'Estudiante de 4.º curso del Grado en Ingeniería Informática en la Escuela Superior de Informática de Ciudad Real (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026. Centro mi trabajo en la ingeniería y calidad del software —incluyendo análisis estático y mantenibilidad en software cuántico—, manteniendo curiosidad por explorar otras áreas del desarrollo mediante proyectos variados. Mis puntos fuertes están en Java, Python, SQL, Git e IBM Qiskit.',
+        'Estudiante de 4.º curso del Grado en Ingeniería Informática en la Escuela Superior de Informática de Ciudad Real (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026. Centro mi trabajo en la ingeniería y calidad del software —incluyendo análisis estático y mantenibilidad en software cuántico—, manteniendo curiosidad por explorar otras áreas del desarrollo mediante proyectos variados. Trabajo principalmente con Python, TypeScript/JavaScript, Git e IBM Qiskit, además de C# (.NET 9), Flask, Docker y redes TCP/IP.',
       contact: SHARED_CONTACT,
       experience: [
         {
@@ -141,12 +141,10 @@
         }
       ],
       technicalSkills: [
-        'Java',
         'Python',
-        'SQL',
+        'TypeScript / JavaScript',
         'Git & GitHub',
         'IBM Qiskit',
-        'TypeScript / JavaScript',
         'HTML5 & CSS3',
         'C# (.NET 9)',
         'Flask & Docker',
@@ -158,9 +156,8 @@
           group: 'strengths',
           title: 'Puntos fuertes principales',
           items: [
-            { name: 'Java', context: 'POO · JUnit · Ingeniería del Software (UCLM)', level: 'Punto fuerte', percent: 88 },
             { name: 'Python', context: 'IBM Qiskit · Flask · Scripting y Análisis Estático', level: 'Punto fuerte', percent: 85 },
-            { name: 'SQL & Bases de Datos', context: 'Diseño Relacional · Consultas · Persistencia', level: 'Punto fuerte', percent: 82 },
+            { name: 'TypeScript & JavaScript (ES6+)', context: 'WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Punto fuerte', percent: 82 },
             { name: 'Git & GitHub', context: 'Control de Versiones · Flujos de Ramas · GitHub Pages', level: 'Punto fuerte', percent: 88 },
             { name: 'IBM Qiskit', context: 'Circuitos Cuánticos · Mantenibilidad y Métricas Estáticas', level: 'Punto fuerte', percent: 82 }
           ]
@@ -170,26 +167,22 @@
           group: 'explored',
           title: 'Otras tecnologías utilizadas en proyectos',
           items: [
-            { name: 'TypeScript & JavaScript (ES6+)', context: 'WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Uso en proyectos', percent: 72 },
-            { name: 'HTML5 & CSS3', context: 'Maquetación Semántica · CSS Grid / Flexbox · Responsive', level: 'Uso en proyectos', percent: 72 },
-            { name: 'C# (.NET 9)', context: 'Contenedor Nativo de Escritorio · WinForms · WebView2', level: 'Uso en proyectos', percent: 64 },
-            { name: 'Flask & Vite (PWA)', context: 'Apps Web Ligeras · Service Workers · Exportación PDF', level: 'Uso en proyectos', percent: 68 },
-            { name: 'Redes TCP/IP & Cisco Packet Tracer', context: 'VLANs · HSRP · DHCP · NAT · SNMPv2 · NetFlow', level: 'Uso en proyectos', percent: 70 },
-            { name: 'Docker & Linux', context: 'Contenedores · Despliegue Reproducible', level: 'Uso en proyectos', percent: 64 },
-            { name: 'JUnit, Maven & JaCoCo', context: 'Testing Unitario · Cobertura y Calidad del Software', level: 'Uso en proyectos', percent: 70 }
+            { name: 'HTML5 & CSS3', context: 'Maquetación Semántica · CSS Grid / Flexbox · Responsive', level: 'Uso en proyectos', percent: 76 },
+            { name: 'C# (.NET 9)', context: 'Contenedor Nativo de Escritorio · WinForms · WebView2', level: 'Uso en proyectos', percent: 66 },
+            { name: 'Flask & Vite (PWA)', context: 'Apps Web Ligeras · Service Workers · Exportación PDF', level: 'Uso en proyectos', percent: 70 },
+            { name: 'Redes TCP/IP & Cisco Packet Tracer', context: 'VLANs · HSRP · DHCP · NAT · SNMPv2 · NetFlow', level: 'Uso en proyectos', percent: 72 },
+            { name: 'Docker', context: 'Contenedores · Despliegue Reproducible', level: 'Uso en proyectos', percent: 66 }
           ]
         }
       ],
-      cvStrengths: ['Java', 'Python', 'SQL', 'Git / GitHub', 'IBM Qiskit'],
+      cvStrengths: ['Python', 'TypeScript / JavaScript', 'Git / GitHub', 'IBM Qiskit'],
       cvOtherTech: [
-        'TypeScript / JavaScript',
         'HTML5 / CSS3',
         'C# (.NET 9)',
-        'Flask',
+        'WebGL 2.0 / Web Audio API',
+        'Flask / Vite (PWA)',
         'Docker',
-        'Linux',
-        'Redes TCP/IP (Cisco Packet Tracer)',
-        'JUnit / Maven'
+        'Redes TCP/IP (Cisco Packet Tracer)'
       ],
       softSkills: ['Trabajo en equipo', 'Resolución de problemas'],
       languages: [
@@ -205,7 +198,7 @@
       institution: 'School of Computer Science (ESI) · UCLM',
       avatar: './assets/profile-rafa.png',
       about:
-        '4th-year Computer Engineering student at the School of Computer Science (ESI) in Ciudad Real (UCLM) and R&D Staff member at the Alarcos Research Group since March 2026. My focus is software engineering and software quality—including static maintainability analysis in quantum software—while staying curious to explore broader areas of software development through hands-on projects. Core strengths: Java, Python, SQL, Git, and IBM Qiskit.',
+        '4th-year Computer Engineering student at the School of Computer Science (ESI) in Ciudad Real (UCLM) and R&D Staff member at the Alarcos Research Group since March 2026. My focus is software engineering and software quality—including static maintainability analysis in quantum software—while staying curious to explore broader areas of software development through hands-on projects. I work mainly with Python, TypeScript/JavaScript, Git, and IBM Qiskit, alongside C# (.NET 9), Flask, Docker, and TCP/IP networking.',
       contact: SHARED_CONTACT,
       experience: [
         {
@@ -321,12 +314,10 @@
         }
       ],
       technicalSkills: [
-        'Java',
         'Python',
-        'SQL',
+        'TypeScript / JavaScript',
         'Git & GitHub',
         'IBM Qiskit',
-        'TypeScript / JavaScript',
         'HTML5 & CSS3',
         'C# (.NET 9)',
         'Flask & Docker',
@@ -338,9 +329,8 @@
           group: 'strengths',
           title: 'Core Strengths',
           items: [
-            { name: 'Java', context: 'OOP · JUnit · Software Engineering (UCLM)', level: 'Core strength', percent: 88 },
             { name: 'Python', context: 'IBM Qiskit · Flask · Scripting & Static Analysis', level: 'Core strength', percent: 85 },
-            { name: 'SQL & Databases', context: 'Relational Design · Queries · Persistence', level: 'Core strength', percent: 82 },
+            { name: 'TypeScript & JavaScript (ES6+)', context: 'WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Core strength', percent: 82 },
             { name: 'Git & GitHub', context: 'Version Control · Branch Workflows · GitHub Pages', level: 'Core strength', percent: 88 },
             { name: 'IBM Qiskit', context: 'Quantum Circuits · Maintainability & Static Metrics', level: 'Core strength', percent: 82 }
           ]
@@ -350,26 +340,22 @@
           group: 'explored',
           title: 'Other Technologies Explored in Projects',
           items: [
-            { name: 'TypeScript & JavaScript (ES6+)', context: 'WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Project use', percent: 72 },
-            { name: 'HTML5 & CSS3', context: 'Semantic Markup · CSS Grid / Flexbox · Responsive UI', level: 'Project use', percent: 72 },
-            { name: 'C# (.NET 9)', context: 'Native Desktop Containers · WinForms · WebView2', level: 'Project use', percent: 64 },
-            { name: 'Flask & Vite (PWA)', context: 'Lightweight Web Apps · Service Workers · PDF Export', level: 'Project use', percent: 68 },
-            { name: 'TCP/IP Networks & Cisco Packet Tracer', context: 'VLANs · HSRP · DHCP · NAT · SNMPv2 · NetFlow', level: 'Project use', percent: 70 },
-            { name: 'Docker & Linux', context: 'Containers · Reproducible Deployment', level: 'Project use', percent: 64 },
-            { name: 'JUnit, Maven & JaCoCo', context: 'Unit Testing · Code Coverage & Software Quality', level: 'Project use', percent: 70 }
+            { name: 'HTML5 & CSS3', context: 'Semantic Markup · CSS Grid / Flexbox · Responsive UI', level: 'Project use', percent: 76 },
+            { name: 'C# (.NET 9)', context: 'Native Desktop Containers · WinForms · WebView2', level: 'Project use', percent: 66 },
+            { name: 'Flask & Vite (PWA)', context: 'Lightweight Web Apps · Service Workers · PDF Export', level: 'Project use', percent: 70 },
+            { name: 'TCP/IP Networks & Cisco Packet Tracer', context: 'VLANs · HSRP · DHCP · NAT · SNMPv2 · NetFlow', level: 'Project use', percent: 72 },
+            { name: 'Docker', context: 'Containers · Reproducible Deployment', level: 'Project use', percent: 66 }
           ]
         }
       ],
-      cvStrengths: ['Java', 'Python', 'SQL', 'Git / GitHub', 'IBM Qiskit'],
+      cvStrengths: ['Python', 'TypeScript / JavaScript', 'Git / GitHub', 'IBM Qiskit'],
       cvOtherTech: [
-        'TypeScript / JavaScript',
         'HTML5 / CSS3',
         'C# (.NET 9)',
-        'Flask',
+        'WebGL 2.0 / Web Audio API',
+        'Flask / Vite (PWA)',
         'Docker',
-        'Linux',
-        'TCP/IP Networks (Cisco Packet Tracer)',
-        'JUnit / Maven'
+        'TCP/IP Networks (Cisco Packet Tracer)'
       ],
       softSkills: ['Teamwork', 'Problem solving'],
       languages: [
@@ -384,7 +370,7 @@
     es: {
       pageTitle: 'Rafael García Sánchez | RafaOS — Portfolio macOS',
       metaDescription:
-        'Portfolio de Rafael García Sánchez: estudiante de 4.º curso del Grado en Ingeniería Informática (ESI Ciudad Real, UCLM) y Personal I+D en el Grupo de Investigación Alarcos. Puntos fuertes en Java, Python, SQL, Git e IBM Qiskit.',
+        'Portfolio de Rafael García Sánchez: estudiante de 4.º curso del Grado en Ingeniería Informática (ESI Ciudad Real, UCLM) y Personal I+D en el Grupo de Investigación Alarcos. Proyectos con Python, TypeScript/JavaScript, Git, IBM Qiskit, C# .NET 9 y redes.',
       ogLocale: 'es_ES',
       skipLink: 'Saltar al escritorio',
       menuFinder: 'Finder',
@@ -491,7 +477,7 @@
     en: {
       pageTitle: 'Rafael García Sánchez | RafaOS — macOS Portfolio',
       metaDescription:
-        'Portfolio of Rafael García Sánchez: 4th-year Computer Engineering student (ESI Ciudad Real, UCLM) and R&D Staff at the Alarcos Research Group. Core strengths in Java, Python, SQL, Git, and IBM Qiskit.',
+        'Portfolio of Rafael García Sánchez: 4th-year Computer Engineering student (ESI Ciudad Real, UCLM) and R&D Staff at the Alarcos Research Group. Projects with Python, TypeScript/JavaScript, Git, IBM Qiskit, C# .NET 9, and networking.',
       ogLocale: 'en_GB',
       skipLink: 'Skip to desktop',
       menuFinder: 'Finder',
