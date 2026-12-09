@@ -1182,8 +1182,8 @@
       photo.className = 'cv-photo';
       photo.src = profile.avatar;
       photo.alt = '';
-      photo.width = 64;
-      photo.height = 64;
+      photo.width = 86;
+      photo.height = 86;
       header.appendChild(photo);
     }
     sheet.appendChild(header);

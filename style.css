@@ -882,7 +882,7 @@ a:hover {
 .cv-sheet { background: #ffffff; color: #0f172a; padding: 24px; font-variant-ligatures: none; font-feature-settings: "liga" 0, "clig" 0; }
 .cv-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 2px solid #082545; padding-bottom: 12px; margin-bottom: 14px; }
 .cv-header-info { min-width: 0; flex: 1; }
-.cv-photo { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 1.5px solid #082545; flex-shrink: 0; }
+.cv-photo { width: 86px; height: 86px; border-radius: 50%; object-fit: cover; border: 1.5px solid #082545; flex-shrink: 0; }
 .cv-header h3 { font-size: 1.4rem; color: #082545; }
 .cv-role { font-weight: 600; color: #334155; margin-top: 2px; }
 .cv-contact-line { font-size: 0.84rem; color: #475569; margin-top: 5px; word-break: break-word; }
@@ -1024,8 +1024,8 @@ a:hover {
   }
 
   .cv-photo {
-    width: 48px;
-    height: 48px;
+    width: 64px;
+    height: 64px;
   }
 
   .cv-header h3 {
