@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="calClip">
+      <rect x="6" y="6" width="116" height="116" rx="26"/>
+    </clipPath>
+    <linearGradient id="calBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eaedf2"/>
+    </linearGradient>
+    <linearGradient id="calTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff5b52"/>
+      <stop offset="100%" stop-color="#e0201b"/>
+    </linearGradient>
+    <linearGradient id="calRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#calClip)">
+    <rect x="6" y="6" width="116" height="116" fill="url(#calBody)"/>
+    <rect x="6" y="6" width="116" height="34" fill="url(#calTop)"/>
+    <line x1="6" y1="40" x2="122" y2="40" stroke="#b91612" stroke-width="1.2"/>
+    <text x="64" y="30" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1.5">MAR</text>
+    <text x="64" y="99" text-anchor="middle" fill="#1d1d1f" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif" font-size="60" font-weight="600" letter-spacing="-2">26</text>
+  </g>
+  <rect x="6.6" y="6.6" width="114.8" height="114.8" rx="25.4" fill="none" stroke="url(#calRim)" stroke-width="1.2"/>
+</svg>

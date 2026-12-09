@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bkBg" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#ffb830"/>
+      <stop offset="52%" stop-color="#ff8008"/>
+      <stop offset="100%" stop-color="#ee5100"/>
+    </linearGradient>
+    <linearGradient id="bkLeft" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="82%" stop-color="#f7f7f9"/>
+      <stop offset="100%" stop-color="#dcdce2"/>
+    </linearGradient>
+    <linearGradient id="bkRight" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#d8d9e0"/>
+      <stop offset="22%" stop-color="#f4f5f8"/>
+      <stop offset="100%" stop-color="#e9eaef"/>
+    </linearGradient>
+    <linearGradient id="bkRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#bkBg)"/>
+  <rect x="6.6" y="6.6" width="114.8" height="114.8" rx="25.4" fill="none" stroke="url(#bkRim)" stroke-width="1.2"/>
+
+  <!-- Subtle book base shadow -->
+  <path d="M23 44 C 41 37, 56 41, 64 47 C 72 41, 87 37, 105 44 L 105 94 C 87 86, 72 90, 64 96 C 56 90, 41 86, 23 94 Z" fill="#9a2f00" fill-opacity="0.28" transform="translate(0, 3)"/>
+
+  <!-- Left open page -->
+  <path d="M23 41 C 41 34, 56 38, 64 45 L 64 92 C 56 85, 41 82, 23 89 Z" fill="url(#bkLeft)"/>
+  <!-- Right open page -->
+  <path d="M64 45 C 72 38, 87 34, 105 41 L 105 89 C 87 82, 72 85, 64 92 Z" fill="url(#bkRight)"/>
+  <!-- Bottom page thickness highlight -->
+  <path d="M23 89 C 41 82, 56 85, 64 92 C 72 85, 87 82, 105 89 L 105 93 C 87 86, 72 89, 64 96 C 56 89, 41 86, 23 93 Z" fill="#cfd2dc"/>
+  <!-- Center spine crease -->
+  <line x1="64" y1="45" x2="64" y2="92" stroke="#b9bcc8" stroke-width="1.5"/>
+</svg>

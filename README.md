@@ -26,6 +26,7 @@ PortFolio-Rafael_Garcia_Sanchez/
 │   ├── CV-Rafael-Garcia-Sanchez.pdf     # CV oficial descargable
 │   ├── og-preview.png                   # Tarjeta social Open Graph / Twitter (1200×630)
 │   ├── profile-rafa.png                 # Retrato de perfil (356×357)
+│   ├── icons/                           # 11 iconos nativos estilo macOS del Dock
 │   ├── projects/
 │   │   ├── lab-multimedia.png           # Captura de AeroSynth RaceLab Pro (LabMultimedia)
 │   │   ├── simulador-pda.png            # Captura del simulador PDA DGT

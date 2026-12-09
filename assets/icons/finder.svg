@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="fnClip">
+      <rect x="6" y="6" width="116" height="116" rx="26"/>
+    </clipPath>
+    <linearGradient id="fnBlue" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#45c8ff"/>
+      <stop offset="55%" stop-color="#1b86fa"/>
+      <stop offset="100%" stop-color="#1061d9"/>
+    </linearGradient>
+    <linearGradient id="fnWhite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dde5f0"/>
+    </linearGradient>
+    <linearGradient id="fnRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#fnClip)">
+    <rect x="6" y="6" width="116" height="116" fill="url(#fnWhite)"/>
+    <!-- Subtle shadow cast by nose onto right face -->
+    <path d="M68 6 C 60 32, 57 52, 56 68 L 71 71 L 68 92 C 68 105, 72 115, 77 122 L 6 122 L 6 6 Z" fill="#000000" fill-opacity="0.09"/>
+    <!-- Classic curved Finder blue left face with nose -->
+    <path d="M64 6 C 56 32, 53 52, 52 67 L 67 69.5 L 64 91 C 64 105, 68 115, 73 122 L 6 122 L 6 6 Z" fill="url(#fnBlue)"/>
+    <!-- Eyes -->
+    <rect x="33" y="39" width="7.5" height="17" rx="3.75" fill="#172235"/>
+    <rect x="86.5" y="39" width="7.5" height="17" rx="3.75" fill="#172235"/>
+    <!-- Wide friendly Finder smile -->
+    <path d="M31 80.5 C 43 97, 85 97, 97 80.5" fill="none" stroke="#172235" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <rect x="6.6" y="6.6" width="114.8" height="114.8" rx="25.4" fill="none" stroke="url(#fnRim)" stroke-width="1.2"/>
+</svg>

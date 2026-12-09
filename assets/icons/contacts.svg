@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <clipPath id="ctClip">
+      <rect x="6" y="6" width="116" height="116" rx="26"/>
+    </clipPath>
+    <linearGradient id="ctCover" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#f6efe5"/>
+      <stop offset="60%" stop-color="#e6dacb"/>
+      <stop offset="100%" stop-color="#d2c1ae"/>
+    </linearGradient>
+    <linearGradient id="ctSpine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#543e2f"/>
+      <stop offset="65%" stop-color="#6e5340"/>
+      <stop offset="100%" stop-color="#3c2a1e"/>
+    </linearGradient>
+    <linearGradient id="ctEmb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b7665"/>
+      <stop offset="100%" stop-color="#6b5647"/>
+    </linearGradient>
+    <linearGradient id="ctRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#ctClip)">
+    <!-- Leather cover -->
+    <rect x="6" y="6" width="116" height="116" fill="url(#ctCover)"/>
+
+    <!-- Colorful right-edge macOS address book index tabs -->
+    <rect x="108" y="6" width="14" height="29" fill="#2d95f7"/>
+    <rect x="108" y="35" width="14" height="29" fill="#34c759"/>
+    <rect x="108" y="64" width="14" height="29" fill="#ff9f0a"/>
+    <rect x="108" y="93" width="14" height="29" fill="#ff3b30"/>
+    <line x1="108" y1="6" x2="108" y2="122" stroke="#000000" stroke-opacity="0.14" stroke-width="1.5"/>
+
+    <!-- Dark leather spine along left side -->
+    <rect x="6" y="6" width="22" height="116" fill="url(#ctSpine)"/>
+    <line x1="28" y1="6" x2="28" y2="122" stroke="#ffffff" stroke-opacity="0.32" stroke-width="1.2"/>
+
+    <!-- Debossed subtle highlight & dark taupe person emblem -->
+    <g transform="translate(68 65)" fill="#ffffff" fill-opacity="0.45">
+      <circle cx="0" cy="-12" r="13.5"/>
+      <path d="M-24 27 C -24 10, 24 10, 24 27 Z"/>
+    </g>
+    <g transform="translate(68 64)" fill="url(#ctEmb)">
+      <circle cx="0" cy="-12" r="13.5"/>
+      <path d="M-24 27 C -24 10, 24 10, 24 27 Z"/>
+    </g>
+  </g>
+  <rect x="6.6" y="6.6" width="114.8" height="114.8" rx="25.4" fill="none" stroke="url(#ctRim)" stroke-width="1.2"/>
+</svg>

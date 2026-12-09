@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="mlBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4bc4ff"/>
+      <stop offset="52%" stop-color="#228ef7"/>
+      <stop offset="100%" stop-color="#1761ea"/>
+    </linearGradient>
+    <linearGradient id="mlEnv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e8edf5"/>
+    </linearGradient>
+    <linearGradient id="mlFlap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f2f5fa"/>
+    </linearGradient>
+    <linearGradient id="mlRim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.54"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#mlBg)"/>
+  <rect x="6.6" y="6.6" width="114.8" height="114.8" rx="25.4" fill="none" stroke="url(#mlRim)" stroke-width="1.2"/>
+
+  <!-- Envelope ambient drop shadow -->
+  <rect x="21" y="40" width="86" height="54" rx="7" fill="#093a96" fill-opacity="0.28"/>
+
+  <!-- Main 3D envelope body -->
+  <rect x="21" y="37" width="86" height="54" rx="7" fill="url(#mlEnv)"/>
+
+  <!-- Bottom fold creases -->
+  <path d="M23.5 89 L54 63 C 59 58.8, 69 58.8, 74 63 L 104.5 89" fill="none" stroke="#c3cde0" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Top envelope flap shadow & crisp white flap -->
+  <path d="M22.5 39 L64 72.5 L105.5 39 Z" fill="#1752ba" fill-opacity="0.16" transform="translate(0, 2.2)"/>
+  <path d="M22.5 38.5 C 23.5 37.5, 25 37, 27 37 L101 37 C 103 37, 104.5 37.5, 105.5 38.5 L 67.5 68 C 65.5 69.6, 62.5 69.6, 60.5 68 Z" fill="url(#mlFlap)"/>
+</svg>

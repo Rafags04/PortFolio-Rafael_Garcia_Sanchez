@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="flBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87daff"/>
+      <stop offset="100%" stop-color="#48b3f5"/>
+    </linearGradient>
+    <linearGradient id="flFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#76d3ff"/>
+      <stop offset="12%" stop-color="#5cc5ff"/>
+      <stop offset="100%" stop-color="#228ef2"/>
+    </linearGradient>
+    <linearGradient id="flBevel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0b5fb8" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <!-- Back folder plate with classic macOS tab -->
+  <path d="M10 29 C 10 21.5, 15.5 16, 23 16 L 44 16 C 48.5 16, 51.5 18, 54.5 21.5 L 58.5 26 C 60.5 28.2, 63 29.5, 66.5 29.5 L 106 29.5 C 112.5 29.5, 118 35, 118 41.5 L 118 98 C 118 105.5, 112.5 111, 105 111 L 23 111 C 15.5 111, 10 105.5, 10 98 Z" fill="url(#flBack)"/>
+  <!-- Fold seam shadow -->
+  <rect x="10" y="34" width="108" height="10" rx="5" fill="#176bc4" fill-opacity="0.22"/>
+  <!-- Front glossy folder flap -->
+  <rect x="8" y="36" width="112" height="76" rx="13" fill="url(#flFront)"/>
+  <rect x="8.6" y="36.6" width="110.8" height="74.8" rx="12.4" fill="none" stroke="url(#flBevel)" stroke-width="1.2"/>
+  <!-- Subtle embossed code symbol inside folder -->
+  <g fill="none" stroke="#b9e6ff" stroke-opacity="0.6" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(0, 1.2)">
+    <polyline points="50,65 39,74 50,83"/>
+    <polyline points="78,65 89,74 78,83"/>
+    <line x1="68" y1="62" x2="60" y2="86"/>
+  </g>
+  <g fill="none" stroke="#1268c2" stroke-opacity="0.72" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="50,65 39,74 50,83"/>
+    <polyline points="78,65 89,74 78,83"/>
+    <line x1="68" y1="62" x2="60" y2="86"/>
+  </g>
+</svg>
