@@ -22,7 +22,6 @@
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="apple-touch-icon" href="./assets/profile-rafa.png">
 
-  <!-- Open Graph / Social Media & LinkedIn / SEM -->
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="RafaOS — Rafael García Sánchez">
   <meta property="og:title" content="Rafael García Sánchez | RafaOS — Portfolio macOS">
@@ -38,7 +37,6 @@
   <meta property="profile:last_name" content="García Sánchez">
   <meta property="profile:username" content="Rafags04">
 
-  <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Rafael García Sánchez | RafaOS — Portfolio macOS">
   <meta name="twitter:description" content="Portfolio de Rafael García Sánchez: estudiante de 4.º curso del Grado en Ingeniería Informática (ESI Ciudad Real, UCLM) y Personal I+D en el Grupo de Investigación Alarcos. Puntos fuertes en Java, Python, SQL, Maven, TypeScript/JavaScript, Git e IBM Qiskit.">
@@ -50,7 +48,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css">
 
-  <!-- Datos Estructurados Schema.org (JSON-LD) para Rich Snippets SEO -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -167,7 +164,6 @@
   }
   </script>
 
-  <!-- Scripts diferidos ordenados: funcionan en local (file://) y en GitHub Pages -->
   <script defer src="./src/data/profile.js"></script>
   <script defer src="./src/modules/modal.js"></script>
   <script defer src="./src/modules/marketing.js"></script>
@@ -176,9 +172,6 @@
 <body>
   <a class="skip-link" href="#desktop-stage" data-i18n="skipLink">Saltar al escritorio</a>
 
-  <!-- ================================================================
-       BARRA DE MENÚ SUPERIOR ESTILO macOS
-       ================================================================ -->
   <header class="mac-menubar">
     <div class="menubar-left">
       <span class="menubar-apple" aria-hidden="true">
@@ -235,11 +228,7 @@
     </div>
   </header>
 
-  <!-- ================================================================
-       ESCRITORIO macOS LIMPIO AL ARRANQUE + VENTANAS FLOTANTES LIBRES
-       ================================================================ -->
   <main id="desktop-stage" class="mac-desktop">
-    <!-- Capa base del escritorio: Widget Sonoma limpio (accesos en el Dock) -->
     <div id="desktop-home" class="desktop-home">
       <section id="desktop-welcome-widget" class="desktop-widget" aria-label="Resumen de escritorio">
         <div class="widget-head">
@@ -260,7 +249,6 @@
       </section>
     </div>
 
-    <!-- VENTANA 1: SOBRE MÍ (INICIALMENTE MINIMIZADA AL DOCK) -->
     <section id="win-about" class="mac-window" data-window="about" aria-labelledby="hero-name" hidden>
       <header class="mac-titlebar">
         <div class="traffic-lights">
@@ -320,7 +308,6 @@
       <div class="mac-resize-handle" aria-hidden="true"></div>
     </section>
 
-    <!-- VENTANA 2: PROYECTOS (INICIALMENTE MINIMIZADA AL DOCK) -->
     <section id="win-projects" class="mac-window" data-window="projects" aria-labelledby="win-projects-title" hidden>
       <header class="mac-titlebar">
         <div class="traffic-lights">
@@ -338,7 +325,6 @@
       <div class="mac-resize-handle" aria-hidden="true"></div>
     </section>
 
-    <!-- VENTANA 3: EXPERIENCIA LABORAL (INICIALMENTE MINIMIZADA AL DOCK) -->
     <section id="win-experience" class="mac-window" data-window="experience" aria-labelledby="win-exp-title" hidden>
       <header class="mac-titlebar">
         <div class="traffic-lights">
@@ -364,7 +350,6 @@
       <div class="mac-resize-handle" aria-hidden="true"></div>
     </section>
 
-    <!-- VENTANA 4: FORMACIÓN ACADÉMICA Y CERTIFICACIONES (INICIALMENTE MINIMIZADA AL DOCK) -->
     <section id="win-education" class="mac-window" data-window="education" aria-labelledby="win-edu-title" hidden>
       <header class="mac-titlebar">
         <div class="traffic-lights">
@@ -395,7 +380,6 @@
       <div class="mac-resize-handle" aria-hidden="true"></div>
     </section>
 
-    <!-- VENTANA 4: TECNOLOGÍAS Y NIVELES (INICIALMENTE MINIMIZADA AL DOCK) -->
     <section id="win-tech" class="mac-window" data-window="tech" aria-labelledby="win-tech-title" hidden>
       <header class="mac-titlebar">
         <div class="traffic-lights">
@@ -417,7 +401,6 @@
       <div class="mac-resize-handle" aria-hidden="true"></div>
     </section>
 
-    <!-- VENTANA 5: CONTACTO (INICIALMENTE MINIMIZADA AL DOCK) -->
     <section id="win-contact" class="mac-window" data-window="contact" aria-labelledby="win-contact-title" hidden>
       <header class="mac-titlebar">
         <div class="traffic-lights">
@@ -439,9 +422,6 @@
     </section>
   </main>
 
-  <!-- ================================================================
-       DOCK FLOTANTE INFERIOR ESTILO macOS
-       ================================================================ -->
   <nav id="mac-dock" class="mac-dock" aria-label="Dock">
     <button type="button" class="dock-item" data-dock-target="about" data-i18n-aria="dockAbout" aria-label="Sobre mí">
       <span class="dock-tooltip" data-i18n="dockAbout">Sobre mí</span>
@@ -559,9 +539,6 @@
     </a>
   </nav>
 
-  <!-- ================================================================
-       SPOTLIGHT SEARCH (⌘K)
-       ================================================================ -->
   <div id="spotlight-modal" class="modal-backdrop spotlight-backdrop" role="dialog" aria-modal="true" aria-label="Spotlight" hidden>
     <div class="spotlight-shell">
       <div class="spotlight-input-row">
@@ -582,9 +559,6 @@
     </div>
   </div>
 
-  <!-- ================================================================
-       VISTA PREVIA.APP: CV IMPRIMIBLE
-       ================================================================ -->
   <div id="cv-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title" hidden>
     <div class="modal-dialog mac-modal-shell">
       <header class="modal-header mac-titlebar no-print">
@@ -613,10 +587,8 @@
     </div>
   </div>
 
-  <!-- Centro de Notificaciones macOS -->
   <div id="toast-notification" class="toast-notification" role="status" aria-live="polite" hidden></div>
 
-  <!-- Contenido semántico indexable para rastreadores sin JavaScript -->
   <noscript>
     <section aria-label="Resumen profesional de Rafael García Sánchez">
       <h1>Rafael García Sánchez — Estudiante de 4.º curso de Ingeniería Informática (ESI Ciudad Real, UCLM) y Personal I+D en Grupo Alarcos</h1>
