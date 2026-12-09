@@ -20,8 +20,8 @@
 - **Diseño de Red Corporativa de Alta Disponibilidad (IES Antonio María Calero)**: Diseño jerárquico Top-Down de red corporativa de alta disponibilidad (8 VLANs, HSRP, DHCP, NAT, SNMPv2/NetFlow) validado en Cisco Packet Tracer. Repositorio: https://github.com/Rafags04/DisenioRedCorporativa-IESAntonioMariaCalero
 
 ## Habilidades Técnicas
-- **Puntos fuertes:** Python, TypeScript / JavaScript, Git / GitHub, IBM Qiskit.
-- **Otras tecnologías utilizadas en proyectos:** HTML5 / CSS3, C# (.NET 9), WebGL 2.0 / Web Audio API, Flask / Vite (PWA), Docker, Redes TCP/IP (Cisco Packet Tracer).
+- **Puntos fuertes:** Java, Python, SQL, Maven, TypeScript / JavaScript, Git / GitHub, IBM Qiskit.
+- **Otras tecnologías utilizadas en proyectos:** HTML5 / CSS3, C# (.NET 9), WebGL 2.0 / Web Audio API, Flask / Vite (PWA), Docker, Linux, Redes TCP/IP (Cisco Packet Tracer).
 
 ## Perfiles Públicos
 - GitHub: https://github.com/Rafags04
