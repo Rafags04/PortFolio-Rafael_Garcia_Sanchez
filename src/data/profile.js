@@ -24,6 +24,9 @@
       role: 'Estudiante de 4.º curso del Grado en Ingeniería Informática (ESI Ciudad Real, UCLM) · Personal I+D en Grupo Alarcos',
       institution: 'Escuela Superior de Informática (ESI) · UCLM',
       avatar: './assets/profile-rafa.png',
+      avatarWebp: './assets/profile-rafa.webp',
+      widgetSummary:
+        'Ingeniería y calidad del software en Ciudad Real: proyectos con Java, Python, SQL, TypeScript e IBM Qiskit.',
       about:
         'Estudiante de 4.º curso del Grado en Ingeniería Informática en la Escuela Superior de Informática de Ciudad Real (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026. Centro mi trabajo en la ingeniería y calidad del software —incluyendo análisis estático y mantenibilidad en software cuántico—, manteniendo curiosidad por explorar otras áreas del desarrollo mediante proyectos variados. Mis puntos fuertes son Java, Python, SQL, Maven, TypeScript/JavaScript, Git e IBM Qiskit, además de trabajar en proyectos con C# (.NET 9), Flask, Docker, Linux y redes TCP/IP.',
       contact: SHARED_CONTACT,
@@ -44,6 +47,9 @@
           title: 'AeroSynth RaceLab Pro — Simulador 3D y Laboratorio Multimedia',
           meta: 'Proyecto Multimedia · Nov 2026 · En equipo',
           image: './assets/projects/lab-multimedia.png',
+          imageWebp: './assets/projects/lab-multimedia.webp',
+          imageWidth: 1200,
+          imageHeight: 675,
           imageAlt:
             'Interfaz de AeroSynth RaceLab Pro con simulador 3D en WebGL 2.0 y laboratorio de compresión multimedia',
           problem:
@@ -60,11 +66,14 @@
         },
         {
           id: 'simulador-pda-permiso-b',
-          title: 'Simulador PDA — Evaluación de Examen Práctico DGT (Permiso B)',
+          title: 'VialPDA — Simulador PDA para Examen Práctico DGT (Permiso B)',
           meta: 'Proyecto Personal · Jun – Nov 2026 · Individual',
           image: './assets/projects/simulador-pda.png',
+          imageWebp: './assets/projects/simulador-pda.webp',
+          imageWidth: 1200,
+          imageHeight: 675,
           imageAlt:
-            'Captura real en ejecución del Simulador PDA de examen práctico del permiso B',
+            'Captura real en ejecución de VialPDA para evaluación práctica del permiso B',
           problem:
             'Facilitar a profesores de autoescuela el registro ágil de faltas y tiempos desde el móvil durante las clases prácticas según la normativa DGT.',
           solution:
@@ -82,6 +91,9 @@
           title: 'Análisis Estático de Mantenibilidad en Software Cuántico (IBM Qiskit)',
           meta: 'Investigación · Calidad Cuántica · Oct 2026 · Individual',
           image: './assets/projects/qiskit-case-study.png',
+          imageWebp: './assets/projects/qiskit-case-study.webp',
+          imageWidth: 1200,
+          imageHeight: 675,
           imageAlt:
             'Vista del caso de estudio de análisis estático y circuito cuántico Qiskit con los 8 algoritmos de referencia',
           problem:
@@ -101,6 +113,9 @@
           title: 'Diseño de Red Corporativa de Alta Disponibilidad (IES Antonio María Calero)',
           meta: 'Académico · Diseño y Gestión de Redes (UCLM) · Nov 2026 · Individual',
           image: './assets/projects/red-corporativa-pt.png',
+          imageWebp: './assets/projects/red-corporativa-pt.webp',
+          imageWidth: 869,
+          imageHeight: 459,
           imageAlt:
             'Topología lógica jerárquica en Cisco Packet Tracer de la red corporativa del IES Antonio María Calero',
           problem:
@@ -202,7 +217,25 @@
         { name: 'Inglés', level: 'Nivel Avanzado (B2)', percent: 75 },
         { name: 'Castellano', level: 'Nativo', percent: 100 }
       ],
-      additionalInfo: ['Disponibilidad total', 'Carné de conducir Tipo B']
+      additionalInfo: ['Disponibilidad total', 'Carné de conducir Tipo B'],
+      faq: [
+        {
+          q: '¿Quién es Rafael García Sánchez?',
+          a: 'Rafael García Sánchez es estudiante de 4.º curso del Grado en Ingeniería Informática en la Escuela Superior de Informática (ESI) de Ciudad Real (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026, especializado en ingeniería y calidad del software.'
+        },
+        {
+          q: '¿Qué proyectos ha desarrollado Rafael García Sánchez?',
+          a: 'Ha creado AeroSynth RaceLab Pro (simulador 3D WebGL 2.0 y códecs en C# .NET 9 y TypeScript), VialPDA (PWA móvil offline de evaluación DGT con Flask y Docker), un estudio de mantenibilidad cuántica con IBM Qiskit y una red corporativa de alta disponibilidad en Cisco Packet Tracer.'
+        },
+        {
+          q: '¿Qué tecnologías y lenguajes domina Rafael García Sánchez?',
+          a: 'Sus puntos fuertes son Java, Python, SQL, Maven, TypeScript, JavaScript, Git/GitHub e IBM Qiskit. Además, ha trabajado en proyectos reales con HTML5/CSS3, C# (.NET 9), WebGL 2.0, Flask, Docker, Linux y redes TCP/IP.'
+        },
+        {
+          q: '¿Cómo contactar con Rafael García Sánchez o descargar su CV?',
+          a: 'Se puede contactar por correo en rafags0407@gmail.com, teléfono (+34) 644 41 06 02, LinkedIn (in/rafael-garcia-sanchez-software) y GitHub (@Rafags04), o descargar directamente su currículum en PDF desde este portfolio en Ciudad Real.'
+        }
+      ]
     },
 
     en: {
@@ -210,6 +243,9 @@
       role: '4th-Year Computer Engineering Student (ESI Ciudad Real, UCLM) · R&D Staff at Alarcos Group',
       institution: 'School of Computer Science (ESI) · UCLM',
       avatar: './assets/profile-rafa.png',
+      avatarWebp: './assets/profile-rafa.webp',
+      widgetSummary:
+        'Software engineering & quality in Ciudad Real: projects built with Java, Python, SQL, TypeScript, and IBM Qiskit.',
       about:
         '4th-year Computer Engineering student at the School of Computer Science (ESI) in Ciudad Real (UCLM) and R&D Staff member at the Alarcos Research Group since March 2026. My focus is software engineering and software quality—including static maintainability analysis in quantum software—while staying curious to explore broader areas of software development through hands-on projects. Core strengths: Java, Python, SQL, Maven, TypeScript/JavaScript, Git, and IBM Qiskit, plus project experience with C# (.NET 9), Flask, Docker, Linux, and TCP/IP networking.',
       contact: SHARED_CONTACT,
@@ -230,6 +266,9 @@
           title: 'AeroSynth RaceLab Pro — 3D Driving Simulator & Multimedia Lab',
           meta: 'Multimedia Project · Nov 2026 · Team',
           image: './assets/projects/lab-multimedia.png',
+          imageWebp: './assets/projects/lab-multimedia.webp',
+          imageWidth: 1200,
+          imageHeight: 675,
           imageAlt:
             'Running interface of AeroSynth RaceLab Pro featuring the custom WebGL 2.0 3D engine and multimedia compression lab',
           problem:
@@ -246,11 +285,14 @@
         },
         {
           id: 'simulador-pda-permiso-b',
-          title: 'DGT Driving Exam PDA Simulator — Offline Evaluation PWA (Category B)',
+          title: 'VialPDA — DGT Category B Driving Exam PDA Simulator',
           meta: 'Personal Project · Jun – Nov 2026 · Solo',
           image: './assets/projects/simulador-pda.png',
+          imageWebp: './assets/projects/simulador-pda.webp',
+          imageWidth: 1200,
+          imageHeight: 675,
           imageAlt:
-            'Live running screenshot of the DGT Category B driving exam PDA simulator',
+            'Live running screenshot of VialPDA for Category B driving exam evaluation',
           problem:
             'Help driving instructors quickly log driving faults and timers on mobile during lessons following official DGT exam criteria.',
           solution:
@@ -268,6 +310,9 @@
           title: 'Quantum Software Maintainability Static Analysis (IBM Qiskit)',
           meta: 'Research · Quantum Software Quality · Oct 2026 · Solo',
           image: './assets/projects/qiskit-case-study.png',
+          imageWebp: './assets/projects/qiskit-case-study.webp',
+          imageWidth: 1200,
+          imageHeight: 675,
           imageAlt:
             'Static analysis workspace and Qiskit quantum circuit across the 8 benchmark quantum algorithms',
           problem:
@@ -287,6 +332,9 @@
           title: 'High-Availability Corporate Network Design (IES Antonio María Calero)',
           meta: 'Academic · Network Design & Management (UCLM) · Nov 2026 · Solo',
           image: './assets/projects/red-corporativa-pt.png',
+          imageWebp: './assets/projects/red-corporativa-pt.webp',
+          imageWidth: 869,
+          imageHeight: 459,
           imageAlt:
             'Hierarchical logical topology in Cisco Packet Tracer for the IES Antonio María Calero corporate network',
           problem:
@@ -388,15 +436,33 @@
         { name: 'English', level: 'Upper-Intermediate (B2)', percent: 75 },
         { name: 'Spanish', level: 'Native', percent: 100 }
       ],
-      additionalInfo: ['Full availability', 'Class B Driving License']
+      additionalInfo: ['Full availability', 'Class B Driving License'],
+      faq: [
+        {
+          q: 'Who is Rafael García Sánchez?',
+          a: 'Rafael García Sánchez is a 4th-year Computer Engineering student at the School of Computer Science (ESI) in Ciudad Real (UCLM) and R&D Staff member at the Alarcos Research Group since March 2026, focusing on software engineering and software quality.'
+        },
+        {
+          q: 'What projects has Rafael García Sánchez built?',
+          a: 'He built AeroSynth RaceLab Pro (3D WebGL 2.0 simulator and codecs in C# .NET 9 and TypeScript), VialPDA (offline mobile DGT exam evaluation PWA with Flask and Docker), an IBM Qiskit quantum maintainability benchmark, and a high-availability Cisco Packet Tracer network.'
+        },
+        {
+          q: 'What technologies does Rafael García Sánchez specialize in?',
+          a: 'His core strengths are Java, Python, SQL, Maven, TypeScript, JavaScript, Git/GitHub, and IBM Qiskit. He also has project experience with HTML5/CSS3, C# (.NET 9), WebGL 2.0, Flask, Docker, Linux, and TCP/IP networking.'
+        },
+        {
+          q: 'How can I contact Rafael García Sánchez or download his CV?',
+          a: 'You can reach him at rafags0407@gmail.com, (+34) 644 41 06 02, LinkedIn (in/rafael-garcia-sanchez-software), and GitHub (@Rafags04), or view and download his PDF resume directly from this Ciudad Real portfolio.'
+        }
+      ]
     }
   };
 
   const UI_STRINGS = {
     es: {
-      pageTitle: 'Rafael García Sánchez | RafaOS — Portfolio macOS',
+      pageTitle: 'Rafael García Sánchez | Portfolio Ingeniería Informática',
       metaDescription:
-        'Portfolio de Rafael García Sánchez: estudiante de 4.º curso del Grado en Ingeniería Informática (ESI Ciudad Real, UCLM) y Personal I+D en el Grupo de Investigación Alarcos. Puntos fuertes en Java, Python, SQL, Maven, TypeScript/JavaScript, Git e IBM Qiskit.',
+        'Rafael García Sánchez: 4.º de Ingeniería Informática (ESI UCLM) y Personal I+D en el Grupo de Investigación Alarcos. Explora proyectos, stack y CV.',
       ogLocale: 'es_ES',
       skipLink: 'Saltar al escritorio',
       menuFinder: 'Finder',
@@ -509,13 +575,14 @@
       termWelcome: 'RafaOS Terminal · Escribe "help" o pulsa un comando rápido.',
       quickLookHint: 'Ampliar captura',
       quickLookTitle: 'Vista Rápida',
-      quickLookClose: 'Cerrar'
+      quickLookClose: 'Cerrar',
+      faqHeading: 'Preguntas frecuentes sobre mi perfil'
     },
 
     en: {
-      pageTitle: 'Rafael García Sánchez | RafaOS — macOS Portfolio',
+      pageTitle: 'Rafael García Sánchez | Computer Engineering Portfolio',
       metaDescription:
-        'Portfolio of Rafael García Sánchez: 4th-year Computer Engineering student (ESI Ciudad Real, UCLM) and R&D Staff at the Alarcos Research Group. Core strengths in Java, Python, SQL, Maven, TypeScript/JavaScript, Git, and IBM Qiskit.',
+        'Rafael García Sánchez: 4th-year Computer Engineering student (ESI UCLM) and R&D Staff at the Alarcos Research Group. Explore projects, stack & CV.',
       ogLocale: 'en_GB',
       skipLink: 'Skip to desktop',
       menuFinder: 'Finder',
@@ -628,7 +695,8 @@
       termWelcome: 'RafaOS Terminal · Type "help" or click a quick command.',
       quickLookHint: 'Inspect screenshot',
       quickLookTitle: 'Quick Look',
-      quickLookClose: 'Close'
+      quickLookClose: 'Close',
+      faqHeading: 'Frequently Asked Questions'
     }
   };
 

@@ -695,13 +695,20 @@
     const wAvatar = document.getElementById('widget-avatar');
     const wName = document.getElementById('widget-name');
     const wRole = document.getElementById('widget-role');
+    const wSummary = document.getElementById('widget-summary');
 
     const altText = L() === 'en' ? `Portrait of ${profile.name}` : `Retrato de ${profile.name}`;
     if (avatarEl && profile.avatar) {
+      if (avatarEl.previousElementSibling?.tagName === 'SOURCE' && profile.avatarWebp) {
+        avatarEl.previousElementSibling.srcset = profile.avatarWebp;
+      }
       avatarEl.src = profile.avatar;
       avatarEl.alt = altText;
     }
     if (wAvatar && profile.avatar) {
+      if (wAvatar.previousElementSibling?.tagName === 'SOURCE' && profile.avatarWebp) {
+        wAvatar.previousElementSibling.srcset = profile.avatarWebp;
+      }
       wAvatar.src = profile.avatar;
       wAvatar.alt = altText;
     }
@@ -709,7 +716,25 @@
     if (wName) wName.textContent = profile.name;
     if (roleEl) roleEl.textContent = `${profile.role} · ${profile.institution}`;
     if (wRole) wRole.textContent = profile.role;
+    if (wSummary && profile.widgetSummary) wSummary.textContent = profile.widgetSummary;
     if (aboutEl) aboutEl.textContent = profile.about;
+
+    const faqList = document.getElementById('about-faq-list');
+    if (faqList && Array.isArray(profile.faq)) {
+      faqList.textContent = '';
+      for (const item of profile.faq) {
+        const details = document.createElement('details');
+        details.className = 'about-faq-item';
+        const summary = document.createElement('summary');
+        summary.className = 'about-faq-q';
+        summary.textContent = item.q;
+        const answer = document.createElement('p');
+        answer.className = 'about-faq-a';
+        answer.textContent = item.a;
+        details.append(summary, answer);
+        faqList.appendChild(details);
+      }
+    }
 
     if (downloadCvBtn) {
       if (profile.contact.cvPdfUrl) downloadCvBtn.href = profile.contact.cvPdfUrl;
@@ -747,8 +772,10 @@
     const titleEl = document.getElementById('quicklook-title');
     const repoEl = document.getElementById('quicklook-repo-link');
     if (imgEl) {
-      imgEl.src = project.image;
+      imgEl.src = project.imageWebp || project.image;
       imgEl.alt = project.imageAlt || project.title;
+      imgEl.width = project.imageWidth || 1200;
+      imgEl.height = project.imageHeight || 675;
     }
     if (titleEl) titleEl.textContent = project.title || S().quickLookTitle;
     if (repoEl && project.repoUrl) repoEl.href = project.repoUrl;
@@ -777,17 +804,29 @@
         zoomBtn.className = 'project-media-btn';
         zoomBtn.setAttribute('aria-label', `${s.quickLookHint}: ${project.title}`);
 
+        const picture = document.createElement('picture');
+        if (project.imageWebp) {
+          const source = document.createElement('source');
+          source.type = 'image/webp';
+          source.srcset = project.imageWebp;
+          picture.appendChild(source);
+        }
+
         const img = document.createElement('img');
         img.className = 'project-media-img';
         img.src = project.image;
         img.alt = project.imageAlt || project.title;
+        if (project.imageWidth) img.width = project.imageWidth;
+        if (project.imageHeight) img.height = project.imageHeight;
         img.loading = 'lazy';
+        img.decoding = 'async';
+        picture.appendChild(img);
 
         const badge = document.createElement('span');
         badge.className = 'project-zoom-badge';
         badge.textContent = s.quickLookHint;
 
-        zoomBtn.append(img, badge);
+        zoomBtn.append(picture, badge);
         zoomBtn.addEventListener('click', () => openQuickLook(project, zoomBtn));
 
         mediaFrame.appendChild(zoomBtn);
@@ -840,6 +879,7 @@
       const repoLink = document.createElement('a');
       repoLink.className = 'btn btn-primary btn-sm';
       repoLink.href = project.repoUrl;
+      repoLink.title = project.title;
       repoLink.target = '_blank';
       repoLink.rel = 'noopener noreferrer';
       repoLink.textContent = s.repoGithubBtn;
@@ -1094,6 +1134,7 @@
         title: profile.contact.linkedinUrl,
         href: encodeURI(profile.contact.linkedinUrl),
         external: true,
+        rel: 'me noopener noreferrer',
         copyLabel: null
       },
       {
@@ -1104,6 +1145,7 @@
         title: profile.contact.githubUrl,
         href: profile.contact.githubUrl,
         external: true,
+        rel: 'me noopener noreferrer',
         copyLabel: null
       }
     ];
@@ -1130,7 +1172,7 @@
         if (entry.title) link.title = entry.title;
         if (entry.external) {
           link.target = '_blank';
-          link.rel = 'noopener noreferrer';
+          link.rel = entry.rel || 'noopener noreferrer';
         }
         link.textContent = entry.displayValue || entry.value;
         link.addEventListener('click', () => {

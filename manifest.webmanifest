@@ -1,7 +1,7 @@
 {
-  "name": "Rafael García Sánchez — Portfolio RafaOS",
+  "name": "Rafael García Sánchez — Portfolio Ingeniería Informática (RafaOS)",
   "short_name": "RafaOS",
-  "description": "Portfolio de Rafael García Sánchez: Personal I+D en el Grupo Alarcos (UCLM), proyectos de software, computación cuántica y redes.",
+  "description": "Rafael García Sánchez: 4.º de Ingeniería Informática (ESI UCLM) y Personal I+D en el Grupo de Investigación Alarcos. Explora proyectos, stack y CV.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
@@ -9,6 +9,12 @@
   "background_color": "#0b1020",
   "theme_color": "#0a84ff",
   "icons": [
+    {
+      "src": "./assets/favicon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
     {
       "src": "./favicon.svg",
       "sizes": "any",
