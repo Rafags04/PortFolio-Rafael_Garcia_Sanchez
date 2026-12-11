@@ -152,7 +152,8 @@
       experience: s.appExpName,
       education: s.appEduName,
       tech: s.appTechName,
-      contact: s.appContactName
+      contact: s.appContactName,
+      terminal: s.appTerminalName
     };
     return map[winId] || s.menuFinder || 'Finder';
   }
@@ -183,7 +184,8 @@
       experience: { width: 560, height: 470, x: Math.round(vw * 0.1), y: 96 },
       education: { width: 620, height: 520, x: Math.round(vw * 0.14), y: 112 },
       tech: { width: 600, height: 530, x: Math.max(24, vw - 645), y: 108 },
-      contact: { width: 410, height: 350, x: Math.round((vw - 410) / 2), y: 158 }
+      contact: { width: 410, height: 350, x: Math.round((vw - 410) / 2), y: 158 },
+      terminal: { width: 620, height: 420, x: Math.round((vw - 620) / 2), y: 112 }
     };
     const base = defaults[winId] || { width: 520, height: 400, x: 80, y: 90 };
     const width = Math.min(base.width, vw - 24);
@@ -279,6 +281,9 @@
 
     updateDesktopAndDockState();
     focusWindow(winId);
+    if (winId === 'terminal') {
+      requestAnimationFrame(() => document.getElementById('terminal-input')?.focus());
+    }
   }
 
   function tileAllWindows(announce = true) {
@@ -295,8 +300,9 @@
       const topH = Math.max(240, Math.round((availH - gap) * 0.49));
       const botH = Math.max(220, availH - topH - gap);
 
-      const aboutW = Math.round((availW - gap) * 0.42);
-      const projW = availW - aboutW - gap;
+      const aboutW = Math.round((availW - gap * 2) * 0.34);
+      const termW = Math.round((availW - gap * 2) * 0.25);
+      const projW = availW - aboutW - termW - gap * 2;
 
       const expW = Math.round((availW - gap * 3) * 0.26);
       const eduW = Math.round((availW - gap * 3) * 0.28);
@@ -305,7 +311,8 @@
 
       const tiled = {
         about: { x: padX, y: topStart, width: aboutW, height: topH },
-        projects: { x: padX + aboutW + gap, y: topStart, width: projW, height: topH },
+        terminal: { x: padX + aboutW + gap, y: topStart, width: termW, height: topH },
+        projects: { x: padX + aboutW + termW + gap * 2, y: topStart, width: projW, height: topH },
         experience: { x: padX, y: topStart + topH + gap, width: expW, height: botH },
         education: { x: padX + expW + gap, y: topStart + topH + gap, width: eduW, height: botH },
         tech: { x: padX + expW + eduW + gap * 2, y: topStart + topH + gap, width: ghW, height: botH },
@@ -732,6 +739,22 @@
     }
   }
 
+  let quickLookModal = null;
+
+  function openQuickLook(project, opener) {
+    if (!quickLookModal || !project?.image) return;
+    const imgEl = document.getElementById('quicklook-img');
+    const titleEl = document.getElementById('quicklook-title');
+    const repoEl = document.getElementById('quicklook-repo-link');
+    if (imgEl) {
+      imgEl.src = project.image;
+      imgEl.alt = project.imageAlt || project.title;
+    }
+    if (titleEl) titleEl.textContent = project.title || S().quickLookTitle;
+    if (repoEl && project.repoUrl) repoEl.href = project.repoUrl;
+    quickLookModal.open(opener);
+  }
+
   function renderProjects() {
     const profile = P();
     const s = S();
@@ -749,13 +772,25 @@
         const mediaFrame = document.createElement('div');
         mediaFrame.className = 'project-media-frame';
 
+        const zoomBtn = document.createElement('button');
+        zoomBtn.type = 'button';
+        zoomBtn.className = 'project-media-btn';
+        zoomBtn.setAttribute('aria-label', `${s.quickLookHint}: ${project.title}`);
+
         const img = document.createElement('img');
         img.className = 'project-media-img';
         img.src = project.image;
         img.alt = project.imageAlt || project.title;
         img.loading = 'lazy';
 
-        mediaFrame.appendChild(img);
+        const badge = document.createElement('span');
+        badge.className = 'project-zoom-badge';
+        badge.textContent = s.quickLookHint;
+
+        zoomBtn.append(img, badge);
+        zoomBtn.addEventListener('click', () => openQuickLook(project, zoomBtn));
+
+        mediaFrame.appendChild(zoomBtn);
         card.appendChild(mediaFrame);
       }
 
@@ -765,6 +800,14 @@
       const title = document.createElement('h3');
       title.className = 'project-title';
       title.textContent = project.title;
+      body.appendChild(title);
+
+      if (project.meta) {
+        const meta = document.createElement('p');
+        meta.className = 'project-meta';
+        meta.textContent = project.meta;
+        body.appendChild(meta);
+      }
 
       const dl = document.createElement('dl');
       dl.className = 'project-details';
@@ -805,7 +848,7 @@
       });
       links.appendChild(repoLink);
 
-      body.append(title, dl, stackList, links);
+      body.append(dl, stackList, links);
       card.appendChild(body);
       container.appendChild(card);
     }
@@ -1305,6 +1348,11 @@
         run: () => openOrFocusWindow('tech')
       },
       {
+        id: 'terminal',
+        label: s.spActTerminal,
+        run: () => openOrFocusWindow('terminal')
+      },
+      {
         id: 'cv-preview',
         label: s.spActCvPreview,
         run: () => cvModal.open(document.getElementById('btn-spotlight'))
@@ -1440,6 +1488,229 @@
   }
 
   /* ------------------------------------------------------------------------
+     TERMINAL INTERACTIVA (rafa@RafaOS) & VISTA RÁPIDA (QUICK LOOK)
+     ------------------------------------------------------------------------ */
+  let termHistory = [];
+  let termHistIdx = 0;
+
+  function appendTermLine(text, cls = 'term-line') {
+    const out = document.getElementById('terminal-output');
+    if (!out) return;
+    const p = document.createElement('p');
+    p.className = cls;
+    p.textContent = text;
+    out.appendChild(p);
+    out.scrollTop = out.scrollHeight;
+  }
+
+  function printTermWelcome(forceClear = false) {
+    const out = document.getElementById('terminal-output');
+    if (!out) return;
+    if (forceClear) out.textContent = '';
+    if (out.childElementCount === 0) {
+      appendTermLine(S().termWelcome, 'term-muted');
+    }
+  }
+
+  function runTerminalCommand(rawCmd, cvModal) {
+    const trimmed = String(rawCmd || '').trim();
+    if (!trimmed) return;
+    const out = document.getElementById('terminal-output');
+    if (!out) return;
+
+    appendTermLine(`rafa@RafaOS ~ % ${trimmed}`, 'term-cmd');
+    termHistory.push(trimmed);
+    termHistIdx = termHistory.length;
+
+    const parts = trimmed.split(/\s+/);
+    const cmd = parts[0].toLowerCase();
+    const arg = (parts[1] || '').toLowerCase();
+    const profile = P();
+    const es = L() === 'es';
+
+    if (cmd === 'clear' || cmd === 'cls') {
+      out.textContent = '';
+      return;
+    }
+
+    if (cmd === 'help' || cmd === '?') {
+      appendTermLine(
+        es
+          ? 'Comandos disponibles:'
+          : 'Available commands:',
+        'term-accent'
+      );
+      appendTermLine('  neofetch        whoami          projects        skills');
+      appendTermLine('  exp             education       contact         cv');
+      appendTermLine('  open <win>      theme <light|dark>  lang <es|en>  clear');
+      return;
+    }
+
+    if (cmd === 'neofetch') {
+      const themeName = document.documentElement.getAttribute('data-theme') === 'dark' ? 'Dark' : 'Light';
+      appendTermLine('  RafaOS Desktop · Rafael García Sánchez', 'term-accent');
+      appendTermLine('  ----------------------------------------', 'term-muted');
+      appendTermLine(`  ${es ? 'Grado' : 'Degree'}   : ${profile.academicEducation[0]?.title}`);
+      appendTermLine(`  ${es ? 'Centro' : 'School'}   : ${profile.institution}`);
+      appendTermLine(`  ${es ? 'I+D' : 'R&D'}      : ${profile.experience[0]?.organization}`);
+      appendTermLine(`  Core     : ${(profile.cvStrengths || []).join(', ')}`);
+      appendTermLine(`  ${es ? 'Proyectos' : 'Projects'}: ${profile.featuredProjects.length} ${es ? 'públicos en GitHub' : 'public on GitHub'} (@Rafags04)`);
+      appendTermLine(`  Theme    : Apple macOS ${themeName} | Lang: ${L().toUpperCase()}`);
+      return;
+    }
+
+    if (cmd === 'whoami') {
+      appendTermLine(profile.name, 'term-accent');
+      appendTermLine(profile.role);
+      appendTermLine(profile.contact.location, 'term-muted');
+      return;
+    }
+
+    if (cmd === 'projects' || cmd === 'ls') {
+      profile.featuredProjects.forEach((proj, idx) => {
+        appendTermLine(`[${idx + 1}] ${proj.title}`, 'term-accent');
+        appendTermLine(`    ${proj.meta ? `${proj.meta} · ` : ''}${proj.repoUrl}`, 'term-muted');
+      });
+      return;
+    }
+
+    if (cmd === 'skills' || cmd === 'tech') {
+      for (const cat of profile.techCategories || []) {
+        appendTermLine(`${cat.title}:`, 'term-accent');
+        appendTermLine(`  ${cat.items.map((i) => i.name).join(' · ')}`);
+      }
+      return;
+    }
+
+    if (cmd === 'exp' || cmd === 'experience') {
+      for (const e of profile.experience || []) {
+        appendTermLine(`${e.title} — ${e.organization} (${e.period})`, 'term-accent');
+        if (e.summary) appendTermLine(`  ${e.summary}`);
+      }
+      return;
+    }
+
+    if (cmd === 'education' || cmd === 'edu') {
+      for (const edu of profile.academicEducation || []) {
+        appendTermLine(`• ${edu.title} — ${edu.institution} (${edu.period})`);
+      }
+      return;
+    }
+
+    if (cmd === 'contact') {
+      appendTermLine(`Email    : ${profile.contact.email}`);
+      appendTermLine(`Phone    : ${profile.contact.phone}`);
+      appendTermLine(`LinkedIn : ${profile.contact.linkedinUrl}`);
+      appendTermLine(`GitHub   : ${profile.contact.githubUrl}`);
+      return;
+    }
+
+    if (cmd === 'cv') {
+      appendTermLine(es ? 'Abriendo Vista Previa del CV…' : 'Opening CV Preview…', 'term-accent');
+      cvModal?.open(document.getElementById('terminal-input'));
+      return;
+    }
+
+    if (cmd === 'open') {
+      const validWins = ['about', 'projects', 'experience', 'education', 'tech', 'contact', 'terminal'];
+      if (arg === 'cv') {
+        cvModal?.open(document.getElementById('terminal-input'));
+        appendTermLine(es ? 'Ventana abierta: CV' : 'Opened: CV', 'term-accent');
+      } else if (validWins.includes(arg)) {
+        openOrFocusWindow(arg);
+        appendTermLine(`${es ? 'Ventana abierta' : 'Opened window'}: ${arg}`, 'term-accent');
+      } else {
+        appendTermLine(
+          es ? `Uso: open <${validWins.join('|')}|cv>` : `Usage: open <${validWins.join('|')}|cv>`,
+          'term-muted'
+        );
+      }
+      return;
+    }
+
+    if (cmd === 'theme') {
+      if (arg === 'dark' || arg === 'light') {
+        const currentlyDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        if ((arg === 'dark') !== currentlyDark) {
+          document.getElementById('btn-theme-toggle')?.click();
+        }
+        appendTermLine(`Theme -> ${arg}`, 'term-accent');
+      } else {
+        appendTermLine(es ? 'Uso: theme <light|dark>' : 'Usage: theme <light|dark>', 'term-muted');
+      }
+      return;
+    }
+
+    if (cmd === 'lang') {
+      if (arg === 'es' || arg === 'en') {
+        if (L() !== arg) {
+          Portfolio.setLang(arg);
+          applyTranslations(true, cvModal);
+        }
+        appendTermLine(`Lang -> ${arg.toUpperCase()}`, 'term-accent');
+      } else {
+        appendTermLine(es ? 'Uso: lang <es|en>' : 'Usage: lang <es|en>', 'term-muted');
+      }
+      return;
+    }
+
+    appendTermLine(
+      es ? `Comando no encontrado: ${cmd}. Escribe "help".` : `Command not found: ${cmd}. Type "help".`,
+      'term-muted'
+    );
+  }
+
+  function setupTerminal(cvModal) {
+    const input = document.getElementById('terminal-input');
+    const known = ['help', 'neofetch', 'whoami', 'projects', 'skills', 'exp', 'education', 'contact', 'cv', 'open', 'theme', 'lang', 'clear'];
+
+    printTermWelcome(true);
+
+    document.querySelectorAll('.term-chip[data-term-cmd]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const c = btn.getAttribute('data-term-cmd');
+        if (c) runTerminalCommand(c, cvModal);
+        input?.focus();
+      });
+    });
+
+    if (input) {
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          const val = input.value;
+          input.value = '';
+          runTerminalCommand(val, cvModal);
+        } else if (e.key === 'ArrowUp' && termHistory.length) {
+          e.preventDefault();
+          termHistIdx = Math.max(0, termHistIdx - 1);
+          input.value = termHistory[termHistIdx] || '';
+        } else if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          termHistIdx = Math.min(termHistory.length, termHistIdx + 1);
+          input.value = termHistIdx < termHistory.length ? termHistory[termHistIdx] : '';
+        } else if (e.key === 'Tab') {
+          const val = input.value.trim().toLowerCase();
+          if (val) {
+            const match = known.find((k) => k.startsWith(val));
+            if (match) {
+              e.preventDefault();
+              input.value = match;
+            }
+          }
+        }
+      });
+    }
+  }
+
+  function setupQuickLookModal() {
+    quickLookModal = Portfolio.createAccessibleModal('quicklook-modal');
+    ['btn-close-ql-tl', 'btn-close-ql-top', 'btn-close-ql'].forEach((id) => {
+      document.getElementById(id)?.addEventListener('click', () => quickLookModal?.close());
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      IDIOMA ES/EN + TEMA OSCURO/CLARO + INICIALIZACIÓN
      ------------------------------------------------------------------------ */
   function updateThemeButtonLabel() {
@@ -1510,6 +1781,11 @@
     renderContact();
     renderCvSheet();
     renderFooter();
+
+    const termOut = document.getElementById('terminal-output');
+    if (termOut && termOut.childElementCount === 1 && termOut.firstElementChild?.classList.contains('term-muted')) {
+      termOut.firstElementChild.textContent = s.termWelcome;
+    }
 
     if (spotlightModal?.isOpen() && cvModal) {
       const inputEl = document.getElementById('spotlight-input');
@@ -1606,6 +1882,12 @@
     if (printBtn) printBtn.addEventListener('click', () => window.print());
 
     setupSpotlight(cvModal);
+    setupQuickLookModal();
+    setupTerminal(cvModal);
+
+    document.getElementById('widget-btn-projects')?.addEventListener('click', () => openOrFocusWindow('projects'));
+    document.getElementById('widget-btn-cv')?.addEventListener('click', (e) => openCvPreview(e.currentTarget));
+    document.getElementById('widget-btn-terminal')?.addEventListener('click', () => openOrFocusWindow('terminal'));
 
     Portfolio.Marketing?.init();
     applyTranslations(false, cvModal);

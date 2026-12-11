@@ -137,7 +137,7 @@
             "position": 2,
             "name": "Simulador PDA — Evaluación de Examen Práctico DGT (Permiso B)",
             "description": "PWA mobile-first para registro de faltas y cálculo automático APTO/NO APTO DGT con IndexedDB, Flask y Docker.",
-            "codeRepository": "https://github.com/Rafags04/SimuladorPDA-PermisoConduccionB",
+            "codeRepository": "https://github.com/Rafags04/VialPDA",
             "programmingLanguage": ["JavaScript", "Python"],
             "author": { "@id": "https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/#person" }
           },
@@ -246,6 +246,11 @@
           </div>
         </div>
         <p class="widget-hint" data-i18n="widgetHint">Haz clic en cualquier aplicación del Dock para abrirla · ⌘K Spotlight</p>
+        <div class="widget-actions">
+          <button type="button" id="widget-btn-projects" class="btn btn-primary btn-sm" data-i18n="widgetBtnProjects">Ver Proyectos</button>
+          <button type="button" id="widget-btn-cv" class="btn btn-secondary btn-sm" data-i18n="widgetBtnCv">Vista Previa CV</button>
+          <button type="button" id="widget-btn-terminal" class="btn btn-ghost btn-sm" data-i18n="widgetBtnTerminal">Terminal &gt;_</button>
+        </div>
       </section>
     </div>
 
@@ -420,6 +425,44 @@
       </div>
       <div class="mac-resize-handle" aria-hidden="true"></div>
     </section>
+
+    <section id="win-terminal" class="mac-window mac-window-terminal" data-window="terminal" aria-labelledby="win-terminal-title" hidden>
+      <header class="mac-titlebar">
+        <div class="traffic-lights">
+          <button type="button" class="tl-btn tl-close" data-win-action="close" data-i18n-aria="winClose" aria-label="Cerrar ventana"><span aria-hidden="true">×</span></button>
+          <button type="button" class="tl-btn tl-min" data-win-action="min" data-i18n-aria="winMinimize" aria-label="Minimizar al Dock"><span aria-hidden="true">–</span></button>
+          <button type="button" class="tl-btn tl-zoom" data-win-action="zoom" data-i18n-aria="winZoom" aria-label="Ampliar / Restaurar ventana"><span aria-hidden="true">+</span></button>
+        </div>
+        <h2 id="win-terminal-title" class="mac-window-title" data-i18n="winTerminalTitle">Terminal — rafa@RafaOS</h2>
+        <span class="titlebar-spacer" aria-hidden="true"></span>
+      </header>
+
+      <div class="mac-window-body terminal-body">
+        <div class="terminal-quickbar" role="toolbar" aria-label="Comandos rápidos">
+          <button type="button" class="term-chip" data-term-cmd="neofetch">neofetch</button>
+          <button type="button" class="term-chip" data-term-cmd="whoami">whoami</button>
+          <button type="button" class="term-chip" data-term-cmd="projects">projects</button>
+          <button type="button" class="term-chip" data-term-cmd="skills">skills</button>
+          <button type="button" class="term-chip" data-term-cmd="cv">cv</button>
+          <button type="button" class="term-chip" data-term-cmd="help">help</button>
+        </div>
+        <div id="terminal-output" class="terminal-output" role="log" aria-live="polite"></div>
+        <label class="terminal-input-row" for="terminal-input">
+          <span class="term-prompt">rafa@RafaOS ~ %</span>
+          <input
+            id="terminal-input"
+            class="terminal-input"
+            type="text"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            data-i18n-placeholder="termPlaceholder"
+            placeholder="Escribe un comando (ej. neofetch, help, projects)…"
+          >
+        </label>
+      </div>
+      <div class="mac-resize-handle" aria-hidden="true"></div>
+    </section>
   </main>
 
   <nav id="mac-dock" class="mac-dock" aria-label="Dock">
@@ -472,6 +515,14 @@
     </button>
 
     <span class="dock-divider" aria-hidden="true"></span>
+
+    <button type="button" class="dock-item" data-dock-target="terminal" data-i18n-aria="dockTerminal" aria-label="Terminal (>R_)">
+      <span class="dock-tooltip" data-i18n="dockTerminal">Terminal (&gt;R_)</span>
+      <span class="dock-icon" aria-hidden="true">
+        <img class="dock-icon-img" src="./assets/icons/terminal.svg" alt="" width="48" height="48">
+      </span>
+      <span class="dock-dot" aria-hidden="true"></span>
+    </button>
 
     <button type="button" id="dock-cv-btn" class="dock-item" data-i18n-aria="dockCv" aria-label="Vista Previa CV">
       <span class="dock-tooltip" data-i18n="dockCv">Vista Previa CV</span>
@@ -589,6 +640,25 @@
 
   <div id="toast-notification" class="toast-notification" role="status" aria-live="polite" hidden></div>
 
+  <div id="quicklook-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="quicklook-title" hidden>
+    <div class="modal-dialog mac-modal-shell quicklook-shell">
+      <header class="modal-header mac-titlebar">
+        <div class="traffic-lights">
+          <button type="button" id="btn-close-ql-tl" class="tl-btn tl-close" data-i18n-aria="quickLookClose" aria-label="Cerrar"><span aria-hidden="true">×</span></button>
+        </div>
+        <h2 id="quicklook-title" class="mac-window-title" data-i18n="quickLookTitle">Vista Rápida</h2>
+        <button type="button" id="btn-close-ql-top" class="btn btn-ghost btn-sm" data-i18n="cvModalCloseTop">Cerrar (Esc)</button>
+      </header>
+      <div class="quicklook-body">
+        <img id="quicklook-img" class="quicklook-img" src="./assets/projects/lab-multimedia.png" alt="">
+      </div>
+      <footer class="modal-footer">
+        <a id="quicklook-repo-link" class="btn btn-primary btn-sm" href="https://github.com/Rafags04" target="_blank" rel="noopener noreferrer" data-i18n="repoGithubBtn">Ver proyecto en GitHub ↗</a>
+        <button type="button" id="btn-close-ql" class="btn btn-secondary btn-sm" data-i18n="quickLookClose">Cerrar</button>
+      </footer>
+    </div>
+  </div>
+
   <noscript>
     <section aria-label="Resumen profesional de Rafael García Sánchez">
       <h1>Rafael García Sánchez — Estudiante de 4.º curso de Ingeniería Informática (ESI Ciudad Real, UCLM) y Personal I+D en Grupo Alarcos</h1>
@@ -598,7 +668,7 @@
       <h2>Proyectos públicos en GitHub</h2>
       <ul>
         <li><a href="https://github.com/Rafags04/LabMultimedia">AeroSynth RaceLab Pro — Simulador 3D y Laboratorio Multimedia (TypeScript, WebGL 2.0, C# .NET 9)</a></li>
-        <li><a href="https://github.com/Rafags04/SimuladorPDA-PermisoConduccionB">Simulador PDA — Evaluación de Examen Práctico DGT Permiso B (JavaScript, PWA, Flask, Docker)</a></li>
+        <li><a href="https://github.com/Rafags04/VialPDA">Simulador PDA — Evaluación de Examen Práctico DGT Permiso B (JavaScript, PWA, Flask, Docker)</a></li>
         <li><a href="https://github.com/Rafags04/qiskit-maintainability-case-study">Análisis Estático de Mantenibilidad en Software Cuántico (Python, IBM Qiskit)</a></li>
         <li><a href="https://github.com/Rafags04/DisenioRedCorporativa-IESAntonioMariaCalero">Diseño de Red Corporativa de Alta Disponibilidad — IES Antonio María Calero (Cisco Packet Tracer)</a></li>
       </ul>

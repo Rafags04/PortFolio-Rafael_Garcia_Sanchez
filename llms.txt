@@ -15,7 +15,7 @@
 
 ## Proyectos Destacados
 - **AeroSynth RaceLab Pro — Simulador 3D y Laboratorio Multimedia**: Simulador de conducción 3D y laboratorio multimedia de compresión (DCT, Huffman, DPCM) en aplicación de escritorio con WebGL 2.0 y C# (.NET 9 / WebView2). Repositorio: https://github.com/Rafags04/LabMultimedia
-- **Simulador PDA — Evaluación de Examen Práctico DGT (Permiso B)**: Aplicación web móvil offline (IndexedDB) para autoescuelas con cálculo automático APTO / NO APTO según normativa DGT, exportación PDF, Flask y Docker. Repositorio: https://github.com/Rafags04/SimuladorPDA-PermisoConduccionB
+- **Simulador PDA — Evaluación de Examen Práctico DGT (Permiso B)**: Aplicación web móvil offline (IndexedDB) para autoescuelas con cálculo automático APTO / NO APTO según normativa DGT, exportación PDF, Flask y Docker. Repositorio: https://github.com/Rafags04/VialPDA
 - **Análisis Estático de Mantenibilidad en Software Cuántico (IBM Qiskit)**: Corpus reproducible de 8 algoritmos cuánticos de referencia en IBM Qiskit para análisis estático de mantenibilidad cuántica. Repositorio: https://github.com/Rafags04/qiskit-maintainability-case-study
 - **Diseño de Red Corporativa de Alta Disponibilidad (IES Antonio María Calero)**: Diseño jerárquico Top-Down de red corporativa de alta disponibilidad (8 VLANs, HSRP, DHCP, NAT, SNMPv2/NetFlow) validado en Cisco Packet Tracer. Repositorio: https://github.com/Rafags04/DisenioRedCorporativa-IESAntonioMariaCalero
 

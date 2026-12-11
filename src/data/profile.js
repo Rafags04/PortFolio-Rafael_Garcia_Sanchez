@@ -42,6 +42,7 @@
         {
           id: 'lab-multimedia-aerosynth',
           title: 'AeroSynth RaceLab Pro — Simulador 3D y Laboratorio Multimedia',
+          meta: 'Proyecto Multimedia · Nov 2026 · En equipo',
           image: './assets/projects/lab-multimedia.png',
           imageAlt:
             'Interfaz de AeroSynth RaceLab Pro con simulador 3D en WebGL 2.0 y laboratorio de compresión multimedia',
@@ -60,6 +61,7 @@
         {
           id: 'simulador-pda-permiso-b',
           title: 'Simulador PDA — Evaluación de Examen Práctico DGT (Permiso B)',
+          meta: 'Proyecto Personal · Jun – Nov 2026 · Individual',
           image: './assets/projects/simulador-pda.png',
           imageAlt:
             'Captura real en ejecución del Simulador PDA de examen práctico del permiso B',
@@ -73,11 +75,12 @@
             'Python (Flask)',
             'Docker'
           ],
-          repoUrl: 'https://github.com/Rafags04/SimuladorPDA-PermisoConduccionB'
+          repoUrl: 'https://github.com/Rafags04/VialPDA'
         },
         {
           id: 'qiskit-maintainability-case-study',
           title: 'Análisis Estático de Mantenibilidad en Software Cuántico (IBM Qiskit)',
+          meta: 'Investigación · Calidad Cuántica · Oct 2026 · Individual',
           image: './assets/projects/qiskit-case-study.png',
           imageAlt:
             'Vista del caso de estudio de análisis estático y circuito cuántico Qiskit con los 8 algoritmos de referencia',
@@ -96,6 +99,7 @@
         {
           id: 'red-corporativa-ies-calero',
           title: 'Diseño de Red Corporativa de Alta Disponibilidad (IES Antonio María Calero)',
+          meta: 'Académico · Diseño y Gestión de Redes (UCLM) · Nov 2026 · Individual',
           image: './assets/projects/red-corporativa-pt.png',
           imageAlt:
             'Topología lógica jerárquica en Cisco Packet Tracer de la red corporativa del IES Antonio María Calero',
@@ -160,10 +164,10 @@
           group: 'strengths',
           title: 'Puntos fuertes principales',
           items: [
-            { name: 'Java', context: 'POO · Ingeniería del Software · JUnit (UCLM)', level: 'Punto fuerte', percent: 88 },
+            { name: 'Java', context: 'POO · Desarrollo de Aplicaciones · Ingeniería del Software (UCLM)', level: 'Punto fuerte', percent: 88 },
             { name: 'Python', context: 'IBM Qiskit · Flask · Scripting y Análisis Estático', level: 'Punto fuerte', percent: 85 },
             { name: 'SQL', context: 'Diseño Relacional · Consultas · Bases de Datos', level: 'Punto fuerte', percent: 82 },
-            { name: 'Maven', context: 'Automatización de Builds · Dependencias · Testing y Cobertura', level: 'Punto fuerte', percent: 80 },
+            { name: 'Maven', context: 'Automatización de Builds · Gestión de Dependencias y Proyectos', level: 'Punto fuerte', percent: 80 },
             { name: 'TypeScript & JavaScript (ES6+)', context: 'WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Punto fuerte', percent: 82 },
             { name: 'Git & GitHub', context: 'Control de Versiones · Flujos de Ramas · GitHub Pages', level: 'Punto fuerte', percent: 88 },
             { name: 'IBM Qiskit', context: 'Circuitos Cuánticos · Mantenibilidad y Métricas Estáticas', level: 'Punto fuerte', percent: 82 }
@@ -224,6 +228,7 @@
         {
           id: 'lab-multimedia-aerosynth',
           title: 'AeroSynth RaceLab Pro — 3D Driving Simulator & Multimedia Lab',
+          meta: 'Multimedia Project · Nov 2026 · Team',
           image: './assets/projects/lab-multimedia.png',
           imageAlt:
             'Running interface of AeroSynth RaceLab Pro featuring the custom WebGL 2.0 3D engine and multimedia compression lab',
@@ -242,6 +247,7 @@
         {
           id: 'simulador-pda-permiso-b',
           title: 'DGT Driving Exam PDA Simulator — Offline Evaluation PWA (Category B)',
+          meta: 'Personal Project · Jun – Nov 2026 · Solo',
           image: './assets/projects/simulador-pda.png',
           imageAlt:
             'Live running screenshot of the DGT Category B driving exam PDA simulator',
@@ -255,11 +261,12 @@
             'Python (Flask)',
             'Docker'
           ],
-          repoUrl: 'https://github.com/Rafags04/SimuladorPDA-PermisoConduccionB'
+          repoUrl: 'https://github.com/Rafags04/VialPDA'
         },
         {
           id: 'qiskit-maintainability-case-study',
           title: 'Quantum Software Maintainability Static Analysis (IBM Qiskit)',
+          meta: 'Research · Quantum Software Quality · Oct 2026 · Solo',
           image: './assets/projects/qiskit-case-study.png',
           imageAlt:
             'Static analysis workspace and Qiskit quantum circuit across the 8 benchmark quantum algorithms',
@@ -278,6 +285,7 @@
         {
           id: 'red-corporativa-ies-calero',
           title: 'High-Availability Corporate Network Design (IES Antonio María Calero)',
+          meta: 'Academic · Network Design & Management (UCLM) · Nov 2026 · Solo',
           image: './assets/projects/red-corporativa-pt.png',
           imageAlt:
             'Hierarchical logical topology in Cisco Packet Tracer for the IES Antonio María Calero corporate network',
@@ -342,10 +350,10 @@
           group: 'strengths',
           title: 'Core Strengths',
           items: [
-            { name: 'Java', context: 'OOP · Software Engineering · JUnit (UCLM)', level: 'Core strength', percent: 88 },
+            { name: 'Java', context: 'OOP · Application Development · Software Engineering (UCLM)', level: 'Core strength', percent: 88 },
             { name: 'Python', context: 'IBM Qiskit · Flask · Scripting & Static Analysis', level: 'Core strength', percent: 85 },
             { name: 'SQL', context: 'Relational Design · Queries · Databases', level: 'Core strength', percent: 82 },
-            { name: 'Maven', context: 'Build Automation · Dependencies · Testing & Coverage', level: 'Core strength', percent: 80 },
+            { name: 'Maven', context: 'Build Automation · Dependency & Project Management', level: 'Core strength', percent: 80 },
             { name: 'TypeScript & JavaScript (ES6+)', context: 'WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Core strength', percent: 82 },
             { name: 'Git & GitHub', context: 'Version Control · Branch Workflows · GitHub Pages', level: 'Core strength', percent: 88 },
             { name: 'IBM Qiskit', context: 'Quantum Circuits · Maintainability & Static Metrics', level: 'Core strength', percent: 82 }
@@ -404,6 +412,9 @@
       wpMonterey: 'macOS Monterey (Cañón)',
       wpMojave: 'macOS Mojave (Dunas)',
       widgetHint: 'Haz clic en cualquier aplicación del Dock para abrirla · ⌘K Spotlight',
+      widgetBtnProjects: 'Ver Proyectos',
+      widgetBtnCv: 'Vista Previa CV',
+      widgetBtnTerminal: 'Terminal >_',
       spotlightBtnAria: 'Buscar con Spotlight (⌘K)',
       langBtnText: 'EN',
       langBtnAria: 'Switch language to English',
@@ -415,12 +426,14 @@
       winEduTitle: 'Formación Académica y Certificaciones',
       winTechTitle: 'Tecnologías y Dominio',
       winContactTitle: 'Contacto — Rafael García',
+      winTerminalTitle: 'Terminal — rafa@RafaOS',
       appAboutName: 'Sobre mí',
       appProjectsName: 'Proyectos',
       appExpName: 'Experiencia',
       appEduName: 'Formación',
       appTechName: 'Tecnologías',
       appContactName: 'Contacto',
+      appTerminalName: 'Terminal',
       winClose: 'Cerrar ventana',
       winMinimize: 'Minimizar al Dock',
       winZoom: 'Ampliar / Restaurar ventana',
@@ -449,6 +462,7 @@
       dockEdu: 'Formación',
       dockTech: 'Tecnologías',
       dockContact: 'Contacto',
+      dockTerminal: 'Terminal (>R_)',
       dockCv: 'Vista Previa CV',
       dockLinkedin: 'LinkedIn',
       dockGithubProfile: 'GitHub (@Rafags04)',
@@ -459,6 +473,7 @@
       spActProjects: 'Ver Proyectos realizados',
       spActExp: 'Ver Experiencia Laboral (Grupo Alarcos)',
       spActTech: 'Ver Tecnologías y niveles de dominio',
+      spActTerminal: 'Abrir Terminal interactiva (RafaOS)',
       spActCvPreview: 'Abrir Vista Previa del CV',
       spActCvDownload: 'Descargar CV Original (PDF)',
       spActCopyEmail: 'Copiar email (rafags0407@gmail.com)',
@@ -489,7 +504,12 @@
       toastThemeDark: 'Aspecto macOS Oscuro activado',
       toastLangChanged: 'Idioma cambiado a Español',
       toastTiled: 'Ventanas ordenadas en mosaico',
-      toastWallpaper: 'Fondo cambiado a {name}'
+      toastWallpaper: 'Fondo cambiado a {name}',
+      termPlaceholder: 'Escribe un comando (ej. neofetch, help, projects)…',
+      termWelcome: 'RafaOS Terminal · Escribe "help" o pulsa un comando rápido.',
+      quickLookHint: 'Ampliar captura',
+      quickLookTitle: 'Vista Rápida',
+      quickLookClose: 'Cerrar'
     },
 
     en: {
@@ -511,6 +531,9 @@
       wpMonterey: 'macOS Monterey (Canyon)',
       wpMojave: 'macOS Mojave (Dunes)',
       widgetHint: 'Click any app in the Dock to open it · ⌘K Spotlight',
+      widgetBtnProjects: 'View Projects',
+      widgetBtnCv: 'CV Preview',
+      widgetBtnTerminal: 'Terminal >_',
       spotlightBtnAria: 'Spotlight Search (⌘K)',
       langBtnText: 'ES',
       langBtnAria: 'Cambiar idioma a Español',
@@ -522,12 +545,14 @@
       winEduTitle: 'Academic Education & Certifications',
       winTechTitle: 'Technologies & Proficiency',
       winContactTitle: 'Contact — Rafael García',
+      winTerminalTitle: 'Terminal — rafa@RafaOS',
       appAboutName: 'About Me',
       appProjectsName: 'Projects',
       appExpName: 'Experience',
       appEduName: 'Education',
       appTechName: 'Technologies',
       appContactName: 'Contact',
+      appTerminalName: 'Terminal',
       winClose: 'Close window',
       winMinimize: 'Minimize to Dock',
       winZoom: 'Zoom / Restore window',
@@ -556,6 +581,7 @@
       dockEdu: 'Education',
       dockTech: 'Technologies',
       dockContact: 'Contact',
+      dockTerminal: 'Terminal (>R_)',
       dockCv: 'CV Preview',
       dockLinkedin: 'LinkedIn',
       dockGithubProfile: 'GitHub (@Rafags04)',
@@ -566,6 +592,7 @@
       spActProjects: 'View Featured Projects',
       spActExp: 'View Work Experience (Alarcos Group)',
       spActTech: 'View Technologies & proficiency levels',
+      spActTerminal: 'Open Interactive Terminal (RafaOS)',
       spActCvPreview: 'Open CV Quick Preview',
       spActCvDownload: 'Download Original CV (PDF)',
       spActCopyEmail: 'Copy email (rafags0407@gmail.com)',
@@ -596,7 +623,12 @@
       toastThemeDark: 'macOS Dark appearance enabled',
       toastLangChanged: 'Language switched to English',
       toastTiled: 'Windows tiled neatly',
-      toastWallpaper: 'Wallpaper set to {name}'
+      toastWallpaper: 'Wallpaper set to {name}',
+      termPlaceholder: 'Type a command (e.g. neofetch, help, projects)…',
+      termWelcome: 'RafaOS Terminal · Type "help" or click a quick command.',
+      quickLookHint: 'Inspect screenshot',
+      quickLookTitle: 'Quick Look',
+      quickLookClose: 'Close'
     }
   };
 
