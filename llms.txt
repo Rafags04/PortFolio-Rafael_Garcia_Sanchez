@@ -4,7 +4,7 @@
 
 ## URL Canónica y Recursos Oficiales
 - Web principal (ES/EN): https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/
-- Currículum Vitae (PDF ATS): https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/CV-Rafael-Garcia-Sanchez.pdf
+- Currículum Vitae (PDF ATS): https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/cv/CV-Rafael-Garcia-Sanchez.pdf
 - Escuela Superior de Informática (ESI Ciudad Real, UCLM): https://esi.uclm.es/
 - Grupo de Investigación Alarcos (UCLM): https://alarcos.esi.uclm.es/
 

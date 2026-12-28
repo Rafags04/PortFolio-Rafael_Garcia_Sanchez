@@ -6,14 +6,6 @@
   const Portfolio = window.Portfolio || {};
   if (typeof Portfolio.getProfile !== 'function' || typeof Portfolio.getStrings !== 'function') return;
 
-  const WALLPAPERS = {
-    alpine: 'wpAlpine',
-    studio: 'wpStudio',
-    'big-sur': 'wpBigSur',
-    monterey: 'wpMonterey',
-    mojave: 'wpMojave'
-  };
-
   const state = {
     techFilter: 'all',
     activeWinId: '',
@@ -528,29 +520,8 @@
   }
 
   /* ------------------------------------------------------------------------
-     ICONOS DEL ESCRITORIO, DOCK, MENÚ VENTANA Y FONDOS DE MAC
+     DOCK Y MENÚ VENTANA
      ------------------------------------------------------------------------ */
-  function setWallpaper(wallpaperId, announce = false) {
-    const validId = Object.prototype.hasOwnProperty.call(WALLPAPERS, wallpaperId) ? wallpaperId : 'alpine';
-    const ext = 'svg';
-    document.documentElement.style.setProperty('--wallpaper-url', `url('./assets/wallpapers/${validId}.${ext}')`);
-
-    document.querySelectorAll('#wallpaper-dropdown [data-wallpaper]').forEach((btn) => {
-      btn.classList.toggle('is-active', btn.getAttribute('data-wallpaper') === validId);
-    });
-
-    try {
-      localStorage.setItem('portfolio_wallpaper_v2', validId);
-    } catch {
-      // Ignorar
-    }
-
-    if (announce) {
-      const name = S()[WALLPAPERS[validId]] || validId;
-      showToast(tpl(S().toastWallpaper, { name }));
-    }
-  }
-
   function setupDockDesktopAndMenus(cvModal) {
     const dock = document.getElementById('mac-dock');
     if (dock) {
@@ -614,10 +585,9 @@
       }
     }
 
-    // Menús desplegables Ventana y Fondo
+    // Menú desplegable Ventana
     const menuPairs = [
-      { btn: document.getElementById('btn-window-menu'), drop: document.getElementById('window-dropdown') },
-      { btn: document.getElementById('btn-wallpaper-menu'), drop: document.getElementById('wallpaper-dropdown') }
+      { btn: document.getElementById('btn-window-menu'), drop: document.getElementById('window-dropdown') }
     ];
 
     const closeAllMenus = () => {
@@ -660,23 +630,6 @@
       minimizeAllWindows();
     });
     document.getElementById('menu-act-cv')?.addEventListener('click', closeAllMenus);
-
-    document.querySelectorAll('#wallpaper-dropdown [data-wallpaper]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const id = btn.getAttribute('data-wallpaper');
-        closeAllMenus();
-        if (id) setWallpaper(id, true);
-      });
-    });
-
-    let initialWp = 'alpine';
-    try {
-      const savedWp = localStorage.getItem('portfolio_wallpaper_v2');
-      if (savedWp && WALLPAPERS[savedWp]) initialWp = savedWp;
-    } catch {
-      // Ignorar
-    }
-    setWallpaper(initialWp, false);
   }
 
   function updateMenubarClock() {

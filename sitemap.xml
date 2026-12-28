@@ -4,16 +4,16 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/?lang=es" />
     <xhtml:link rel="alternate" hreflang="en" href="https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/" />
     <image:image>
-      <image:loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/og-preview.png</image:loc>
+      <image:loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/brand/og-preview.png</image:loc>
       <image:title>Rafael García Sánchez — Portfolio Ingeniería Informática (Personal I+D Grupo Alarcos)</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/profile-rafa.webp</image:loc>
+      <image:loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/images/profile-rafa.webp</image:loc>
       <image:title>Retrato de Rafael García Sánchez</image:title>
     </image:image>
     <image:image>
@@ -34,7 +34,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/CV-Rafael-Garcia-Sanchez.pdf</loc>
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/cv/CV-Rafael-Garcia-Sanchez.pdf</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>

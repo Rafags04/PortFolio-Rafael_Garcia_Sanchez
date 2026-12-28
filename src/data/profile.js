@@ -15,7 +15,7 @@
     githubUser: 'Rafags04',
     githubUrl: 'https://github.com/Rafags04',
     portfolioUrl: 'https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/',
-    cvPdfUrl: './assets/CV-Rafael-Garcia-Sanchez.pdf'
+    cvPdfUrl: './assets/cv/CV-Rafael-Garcia-Sanchez.pdf'
   };
 
   const PROFILES = {
@@ -23,8 +23,8 @@
       name: 'Rafael García Sánchez',
       role: 'Estudiante de 4.º curso del Grado en Ingeniería Informática (ESI Ciudad Real, UCLM) · Personal I+D en Grupo Alarcos',
       institution: 'Escuela Superior de Informática (ESI) · UCLM',
-      avatar: './assets/profile-rafa.png',
-      avatarWebp: './assets/profile-rafa.webp',
+      avatar: './assets/images/profile-rafa.png',
+      avatarWebp: './assets/images/profile-rafa.webp',
       availability: 'Disponible',
       about:
         'Estudiante de 4.º curso del Grado en Ingeniería Informática en la Escuela Superior de Informática de Ciudad Real (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026. Centro mi trabajo en la ingeniería y calidad del software —incluyendo análisis estático y mantenibilidad en software cuántico—, manteniendo curiosidad por explorar otras áreas del desarrollo mediante proyectos variados. Mis puntos fuertes son Java, Python, SQL, Maven, TypeScript/JavaScript, Git e IBM Qiskit, además de trabajar en proyectos con C# (.NET 9), Flask, Docker, Linux y redes TCP/IP.',
@@ -231,8 +231,8 @@
       name: 'Rafael García Sánchez',
       role: '4th-Year Computer Engineering Student (ESI Ciudad Real, UCLM) · R&D Staff at Alarcos Group',
       institution: 'School of Computer Science (ESI) · UCLM',
-      avatar: './assets/profile-rafa.png',
-      avatarWebp: './assets/profile-rafa.webp',
+      avatar: './assets/images/profile-rafa.png',
+      avatarWebp: './assets/images/profile-rafa.webp',
       availability: 'Available',
       about:
         '4th-year Computer Engineering student at the School of Computer Science (ESI) in Ciudad Real (UCLM) and R&D Staff member at the Alarcos Research Group since March 2026. My focus is software engineering and software quality—including static maintainability analysis in quantum software—while staying curious to explore broader areas of software development through hands-on projects. Core strengths: Java, Python, SQL, Maven, TypeScript/JavaScript, Git, and IBM Qiskit, plus project experience with C# (.NET 9), Flask, Docker, Linux, and TCP/IP networking.',
@@ -449,12 +449,6 @@
       menuShowAll: 'Mostrar todas las ventanas',
       menuMinimizeAll: 'Minimizar todas (Escritorio)',
       menuCvPdf: 'Descargar CV.pdf',
-      menuWallpaper: 'Fondo',
-      wpAlpine: 'macOS Alpine (Picos)',
-      wpStudio: 'Apple Studio (Minimalista)',
-      wpBigSur: 'macOS Big Sur (Montañas)',
-      wpMonterey: 'macOS Monterey (Cañón)',
-      wpMojave: 'macOS Mojave (Dunas)',
       widgetHint: 'Usa el Dock para abrir secciones · ⌘K Spotlight',
       widgetBtnProjects: 'Proyectos',
       widgetBtnDownloadCv: 'CV (PDF)',
@@ -551,7 +545,6 @@
       toastThemeDark: 'Aspecto macOS Oscuro activado',
       toastLangChanged: 'Idioma cambiado a Español',
       toastTiled: 'Ventanas ordenadas en mosaico',
-      toastWallpaper: 'Fondo cambiado a {name}',
       termPlaceholder: 'Escribe un comando (ej. neofetch, help, projects)…',
       termWelcome: 'RafaOS Terminal · Escribe "help" o pulsa un comando rápido.',
       quickLookHint: 'Ampliar captura',
@@ -571,12 +564,6 @@
       menuShowAll: 'Show All Windows',
       menuMinimizeAll: 'Minimize All (Desktop)',
       menuCvPdf: 'Download CV.pdf',
-      menuWallpaper: 'Wallpaper',
-      wpAlpine: 'macOS Alpine (Peaks)',
-      wpStudio: 'Apple Studio (Minimalist)',
-      wpBigSur: 'macOS Big Sur (Mountains)',
-      wpMonterey: 'macOS Monterey (Canyon)',
-      wpMojave: 'macOS Mojave (Dunes)',
       widgetHint: 'Use the Dock to open sections · ⌘K Spotlight',
       widgetBtnProjects: 'Projects',
       widgetBtnDownloadCv: 'CV (PDF)',
@@ -673,7 +660,6 @@
       toastThemeDark: 'macOS Dark appearance enabled',
       toastLangChanged: 'Language switched to English',
       toastTiled: 'Windows tiled neatly',
-      toastWallpaper: 'Wallpaper set to {name}',
       termPlaceholder: 'Type a command (e.g. neofetch, help, projects)…',
       termWelcome: 'RafaOS Terminal · Type "help" or click a quick command.',
       quickLookHint: 'Inspect screenshot',
