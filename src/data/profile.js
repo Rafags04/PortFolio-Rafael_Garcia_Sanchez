@@ -25,6 +25,7 @@
       institution: 'Escuela Superior de Informática (ESI) · UCLM',
       avatar: './assets/profile-rafa.png',
       avatarWebp: './assets/profile-rafa.webp',
+      availability: 'Disponible · Prácticas / Junior · Ciudad Real y remoto',
       widgetSummary:
         'Ingeniería y calidad del software en Ciudad Real: proyectos con Java, Python, SQL, TypeScript e IBM Qiskit.',
       about:
@@ -56,6 +57,8 @@
             'Unificar en una aplicación de escritorio autocontenida un simulador de conducción 3D conectado a un laboratorio de compresión digital de vídeo, audio y telemetría.',
           solution:
             'Aplicación híbrida (.NET 9 + WebView2 y TypeScript) con motor gráfico WebGL 2.0, síntesis Web Audio API, códecs de vídeo/audio (DCT, Huffman, DPCM), actualizaciones OTA con SHA-256 y batería de pruebas automáticas.',
+          impact:
+            'Aplicación ejecutable de escritorio autocontenida con telemetría en tiempo real, validación de integridad OTA y tests automáticos integrados.',
           stack: [
             'TypeScript',
             'WebGL 2.0',
@@ -78,6 +81,8 @@
             'Facilitar a profesores de autoescuela el registro ágil de faltas y tiempos desde el móvil durante las clases prácticas según la normativa DGT.',
           solution:
             'Aplicación web móvil offline (IndexedDB) con catálogo buscable de faltas, cálculo automático APTO / NO APTO, cronómetros integrados, exportación a PDF y despliegue en Flask y Docker.',
+          impact:
+            'Uso 100 % offline desde móvil o tablet con informes PDF exportables, acceso privado 2FA y despliegue reproducible en Docker.',
           stack: [
             'JavaScript',
             'PWA / IndexedDB',
@@ -100,6 +105,8 @@
             'Disponer de un conjunto reproducible de algoritmos cuánticos reales para evaluar métricas estáticas de calidad y mantenibilidad sin depender de hardware cuántico.',
           solution:
             'Corpus de 8 algoritmos cuánticos de referencia de QCRAFT-Scheduler (Grover, Shor, Teleportation, TSP, entre otros) preparado para inspección estática en herramientas de calidad cuántica.',
+          impact:
+            '8 circuitos cuánticos reproducibles listos para métricas estáticas de mantenibilidad sin depender de hardware cuántico real.',
           stack: [
             'Python',
             'IBM Qiskit',
@@ -114,14 +121,16 @@
           meta: 'Académico · Diseño y Gestión de Redes (UCLM) · Nov 2026 · Individual',
           image: './assets/projects/red-corporativa-pt.png',
           imageWebp: './assets/projects/red-corporativa-pt.webp',
-          imageWidth: 869,
-          imageHeight: 459,
+          imageWidth: 1200,
+          imageHeight: 675,
           imageAlt:
             'Topología lógica jerárquica en Cisco Packet Tracer de la red corporativa del IES Antonio María Calero',
           problem:
             'Diseñar una infraestructura de red corporativa segmentada, segura y tolerante a fallos para un centro educativo con múltiples perfiles de usuario y servicios.',
           solution:
             'Arquitectura jerárquica Top-Down de tres niveles con 8 VLANs, redundancia HSRP, DHCP Relay, NAT y supervisión SNMPv2/NetFlow validada íntegramente en Cisco Packet Tracer.',
+          impact:
+            'Segmentación en 8 VLANs con salida WAN dual, gateway tolerante a fallos (HSRP) y monitorización SNMPv2/NetFlow validada en simulación.',
           stack: [
             'Cisco Packet Tracer',
             'TCP/IP & VLANs',
@@ -179,13 +188,13 @@
           group: 'strengths',
           title: 'Puntos fuertes principales',
           items: [
-            { name: 'Java', context: 'POO · Desarrollo de Aplicaciones · Ingeniería del Software (UCLM)', level: 'Punto fuerte', percent: 88 },
-            { name: 'Python', context: 'IBM Qiskit · Flask · Scripting y Análisis Estático', level: 'Punto fuerte', percent: 85 },
-            { name: 'SQL', context: 'Diseño Relacional · Consultas · Bases de Datos', level: 'Punto fuerte', percent: 82 },
-            { name: 'Maven', context: 'Automatización de Builds · Gestión de Dependencias y Proyectos', level: 'Punto fuerte', percent: 80 },
-            { name: 'TypeScript & JavaScript (ES6+)', context: 'WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Punto fuerte', percent: 82 },
-            { name: 'Git & GitHub', context: 'Control de Versiones · Flujos de Ramas · GitHub Pages', level: 'Punto fuerte', percent: 88 },
-            { name: 'IBM Qiskit', context: 'Circuitos Cuánticos · Mantenibilidad y Métricas Estáticas', level: 'Punto fuerte', percent: 82 }
+            { name: 'Java', context: 'POO · Desarrollo de Aplicaciones · Ingeniería del Software (UCLM)', level: 'Punto fuerte' },
+            { name: 'Python', context: 'IBM Qiskit · Flask · Scripting y Análisis Estático', level: 'Punto fuerte', projectId: 'qiskit-maintainability-case-study' },
+            { name: 'SQL', context: 'Diseño Relacional · Consultas · Bases de Datos', level: 'Punto fuerte' },
+            { name: 'Maven', context: 'Automatización de Builds · Gestión de Dependencias y Proyectos', level: 'Punto fuerte' },
+            { name: 'TypeScript & JavaScript (ES6+)', context: 'WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Punto fuerte', projectId: 'lab-multimedia-aerosynth' },
+            { name: 'Git & GitHub', context: 'Control de Versiones · Flujos de Ramas · GitHub Pages', level: 'Punto fuerte' },
+            { name: 'IBM Qiskit', context: 'Circuitos Cuánticos · Mantenibilidad y Métricas Estáticas', level: 'Punto fuerte', projectId: 'qiskit-maintainability-case-study' }
           ]
         },
         {
@@ -193,12 +202,12 @@
           group: 'explored',
           title: 'Otras tecnologías utilizadas en proyectos',
           items: [
-            { name: 'HTML5 & CSS3', context: 'Maquetación Semántica · CSS Grid / Flexbox · Responsive', level: 'Uso en proyectos', percent: 76 },
-            { name: 'C# (.NET 9)', context: 'Contenedor Nativo de Escritorio · WinForms · WebView2', level: 'Uso en proyectos', percent: 66 },
-            { name: 'Flask & Vite (PWA)', context: 'Apps Web Ligeras · Service Workers · Exportación PDF', level: 'Uso en proyectos', percent: 70 },
-            { name: 'Redes TCP/IP & Cisco Packet Tracer', context: 'VLANs · HSRP · DHCP · NAT · SNMPv2 · NetFlow', level: 'Uso en proyectos', percent: 72 },
-            { name: 'Docker', context: 'Contenedores · Despliegue Reproducible', level: 'Uso en proyectos', percent: 66 },
-            { name: 'Linux', context: 'Entornos de Desarrollo · Terminal · Administración Básica', level: 'Uso en proyectos', percent: 68 }
+            { name: 'HTML5 & CSS3', context: 'Maquetación Semántica · CSS Grid / Flexbox · Responsive', level: 'Uso en proyectos' },
+            { name: 'C# (.NET 9)', context: 'Contenedor Nativo de Escritorio · WinForms · WebView2', level: 'Uso en proyectos', projectId: 'lab-multimedia-aerosynth' },
+            { name: 'Flask & Vite (PWA)', context: 'Apps Web Ligeras · Service Workers · Exportación PDF', level: 'Uso en proyectos', projectId: 'simulador-pda-permiso-b' },
+            { name: 'Redes TCP/IP & Cisco Packet Tracer', context: 'VLANs · HSRP · DHCP · NAT · SNMPv2 · NetFlow', level: 'Uso en proyectos', projectId: 'red-corporativa-ies-calero' },
+            { name: 'Docker', context: 'Contenedores · Despliegue Reproducible', level: 'Uso en proyectos', projectId: 'simulador-pda-permiso-b' },
+            { name: 'Linux', context: 'Entornos de Desarrollo · Terminal · Administración Básica', level: 'Uso en proyectos' }
           ]
         }
       ],
@@ -244,6 +253,7 @@
       institution: 'School of Computer Science (ESI) · UCLM',
       avatar: './assets/profile-rafa.png',
       avatarWebp: './assets/profile-rafa.webp',
+      availability: 'Available · Internships / Junior · Ciudad Real & remote',
       widgetSummary:
         'Software engineering & quality in Ciudad Real: projects built with Java, Python, SQL, TypeScript, and IBM Qiskit.',
       about:
@@ -275,6 +285,8 @@
             'Combine a real-time 3D driving simulator and a digital video, audio, and telemetry compression workbench inside a single self-contained desktop app.',
           solution:
             'Hybrid desktop application (.NET 9 + WebView2 and TypeScript) featuring a custom WebGL 2.0 engine, Web Audio API synthesis, video/audio codecs (DCT, Huffman, DPCM), SHA-256 OTA updates, and automated tests.',
+          impact:
+            'Self-contained executable desktop app with real-time telemetry, SHA-256 OTA integrity checks, and automated test suites.',
           stack: [
             'TypeScript',
             'WebGL 2.0',
@@ -297,6 +309,8 @@
             'Help driving instructors quickly log driving faults and timers on mobile during lessons following official DGT exam criteria.',
           solution:
             'Offline-capable mobile web app (IndexedDB) with a searchable fault catalog, automatic PASS / FAIL calculation, built-in timers, PDF report export, and Flask + Docker deployment.',
+          impact:
+            '100% offline mobile/tablet operation with exportable PDF reports, private 2FA access, and reproducible Docker deployment.',
           stack: [
             'JavaScript',
             'PWA / IndexedDB',
@@ -319,6 +333,8 @@
             'Provide an unmodified, reproducible corpus of real quantum algorithms to evaluate static quality and maintainability metrics without quantum hardware.',
           solution:
             'Benchmark suite of 8 reference quantum algorithms from QCRAFT-Scheduler (Grover, Shor, Teleportation, TSP, and more) structured for static quantum software quality inspection.',
+          impact:
+            '8 reproducible quantum circuits ready for static maintainability metrics without requiring real quantum hardware.',
           stack: [
             'Python',
             'IBM Qiskit',
@@ -333,14 +349,16 @@
           meta: 'Academic · Network Design & Management (UCLM) · Nov 2026 · Solo',
           image: './assets/projects/red-corporativa-pt.png',
           imageWebp: './assets/projects/red-corporativa-pt.webp',
-          imageWidth: 869,
-          imageHeight: 459,
+          imageWidth: 1200,
+          imageHeight: 675,
           imageAlt:
             'Hierarchical logical topology in Cisco Packet Tracer for the IES Antonio María Calero corporate network',
           problem:
             'Design a segmented, secure, and fault-tolerant corporate network infrastructure for an educational center with multiple user profiles and services.',
           solution:
             'Three-tier Top-Down hierarchical architecture with 8 VLANs, HSRP redundancy, DHCP Relay, NAT, and SNMPv2/NetFlow monitoring fully validated in Cisco Packet Tracer.',
+          impact:
+            '8-VLAN segmentation with dual-ISP WAN, HSRP fault-tolerant gateways, and SNMPv2/NetFlow monitoring validated in simulation.',
           stack: [
             'Cisco Packet Tracer',
             'TCP/IP & VLANs',
@@ -398,13 +416,13 @@
           group: 'strengths',
           title: 'Core Strengths',
           items: [
-            { name: 'Java', context: 'OOP · Application Development · Software Engineering (UCLM)', level: 'Core strength', percent: 88 },
-            { name: 'Python', context: 'IBM Qiskit · Flask · Scripting & Static Analysis', level: 'Core strength', percent: 85 },
-            { name: 'SQL', context: 'Relational Design · Queries · Databases', level: 'Core strength', percent: 82 },
-            { name: 'Maven', context: 'Build Automation · Dependency & Project Management', level: 'Core strength', percent: 80 },
-            { name: 'TypeScript & JavaScript (ES6+)', context: 'WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Core strength', percent: 82 },
-            { name: 'Git & GitHub', context: 'Version Control · Branch Workflows · GitHub Pages', level: 'Core strength', percent: 88 },
-            { name: 'IBM Qiskit', context: 'Quantum Circuits · Maintainability & Static Metrics', level: 'Core strength', percent: 82 }
+            { name: 'Java', context: 'OOP · Application Development · Software Engineering (UCLM)', level: 'Core strength' },
+            { name: 'Python', context: 'IBM Qiskit · Flask · Scripting & Static Analysis', level: 'Core strength', projectId: 'qiskit-maintainability-case-study' },
+            { name: 'SQL', context: 'Relational Design · Queries · Databases', level: 'Core strength' },
+            { name: 'Maven', context: 'Build Automation · Dependency & Project Management', level: 'Core strength' },
+            { name: 'TypeScript & JavaScript (ES6+)', context: 'WebGL 2.0 · Web Audio · PWA · IndexedDB', level: 'Core strength', projectId: 'lab-multimedia-aerosynth' },
+            { name: 'Git & GitHub', context: 'Version Control · Branch Workflows · GitHub Pages', level: 'Core strength' },
+            { name: 'IBM Qiskit', context: 'Quantum Circuits · Maintainability & Static Metrics', level: 'Core strength', projectId: 'qiskit-maintainability-case-study' }
           ]
         },
         {
@@ -412,12 +430,12 @@
           group: 'explored',
           title: 'Other Technologies Explored in Projects',
           items: [
-            { name: 'HTML5 & CSS3', context: 'Semantic Markup · CSS Grid / Flexbox · Responsive UI', level: 'Project use', percent: 76 },
-            { name: 'C# (.NET 9)', context: 'Native Desktop Containers · WinForms · WebView2', level: 'Project use', percent: 66 },
-            { name: 'Flask & Vite (PWA)', context: 'Lightweight Web Apps · Service Workers · PDF Export', level: 'Project use', percent: 70 },
-            { name: 'TCP/IP Networks & Cisco Packet Tracer', context: 'VLANs · HSRP · DHCP · NAT · SNMPv2 · NetFlow', level: 'Project use', percent: 72 },
-            { name: 'Docker', context: 'Containers · Reproducible Deployment', level: 'Project use', percent: 66 },
-            { name: 'Linux', context: 'Development Environments · CLI · Basic Administration', level: 'Project use', percent: 68 }
+            { name: 'HTML5 & CSS3', context: 'Semantic Markup · CSS Grid / Flexbox · Responsive UI', level: 'Project use' },
+            { name: 'C# (.NET 9)', context: 'Native Desktop Containers · WinForms · WebView2', level: 'Project use', projectId: 'lab-multimedia-aerosynth' },
+            { name: 'Flask & Vite (PWA)', context: 'Lightweight Web Apps · Service Workers · PDF Export', level: 'Project use', projectId: 'simulador-pda-permiso-b' },
+            { name: 'TCP/IP Networks & Cisco Packet Tracer', context: 'VLANs · HSRP · DHCP · NAT · SNMPv2 · NetFlow', level: 'Project use', projectId: 'red-corporativa-ies-calero' },
+            { name: 'Docker', context: 'Containers · Reproducible Deployment', level: 'Project use', projectId: 'simulador-pda-permiso-b' },
+            { name: 'Linux', context: 'Development Environments · CLI · Basic Administration', level: 'Project use' }
           ]
         }
       ],
@@ -480,6 +498,8 @@
       widgetHint: 'Haz clic en cualquier aplicación del Dock para abrirla · ⌘K Spotlight',
       widgetBtnProjects: 'Ver Proyectos',
       widgetBtnCv: 'Vista Previa CV',
+      widgetBtnDownloadCv: 'Descargar CV',
+      widgetBtnRecruiter: 'Abrir todo',
       widgetBtnTerminal: 'Terminal >_',
       spotlightBtnAria: 'Buscar con Spotlight (⌘K)',
       langBtnText: 'EN',
@@ -507,7 +527,9 @@
       heroOpenCv: 'Vista Previa CV…',
       problemLabel: 'Problema',
       solutionLabel: 'Solución',
+      impactLabel: 'Resultado',
       repoGithubBtn: 'Ver proyecto en GitHub ↗',
+      techEvidenceBtn: 'Ver proyecto →',
       techFilterAll: 'Todas',
       techFilterStrengths: 'Puntos fuertes',
       techFilterExplored: 'Otras usadas',
@@ -600,6 +622,8 @@
       widgetHint: 'Click any app in the Dock to open it · ⌘K Spotlight',
       widgetBtnProjects: 'View Projects',
       widgetBtnCv: 'CV Preview',
+      widgetBtnDownloadCv: 'Download CV',
+      widgetBtnRecruiter: 'Open All',
       widgetBtnTerminal: 'Terminal >_',
       spotlightBtnAria: 'Spotlight Search (⌘K)',
       langBtnText: 'ES',
@@ -627,7 +651,9 @@
       heroOpenCv: 'Quick Look CV…',
       problemLabel: 'Problem',
       solutionLabel: 'Solution',
+      impactLabel: 'Outcome',
       repoGithubBtn: 'View project on GitHub ↗',
+      techEvidenceBtn: 'View project →',
       techFilterAll: 'All',
       techFilterStrengths: 'Core Strengths',
       techFilterExplored: 'Explored',

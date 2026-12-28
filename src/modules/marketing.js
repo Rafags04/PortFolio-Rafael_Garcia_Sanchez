@@ -26,7 +26,7 @@
     'li_fat_id',
     'fbclid'
   ];
-  const VALID_SECTIONS = new Set(['about', 'projects', 'experience', 'education', 'tech', 'contact', 'cv']);
+  const VALID_SECTIONS = new Set(['about', 'projects', 'experience', 'education', 'tech', 'contact', 'terminal', 'cv']);
 
   let cachedAttribution = null;
   let cachedSection = null;

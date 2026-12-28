@@ -138,11 +138,14 @@
       <p id="widget-role" class="widget-role">Estudiante de 4.º curso del Grado en Ingeniería Informática (ESI Ciudad Real, UCLM) · Personal I+D en Grupo Alarcos</p>
     </div>
         </div>
+        <p id="widget-availability" class="widget-availability"><span class="availability-dot" aria-hidden="true"></span><span id="widget-availability-text">Disponible · Prácticas / Junior · Ciudad Real y remoto</span></p>
         <p id="widget-summary" class="widget-summary">Ingeniería y calidad del software en Ciudad Real: proyectos con Java, Python, SQL, TypeScript e IBM Qiskit.</p>
         <p class="widget-hint" data-i18n="widgetHint">Haz clic en cualquier aplicación del Dock para abrirla · ⌘K Spotlight</p>
         <div class="widget-actions">
     <button type="button" id="widget-btn-projects" class="btn btn-primary btn-sm" data-i18n="widgetBtnProjects">Ver Proyectos</button>
+    <a id="widget-btn-download-cv" class="btn btn-secondary btn-sm" href="./assets/CV-Rafael-Garcia-Sanchez.pdf" download="CV-Rafael-Garcia-Sanchez.pdf" data-i18n="widgetBtnDownloadCv">Descargar CV</a>
     <button type="button" id="widget-btn-cv" class="btn btn-secondary btn-sm" data-i18n="widgetBtnCv">Vista Previa CV</button>
+    <button type="button" id="widget-btn-recruiter" class="btn btn-ghost btn-sm" data-i18n="widgetBtnRecruiter">Abrir todo</button>
     <button type="button" id="widget-btn-terminal" class="btn btn-ghost btn-sm" data-i18n="widgetBtnTerminal">Terminal &gt;_</button>
         </div>
       </section>
@@ -265,6 +268,8 @@
         <dd>Unificar en una aplicación de escritorio autocontenida un simulador de conducción 3D conectado a un laboratorio de compresión digital de vídeo, audio y telemetría.</dd>
         <dt>Solución</dt>
         <dd>Aplicación híbrida (.NET 9 + WebView2 y TypeScript) con motor gráfico WebGL 2.0, síntesis Web Audio API, códecs de vídeo/audio (DCT, Huffman, DPCM), actualizaciones OTA con SHA-256 y batería de pruebas automáticas.</dd>
+        <dt>Resultado</dt>
+        <dd>Aplicación ejecutable de escritorio autocontenida con telemetría en tiempo real, validación de integridad OTA y tests automáticos integrados.</dd>
       </dl>
       <ul class="tag-list" aria-label="AeroSynth RaceLab Pro stack">
         <li class="tag">TypeScript</li>
@@ -295,6 +300,8 @@
         <dd>Facilitar a profesores de autoescuela el registro ágil de faltas y tiempos desde el móvil durante las clases prácticas según la normativa DGT.</dd>
         <dt>Solución</dt>
         <dd>Aplicación web móvil offline (IndexedDB) con catálogo buscable de faltas, cálculo automático APTO / NO APTO, cronómetros integrados, exportación a PDF y despliegue en Flask y Docker.</dd>
+        <dt>Resultado</dt>
+        <dd>Uso 100 % offline desde móvil o tablet con informes PDF exportables, acceso privado 2FA y despliegue reproducible en Docker.</dd>
       </dl>
       <ul class="tag-list" aria-label="VialPDA stack">
         <li class="tag">JavaScript</li>
@@ -325,6 +332,8 @@
         <dd>Disponer de un conjunto reproducible de algoritmos cuánticos reales para evaluar métricas estáticas de calidad y mantenibilidad sin depender de hardware cuántico.</dd>
         <dt>Solución</dt>
         <dd>Corpus de 8 algoritmos cuánticos de referencia de QCRAFT-Scheduler (Grover, Shor, Teleportation, TSP, entre otros) preparado para inspección estática en herramientas de calidad cuántica.</dd>
+        <dt>Resultado</dt>
+        <dd>8 circuitos cuánticos reproducibles listos para métricas estáticas de mantenibilidad sin depender de hardware cuántico real.</dd>
       </dl>
       <ul class="tag-list" aria-label="Qiskit Maintainability Case Study stack">
         <li class="tag">Python</li>
@@ -342,7 +351,7 @@
       <button type="button" class="project-media-btn" aria-label="Ampliar captura: Diseño de Red Corporativa de Alta Disponibilidad (IES Antonio María Calero)">
         <picture>
         <source type="image/webp" srcset="./assets/projects/red-corporativa-pt.webp">
-        <img class="project-media-img" src="./assets/projects/red-corporativa-pt.png" alt="Topología lógica jerárquica en Cisco Packet Tracer de la red corporativa del IES Antonio María Calero" width="869" height="459" loading="lazy" decoding="async">
+        <img class="project-media-img" src="./assets/projects/red-corporativa-pt.png" alt="Topología lógica jerárquica en Cisco Packet Tracer de la red corporativa del IES Antonio María Calero" width="1200" height="675" loading="lazy" decoding="async">
         </picture>
         <span class="project-zoom-badge">Ampliar captura</span>
       </button>
@@ -355,6 +364,8 @@
         <dd>Diseñar una infraestructura de red corporativa segmentada, segura y tolerante a fallos para un centro educativo con múltiples perfiles de usuario y servicios.</dd>
         <dt>Solución</dt>
         <dd>Arquitectura jerárquica Top-Down de tres niveles con 8 VLANs, redundancia HSRP, DHCP Relay, NAT y supervisión SNMPv2/NetFlow validada íntegramente en Cisco Packet Tracer.</dd>
+        <dt>Resultado</dt>
+        <dd>Segmentación en 8 VLANs con salida WAN dual, gateway tolerante a fallos (HSRP) y monitorización SNMPv2/NetFlow validada en simulación.</dd>
       </dl>
       <ul class="tag-list" aria-label="Diseño de Red Corporativa stack">
         <li class="tag">Cisco Packet Tracer</li>
@@ -552,6 +563,7 @@
 
       <div class="mac-window-body terminal-body">
         <div class="terminal-quickbar" role="toolbar" aria-label="Comandos rápidos">
+    <button type="button" class="term-chip" data-term-cmd="hire">hire</button>
     <button type="button" class="term-chip" data-term-cmd="neofetch">neofetch</button>
     <button type="button" class="term-chip" data-term-cmd="whoami">whoami</button>
     <button type="button" class="term-chip" data-term-cmd="projects">projects</button>
