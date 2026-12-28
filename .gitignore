@@ -150,6 +150,8 @@ chrome-profile*/
 
 # Internal design specs, AI prompts, agent instructions & local drafts
 DESIGN.md
+KEYWORD_MAPPING.md
+docs/*.md
 CLAUDE.md
 AGENTS.md
 GEMINI.md

@@ -27,7 +27,7 @@
       avatarWebp: './assets/images/profile-rafa.webp',
       availability: 'Disponible',
       about:
-        'Estudiante de 4.º curso del Grado en Ingeniería Informática en la Escuela Superior de Informática de Ciudad Real (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026. Centro mi trabajo en la ingeniería y calidad del software —incluyendo análisis estático y mantenibilidad en software cuántico—, manteniendo curiosidad por explorar otras áreas del desarrollo mediante proyectos variados. Mis puntos fuertes son Java, Python, SQL, Maven, TypeScript/JavaScript, Git e IBM Qiskit, además de trabajar en proyectos con C# (.NET 9), Flask, Docker, Linux y redes TCP/IP.',
+        'Estudiante de 4.º curso del Grado en Ingeniería Informática en la Escuela Superior de Informática de Ciudad Real (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026. En este portfolio reúno mis proyectos, formación y currículum vitae. Centro mi trabajo en la ingeniería y calidad del software —incluyendo análisis estático y mantenibilidad en software cuántico—, manteniendo curiosidad por explorar otras áreas del desarrollo mediante proyectos variados. Mis puntos fuertes son Java, Python, SQL, Maven, TypeScript/JavaScript, Git e IBM Qiskit, además de trabajar en proyectos con C# (.NET 9), Flask, Docker, Linux y redes TCP/IP.',
       contact: SHARED_CONTACT,
       experience: [
         {
@@ -235,7 +235,7 @@
       avatarWebp: './assets/images/profile-rafa.webp',
       availability: 'Available',
       about:
-        '4th-year Computer Engineering student at the School of Computer Science (ESI) in Ciudad Real (UCLM) and R&D Staff member at the Alarcos Research Group since March 2026. My focus is software engineering and software quality—including static maintainability analysis in quantum software—while staying curious to explore broader areas of software development through hands-on projects. Core strengths: Java, Python, SQL, Maven, TypeScript/JavaScript, Git, and IBM Qiskit, plus project experience with C# (.NET 9), Flask, Docker, Linux, and TCP/IP networking.',
+        '4th-year Computer Engineering student at the School of Computer Science (ESI) in Ciudad Real (UCLM) and R&D Staff member at the Alarcos Research Group since March 2026. This portfolio gathers my projects, academic background, and CV. My focus is software engineering and software quality—including static maintainability analysis in quantum software—while staying curious to explore broader areas of software development through hands-on projects. Core strengths: Java, Python, SQL, Maven, TypeScript/JavaScript, Git, and IBM Qiskit, plus project experience with C# (.NET 9), Flask, Docker, Linux, and TCP/IP networking.',
       contact: SHARED_CONTACT,
       experience: [
         {
@@ -440,7 +440,7 @@
     es: {
       pageTitle: 'Rafael García Sánchez | Portfolio Ingeniería Informática',
       metaDescription:
-        'Rafael García Sánchez: 4.º de Ingeniería Informática (ESI UCLM) y Personal I+D en el Grupo de Investigación Alarcos. Explora proyectos, stack y CV.',
+        'Portfolio de Rafael García Sánchez (Ciudad Real): 4.º Ingeniería Informática (ESI UCLM) y Personal I+D en el Grupo de Investigación Alarcos. Proyectos y CV.',
       ogLocale: 'es_ES',
       skipLink: 'Saltar al escritorio',
       menuFinder: 'Finder',
@@ -449,6 +449,9 @@
       menuShowAll: 'Mostrar todas las ventanas',
       menuMinimizeAll: 'Minimizar todas (Escritorio)',
       menuCvPdf: 'Descargar CV.pdf',
+      menuProjectsPage: 'Catálogo de proyectos',
+      menuCvHtml: 'Currículum Vitae (HTML)',
+      menuEnglishPage: 'Versión en inglés (/en/)',
       widgetHint: 'Usa el Dock para abrir secciones · ⌘K Spotlight',
       widgetBtnProjects: 'Proyectos',
       widgetBtnDownloadCv: 'CV (PDF)',
@@ -555,7 +558,7 @@
     en: {
       pageTitle: 'Rafael García Sánchez | Computer Engineering Portfolio',
       metaDescription:
-        'Rafael García Sánchez: 4th-year Computer Engineering student (ESI UCLM) and R&D Staff at the Alarcos Research Group. Explore projects, stack & CV.',
+        'Portfolio of Rafael García Sánchez (Ciudad Real): 4th-year Computer Engineering (ESI UCLM) & R&D Staff at Alarcos Research Group. Projects, stack & CV.',
       ogLocale: 'en_GB',
       skipLink: 'Skip to desktop',
       menuFinder: 'Finder',
@@ -564,6 +567,9 @@
       menuShowAll: 'Show All Windows',
       menuMinimizeAll: 'Minimize All (Desktop)',
       menuCvPdf: 'Download CV.pdf',
+      menuProjectsPage: 'Projects Catalog',
+      menuCvHtml: 'Resume Page (HTML)',
+      menuEnglishPage: 'English Page (/en/)',
       widgetHint: 'Use the Dock to open sections · ⌘K Spotlight',
       widgetBtnProjects: 'Projects',
       widgetBtnDownloadCv: 'CV (PDF)',

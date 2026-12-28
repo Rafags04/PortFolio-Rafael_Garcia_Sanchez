@@ -3,7 +3,10 @@
 > Última actualización: Diciembre 2026. Estudiante de 4.º curso del Grado en Ingeniería Informática en la Escuela Superior de Informática (ESI) de Ciudad Real (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026.
 
 ## URL Canónica y Recursos Oficiales
-- Web principal (ES/EN): https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/
+- Web principal interactiva (ES): https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/
+- Catálogo de proyectos (ES): https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/proyectos/
+- Currículum Vitae HTML (ES): https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/cv/
+- Versión en inglés (EN): https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/en/
 - Currículum Vitae (PDF ATS): https://rafags04.github.io/PortFolio-Rafael_Garcia_Sanchez/assets/cv/CV-Rafael-Garcia-Sanchez.pdf
 - Escuela Superior de Informática (ESI Ciudad Real, UCLM): https://esi.uclm.es/
 - Grupo de Investigación Alarcos (UCLM): https://alarcos.esi.uclm.es/

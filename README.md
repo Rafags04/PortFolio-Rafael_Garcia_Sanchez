@@ -118,6 +118,7 @@ Y abrir `http://localhost:5500`.
 ```text
 PortFolio-Rafael_Garcia_Sanchez/
 ├── .gitignore                           # Exclusión de secretos, cachés y borradores
+├── .nojekyll                            # Desactiva la generación Jekyll de páginas Markdown
 ├── index.html                           # Escritorio macOS semántico, SEO, JSON-LD y scripts defer
 ├── 404.html                             # Página de error 404 (noindex, follow) para GitHub Pages
 ├── robots.txt                           # Directivas de rastreo para buscadores y bots de IA
@@ -125,8 +126,13 @@ PortFolio-Rafael_Garcia_Sanchez/
 ├── llms.txt                             # Ficha técnica optimizada para buscadores generativos (GEO)
 ├── manifest.webmanifest                 # Metadatos Web App
 ├── README.md                            # Documentación visual del proyecto
+├── proyectos/
+│   └── index.html                       # Landing SEO estática: catálogo de proyectos (ES)
+├── cv/
+│   └── index.html                       # Landing SEO estática: Currículum Vitae HTML imprimible (ES)
+├── en/
+│   └── index.html                       # Landing SEO estática: versión canónica en inglés (EN)
 ├── docs/
-│   ├── DESIGN.md                        # Sistema de diseño Apple macOS
 │   └── previews/                        # Capturas verificadas usadas en este README
 │       ├── preview-desktop-light.png
 │       ├── preview-workspace.png
@@ -146,7 +152,8 @@ PortFolio-Rafael_Garcia_Sanchez/
     │   ├── marketing.js                 # Atribución SEM/SEA (UTM/gclid/msclkid), sitelinks y dataLayer
     │   └── modal.js                     # Diálogos accesibles (trampa y retorno de foco)
     └── styles/
-        └── main.css                     # Escritorio libre, Apple glass, semáforos, Terminal y responsive
+        ├── main.css                     # Escritorio libre, Apple glass, semáforos, Terminal y responsive
+        └── seo-pages.css                # Estilo compartido para /proyectos/, /cv/ y /en/ (con @media print)
 ```
 
 </details>
@@ -154,9 +161,9 @@ PortFolio-Rafael_Garcia_Sanchez/
 <details>
 <summary><strong>SEO, SEM / SEA y privacidad de configuración</strong></summary>
 
-- **SEO técnico y semántico:** [index.html](index.html) incorpora `canonical`, etiquetas `hreflang` (`es`, `en`, `x-default`), Open Graph (`og:image` `1200×630`), Twitter Cards, datos estructurados **JSON-LD Schema.org** (`ProfilePage`, `Person`, `WebSite`, `ItemList`) y bloque `<noscript>`. Se acompaña de [robots.txt](robots.txt), [sitemap.xml](sitemap.xml), [llms.txt](llms.txt) y [manifest.webmanifest](manifest.webmanifest).
+- **SEO técnico y semántico:** arquitectura con URL canónica principal (`/`) y landings estáticas indexables ([/proyectos/](proyectos/index.html), [/cv/](cv/index.html) y [/en/](en/index.html)). Incorpora `canonical`, etiquetas `hreflang` recíprocas (`es`, `en`, `x-default`), Open Graph (`og:image` `1200×630`), Twitter Cards, datos estructurados **JSON-LD Schema.org** (`ProfilePage`, `CollectionPage`, `Person`, `WebSite`, `ItemList`, `BreadcrumbList`) y bloque `<noscript>`. Se acompaña de [robots.txt](robots.txt), [sitemap.xml](sitemap.xml), [llms.txt](llms.txt) y [manifest.webmanifest](manifest.webmanifest).
 - **Campañas SEM / SEA y enlaces de sitio:** el módulo [marketing.js](src/modules/marketing.js) captura parámetros `utm_*` y click IDs (`gclid`, `msclkid`, `li_fat_id`), los limpia de la barra de direcciones conservando `?lang=`, enruta sitelinks como `?section=projects`, `?section=experience`, `?section=terminal` o `?section=cv&lang=en`, y emite eventos de conversión en `window.dataLayer`.
-- **Privacidad en Git:** [.gitignore](.gitignore) bloquea archivos locales de configuración privada (`*.local.js`, `marketing.config.js`, `google-ads.yaml`, `service-account*.json`, `indexnow*.txt`), borradores internos y reportes de auditoría.
+- **Privacidad en Git:** [.gitignore](.gitignore) bloquea archivos locales de configuración privada (`*.local.js`, `marketing.config.js`, `google-ads.yaml`, `service-account*.json`, `indexnow*.txt`), borradores internos, reportes de auditoría y documentación interna (`docs/*.md`, `DESIGN.md`, `KEYWORD_MAPPING.md`).
 
 </details>
 

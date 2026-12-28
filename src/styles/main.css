@@ -3,7 +3,6 @@
    ========================================================================== */
 
 :root {
-  --wallpaper-url: url('../../assets/images/wallpaper-prism.svg');
   --wallpaper-scrim: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(0, 0, 0, 0.08));
 
   --menubar-bg: rgba(245, 245, 247, 0.72);
@@ -98,8 +97,13 @@ body {
   font-optical-sizing: auto;
   font-feature-settings: 'kern' 1, 'ss03' 1;
   letter-spacing: -0.02em;
-  background-color: #1c1c1e;
-  background-image: var(--wallpaper-scrim), var(--wallpaper-url);
+  background-color: #0d1b36;
+  background-image:
+    var(--wallpaper-scrim),
+    url('../../assets/images/wallpaper-prism.svg'),
+    radial-gradient(ellipse 65% 58% at 72% 32%, rgba(56, 189, 248, 0.34) 0%, rgba(45, 212, 191, 0.16) 52%, transparent 100%),
+    radial-gradient(ellipse 56% 52% at 28% 84%, rgba(232, 184, 130, 0.32) 0%, rgba(212, 149, 106, 0.1) 52%, transparent 100%),
+    linear-gradient(135deg, #0d1b36 0%, #142d4c 52%, #18263d 100%);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
