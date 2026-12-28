@@ -25,9 +25,7 @@
       institution: 'Escuela Superior de Informática (ESI) · UCLM',
       avatar: './assets/profile-rafa.png',
       avatarWebp: './assets/profile-rafa.webp',
-      availability: 'Disponible · Prácticas / Junior · Ciudad Real y remoto',
-      widgetSummary:
-        'Ingeniería y calidad del software en Ciudad Real: proyectos con Java, Python, SQL, TypeScript e IBM Qiskit.',
+      availability: 'Disponible · Prácticas / Junior',
       about:
         'Estudiante de 4.º curso del Grado en Ingeniería Informática en la Escuela Superior de Informática de Ciudad Real (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026. Centro mi trabajo en la ingeniería y calidad del software —incluyendo análisis estático y mantenibilidad en software cuántico—, manteniendo curiosidad por explorar otras áreas del desarrollo mediante proyectos variados. Mis puntos fuertes son Java, Python, SQL, Maven, TypeScript/JavaScript, Git e IBM Qiskit, además de trabajar en proyectos con C# (.NET 9), Flask, Docker, Linux y redes TCP/IP.',
       contact: SHARED_CONTACT,
@@ -226,25 +224,7 @@
         { name: 'Inglés', level: 'Nivel Avanzado (B2)', percent: 75 },
         { name: 'Castellano', level: 'Nativo', percent: 100 }
       ],
-      additionalInfo: ['Disponibilidad total', 'Carné de conducir Tipo B'],
-      faq: [
-        {
-          q: '¿Quién es Rafael García Sánchez?',
-          a: 'Rafael García Sánchez es estudiante de 4.º curso del Grado en Ingeniería Informática en la Escuela Superior de Informática (ESI) de Ciudad Real (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026, especializado en ingeniería y calidad del software.'
-        },
-        {
-          q: '¿Qué proyectos ha desarrollado Rafael García Sánchez?',
-          a: 'Ha creado AeroSynth RaceLab Pro (simulador 3D WebGL 2.0 y códecs en C# .NET 9 y TypeScript), VialPDA (PWA móvil offline de evaluación DGT con Flask y Docker), un estudio de mantenibilidad cuántica con IBM Qiskit y una red corporativa de alta disponibilidad en Cisco Packet Tracer.'
-        },
-        {
-          q: '¿Qué tecnologías y lenguajes domina Rafael García Sánchez?',
-          a: 'Sus puntos fuertes son Java, Python, SQL, Maven, TypeScript, JavaScript, Git/GitHub e IBM Qiskit. Además, ha trabajado en proyectos reales con HTML5/CSS3, C# (.NET 9), WebGL 2.0, Flask, Docker, Linux y redes TCP/IP.'
-        },
-        {
-          q: '¿Cómo contactar con Rafael García Sánchez o descargar su CV?',
-          a: 'Se puede contactar por correo en rafags0407@gmail.com, teléfono (+34) 644 41 06 02, LinkedIn (in/rafael-garcia-sanchez-software) y GitHub (@Rafags04), o descargar directamente su currículum en PDF desde este portfolio en Ciudad Real.'
-        }
-      ]
+      additionalInfo: ['Disponibilidad total', 'Carné de conducir Tipo B']
     },
 
     en: {
@@ -253,9 +233,7 @@
       institution: 'School of Computer Science (ESI) · UCLM',
       avatar: './assets/profile-rafa.png',
       avatarWebp: './assets/profile-rafa.webp',
-      availability: 'Available · Internships / Junior · Ciudad Real & remote',
-      widgetSummary:
-        'Software engineering & quality in Ciudad Real: projects built with Java, Python, SQL, TypeScript, and IBM Qiskit.',
+      availability: 'Available · Internships / Junior',
       about:
         '4th-year Computer Engineering student at the School of Computer Science (ESI) in Ciudad Real (UCLM) and R&D Staff member at the Alarcos Research Group since March 2026. My focus is software engineering and software quality—including static maintainability analysis in quantum software—while staying curious to explore broader areas of software development through hands-on projects. Core strengths: Java, Python, SQL, Maven, TypeScript/JavaScript, Git, and IBM Qiskit, plus project experience with C# (.NET 9), Flask, Docker, Linux, and TCP/IP networking.',
       contact: SHARED_CONTACT,
@@ -454,25 +432,7 @@
         { name: 'English', level: 'Upper-Intermediate (B2)', percent: 75 },
         { name: 'Spanish', level: 'Native', percent: 100 }
       ],
-      additionalInfo: ['Full availability', 'Class B Driving License'],
-      faq: [
-        {
-          q: 'Who is Rafael García Sánchez?',
-          a: 'Rafael García Sánchez is a 4th-year Computer Engineering student at the School of Computer Science (ESI) in Ciudad Real (UCLM) and R&D Staff member at the Alarcos Research Group since March 2026, focusing on software engineering and software quality.'
-        },
-        {
-          q: 'What projects has Rafael García Sánchez built?',
-          a: 'He built AeroSynth RaceLab Pro (3D WebGL 2.0 simulator and codecs in C# .NET 9 and TypeScript), VialPDA (offline mobile DGT exam evaluation PWA with Flask and Docker), an IBM Qiskit quantum maintainability benchmark, and a high-availability Cisco Packet Tracer network.'
-        },
-        {
-          q: 'What technologies does Rafael García Sánchez specialize in?',
-          a: 'His core strengths are Java, Python, SQL, Maven, TypeScript, JavaScript, Git/GitHub, and IBM Qiskit. He also has project experience with HTML5/CSS3, C# (.NET 9), WebGL 2.0, Flask, Docker, Linux, and TCP/IP networking.'
-        },
-        {
-          q: 'How can I contact Rafael García Sánchez or download his CV?',
-          a: 'You can reach him at rafags0407@gmail.com, (+34) 644 41 06 02, LinkedIn (in/rafael-garcia-sanchez-software), and GitHub (@Rafags04), or view and download his PDF resume directly from this Ciudad Real portfolio.'
-        }
-      ]
+      additionalInfo: ['Full availability', 'Class B Driving License']
     }
   };
 
@@ -495,10 +455,9 @@
       wpBigSur: 'macOS Big Sur (Montañas)',
       wpMonterey: 'macOS Monterey (Cañón)',
       wpMojave: 'macOS Mojave (Dunas)',
-      widgetHint: 'Haz clic en cualquier aplicación del Dock para abrirla · ⌘K Spotlight',
-      widgetBtnProjects: 'Ver Proyectos',
-      widgetBtnCv: 'Vista Previa CV',
-      widgetBtnDownloadCv: 'Descargar CV',
+      widgetHint: 'Usa el Dock para abrir secciones · ⌘K Spotlight',
+      widgetBtnProjects: 'Proyectos',
+      widgetBtnDownloadCv: 'CV (PDF)',
       widgetBtnRecruiter: 'Abrir todo',
       widgetBtnTerminal: 'Terminal >_',
       spotlightBtnAria: 'Buscar con Spotlight (⌘K)',
@@ -597,8 +556,7 @@
       termWelcome: 'RafaOS Terminal · Escribe "help" o pulsa un comando rápido.',
       quickLookHint: 'Ampliar captura',
       quickLookTitle: 'Vista Rápida',
-      quickLookClose: 'Cerrar',
-      faqHeading: 'Preguntas frecuentes sobre mi perfil'
+      quickLookClose: 'Cerrar'
     },
 
     en: {
@@ -619,10 +577,9 @@
       wpBigSur: 'macOS Big Sur (Mountains)',
       wpMonterey: 'macOS Monterey (Canyon)',
       wpMojave: 'macOS Mojave (Dunes)',
-      widgetHint: 'Click any app in the Dock to open it · ⌘K Spotlight',
-      widgetBtnProjects: 'View Projects',
-      widgetBtnCv: 'CV Preview',
-      widgetBtnDownloadCv: 'Download CV',
+      widgetHint: 'Use the Dock to open sections · ⌘K Spotlight',
+      widgetBtnProjects: 'Projects',
+      widgetBtnDownloadCv: 'CV (PDF)',
       widgetBtnRecruiter: 'Open All',
       widgetBtnTerminal: 'Terminal >_',
       spotlightBtnAria: 'Spotlight Search (⌘K)',
@@ -721,8 +678,7 @@
       termWelcome: 'RafaOS Terminal · Type "help" or click a quick command.',
       quickLookHint: 'Inspect screenshot',
       quickLookTitle: 'Quick Look',
-      quickLookClose: 'Close',
-      faqHeading: 'Frequently Asked Questions'
+      quickLookClose: 'Close'
     }
   };
 

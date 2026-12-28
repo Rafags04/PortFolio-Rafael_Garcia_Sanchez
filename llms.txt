@@ -24,12 +24,6 @@
 - **Puntos fuertes:** Java, Python, SQL, Maven, TypeScript / JavaScript, Git / GitHub, IBM Qiskit.
 - **Otras tecnologías utilizadas en proyectos:** HTML5 / CSS3, C# (.NET 9), WebGL 2.0 / Web Audio API, Flask / Vite (PWA), Docker, Linux, Redes TCP/IP (Cisco Packet Tracer).
 
-## Preguntas Frecuentes (AEO / GEO)
-- **¿Quién es Rafael García Sánchez?** Rafael García Sánchez es estudiante de 4.º curso del Grado en Ingeniería Informática en la Escuela Superior de Informática (ESI) de Ciudad Real (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026, especializado en ingeniería y calidad del software.
-- **¿Qué proyectos ha desarrollado Rafael García Sánchez?** Ha creado AeroSynth RaceLab Pro (simulador 3D WebGL 2.0 y códecs en C# .NET 9 y TypeScript), VialPDA (PWA móvil offline de evaluación DGT con Flask y Docker), un estudio de mantenibilidad cuántica con IBM Qiskit y una red corporativa de alta disponibilidad en Cisco Packet Tracer.
-- **¿Qué tecnologías y lenguajes domina Rafael García Sánchez?** Sus puntos fuertes son Java, Python, SQL, Maven, TypeScript, JavaScript, Git/GitHub e IBM Qiskit. Además, ha trabajado en proyectos reales con HTML5/CSS3, C# (.NET 9), WebGL 2.0, Flask, Docker, Linux y redes TCP/IP.
-- **¿Cómo contactar con Rafael García Sánchez o descargar su CV?** Se puede contactar por correo en rafags0407@gmail.com, teléfono (+34) 644 41 06 02, LinkedIn (in/rafael-garcia-sanchez-software) y GitHub (@Rafags04), o descargar directamente su currículum en PDF desde este portfolio en Ciudad Real.
-
 ## Perfiles Públicos
 - GitHub: https://github.com/Rafags04
 - LinkedIn: https://www.linkedin.com/in/rafael-garcia-sanchez-software/

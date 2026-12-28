@@ -711,7 +711,6 @@
     const wName = document.getElementById('widget-name');
     const wRole = document.getElementById('widget-role');
     const wAvail = document.getElementById('widget-availability-text');
-    const wSummary = document.getElementById('widget-summary');
     const wDownloadCv = document.getElementById('widget-btn-download-cv');
 
     const altText = L() === 'en' ? `Portrait of ${profile.name}` : `Retrato de ${profile.name}`;
@@ -734,26 +733,8 @@
     if (roleEl) roleEl.textContent = `${profile.role} · ${profile.institution}`;
     if (wRole) wRole.textContent = profile.role;
     if (wAvail && profile.availability) wAvail.textContent = profile.availability;
-    if (wSummary && profile.widgetSummary) wSummary.textContent = profile.widgetSummary;
     if (wDownloadCv && profile.contact.cvPdfUrl) wDownloadCv.href = profile.contact.cvPdfUrl;
     if (aboutEl) aboutEl.textContent = profile.about;
-
-    const faqList = document.getElementById('about-faq-list');
-    if (faqList && Array.isArray(profile.faq)) {
-      faqList.textContent = '';
-      for (const item of profile.faq) {
-        const details = document.createElement('details');
-        details.className = 'about-faq-item';
-        const summary = document.createElement('summary');
-        summary.className = 'about-faq-q';
-        summary.textContent = item.q;
-        const answer = document.createElement('p');
-        answer.className = 'about-faq-a';
-        answer.textContent = item.a;
-        details.append(summary, answer);
-        faqList.appendChild(details);
-      }
-    }
 
     if (downloadCvBtn) {
       if (profile.contact.cvPdfUrl) downloadCvBtn.href = profile.contact.cvPdfUrl;
@@ -1983,7 +1964,6 @@
     setupTerminal(cvModal);
 
     document.getElementById('widget-btn-projects')?.addEventListener('click', () => openOrFocusWindow('projects'));
-    document.getElementById('widget-btn-cv')?.addEventListener('click', (e) => openCvPreview(e.currentTarget));
     document.getElementById('widget-btn-download-cv')?.addEventListener('click', () => {
       Portfolio.Marketing?.trackEvent('conversion_cv_download', { source: 'welcome_widget' });
     });

@@ -348,22 +348,22 @@ a:hover {
   -webkit-backdrop-filter: blur(36px) saturate(195%);
   border: 1px solid var(--win-border);
   box-shadow: var(--win-shadow), var(--win-highlight);
-  border-radius: 22px;
-  padding: 18px 20px;
+  border-radius: 18px;
+  padding: 12px 14px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 7px;
 }
 
 .widget-head {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
 }
 
 .widget-avatar {
-  width: 56px;
-  height: 56px;
+  width: 46px;
+  height: 46px;
   border-radius: 50%;
   object-fit: cover;
   border: 1px solid var(--inset-border);
@@ -371,44 +371,38 @@ a:hover {
 }
 
 .widget-name {
-  font-size: 1.08rem;
+  font-size: 0.96rem;
   font-weight: 600;
   color: var(--text);
-  line-height: 1.19;
+  line-height: 1.16;
 }
 
 .widget-role {
-  font-size: 0.84rem;
+  font-size: 0.75rem;
   font-weight: 600;
+  line-height: 1.28;
   color: var(--mac-blue);
   margin-top: 2px;
 }
 
 .widget-hint {
-  font-size: 0.8rem;
+  font-size: 0.72rem;
   color: var(--text-secondary);
-}
-
-.widget-summary {
-  font-size: 0.82rem;
-  line-height: 1.45;
-  color: var(--text-secondary);
-  margin: 0;
 }
 
 .widget-availability {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
   align-self: flex-start;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.68rem;
   font-weight: 600;
   color: var(--text);
   background: var(--inset-group);
   border: 1px solid var(--inset-border);
   border-radius: 9999px;
-  padding: 4px 10px;
+  padding: 3px 8px;
   margin: 0;
 }
 
@@ -424,8 +418,14 @@ a:hover {
 .widget-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 2px;
+  gap: 5px;
+  margin-top: 1px;
+}
+
+.widget-actions .btn-sm {
+  min-height: 26px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
 }
 
 /* --------------------------------------------------------------------------
@@ -680,42 +680,6 @@ a:hover {
   flex-wrap: wrap;
   gap: 8px;
   margin-top: auto;
-}
-
-.about-faq {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  padding-top: 12px;
-  border-top: 1px solid var(--titlebar-border);
-}
-
-.about-faq-list {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.about-faq-item {
-  border-radius: 12px;
-  background: var(--inset-group);
-  border: 1px solid var(--inset-border);
-  padding: 8px 12px;
-}
-
-.about-faq-q {
-  font-size: 0.86rem;
-  font-weight: 600;
-  color: var(--text);
-  cursor: pointer;
-  list-style-position: inside;
-}
-
-.about-faq-a {
-  font-size: 0.84rem;
-  line-height: 1.46;
-  color: var(--text-secondary);
-  margin-top: 6px;
 }
 
 .btn {
@@ -1319,9 +1283,9 @@ a:hover {
 
   .desktop-widget {
     position: absolute;
-    top: 24px;
-    left: 26px;
-    max-width: 370px;
+    top: 16px;
+    left: 18px;
+    max-width: 316px;
     pointer-events: auto;
   }
 
