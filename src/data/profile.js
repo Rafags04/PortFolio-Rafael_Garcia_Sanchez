@@ -25,7 +25,7 @@
       institution: 'Escuela Superior de Informática (ESI) · UCLM',
       avatar: './assets/profile-rafa.png',
       avatarWebp: './assets/profile-rafa.webp',
-      availability: 'Disponible · Prácticas / Junior',
+      availability: 'Disponible',
       about:
         'Estudiante de 4.º curso del Grado en Ingeniería Informática en la Escuela Superior de Informática de Ciudad Real (UCLM) y Personal de I+D en el Grupo de Investigación Alarcos desde marzo de 2026. Centro mi trabajo en la ingeniería y calidad del software —incluyendo análisis estático y mantenibilidad en software cuántico—, manteniendo curiosidad por explorar otras áreas del desarrollo mediante proyectos variados. Mis puntos fuertes son Java, Python, SQL, Maven, TypeScript/JavaScript, Git e IBM Qiskit, además de trabajar en proyectos con C# (.NET 9), Flask, Docker, Linux y redes TCP/IP.',
       contact: SHARED_CONTACT,
@@ -233,7 +233,7 @@
       institution: 'School of Computer Science (ESI) · UCLM',
       avatar: './assets/profile-rafa.png',
       avatarWebp: './assets/profile-rafa.webp',
-      availability: 'Available · Internships / Junior',
+      availability: 'Available',
       about:
         '4th-year Computer Engineering student at the School of Computer Science (ESI) in Ciudad Real (UCLM) and R&D Staff member at the Alarcos Research Group since March 2026. My focus is software engineering and software quality—including static maintainability analysis in quantum software—while staying curious to explore broader areas of software development through hands-on projects. Core strengths: Java, Python, SQL, Maven, TypeScript/JavaScript, Git, and IBM Qiskit, plus project experience with C# (.NET 9), Flask, Docker, Linux, and TCP/IP networking.',
       contact: SHARED_CONTACT,
